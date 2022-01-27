@@ -6,6 +6,7 @@ Initially it is expected your OPV has been tuned to 9bar. This can be done eithe
 Find out your regional settings. The code can handle either 230v/50hz (EU/UK) or US. _THIS MUST BE CHANGED/CHECKED ON INITIAL BOOT UP FOR THE ACS SENSOR TO WORK._
 
 # Parts
+***
 
 > ## Base Parts
 > * [Arduino Nano AT328](https://www.aliexpress.com/item/4000903444456.html?spm=a2g0s.8937460.0.0.30012e0enAx90o) - (Welded with Cable)
@@ -27,14 +28,14 @@ Find out your regional settings. The code can handle either 230v/50hz (EU/UK) or
 > >>  * 12v to 9v stepdown
 > * Heatshrink
 
-## Extended Parts
+> ## Extended Parts
 > * RobotDYN dimmer module - Dimmer 4A-400V
 > * Hall Current Sensor Module ACS712 - 20A
 
-* Pressure sensor - 0-1.2Mpa
-> * Fitting - 1/4" NPT threaded to 10mm push fit (PCF)
-> * Fitting - 6mm OR alternatively Fitting - 10mm/PE
-> * Hose - ID 4/5 x OD 9/10mm
+> * Pressure sensor - 0-1.2Mpa
+> > * Fitting - 1/4" NPT threaded to 10mm push fit (PCF)
+> > * Fitting - 6mm OR alternatively Fitting - 10mm/PE
+> > * Hose - ID 4/5 x OD 9/10mm
 
 # Base Functions
 
