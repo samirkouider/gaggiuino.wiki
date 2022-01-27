@@ -7,29 +7,29 @@ Find out your regional settings. The code can handle either 230v/50hz (EU/UK) or
 
 # Parts
 
-## Base Parts
-* [Arduino Nano AT328](https://www.aliexpress.com/item/4000903444456.html?spm=a2g0s.8937460.0.0.30012e0enAx90o) - (Welded with Cable)
-* [Arduino Nano Expansion board](https://www.aliexpress.com/item/1005003677441375.html?spm=a2g0s.8937460.0.0.30012e0enAx90o)
-* 2.4" Nextion LCD - (Basic or Discovery)
-* MAX6675 thermocouple - this is just for the board
-* C-M4 screw K-Type thermocouple sensor - this is what will be used with the above board and replacement of the one on the machine
-* 40DA SSR Relay
-* Thermo-resistant cables (all of below):
-> * AWG15 1m - black and red
-> * AWG20 1m - black and red
-> * AWG26 5m - black, red, yellow, blue, green, purple and white
-* Spade connectors Male and Female 6.3mm
-* Power Supply (select one of the below methods - could use an old mobile charger if it is above 1.5A):
-> * 5v AC Adaptor
-> * 5v 2A power supply 
-> * 12v Power Supply should work only together with any of the bellow 2 options:
->>  * 12v to 5v stepdown USB output
->>  * 12v to 9v stepdown
-* Heatshrink
+> ## Base Parts
+> * [Arduino Nano AT328](https://www.aliexpress.com/item/4000903444456.html?spm=a2g0s.8937460.0.0.30012e0enAx90o) - (Welded with Cable)
+> * [Arduino Nano Expansion board](https://www.aliexpress.com/item/1005003677441375.html?spm=a2g0s.8937460.0.0.30012e0enAx90o)
+> * 2.4" Nextion LCD - (Basic or Discovery)
+> * MAX6675 thermocouple - this is just for the board
+> * C-M4 screw K-Type thermocouple sensor - this is what will be used with the above board and replacement of the one on the machine
+> * 40DA SSR Relay
+> * Thermo-resistant cables (all of below):
+> > * AWG15 1m - black and red
+> > * AWG20 1m - black and red
+> > * AWG26 5m - black, red, yellow, blue, green, purple and white
+> * Spade connectors Male and Female 6.3mm
+> * Power Supply (select one of the below methods - could use an old mobile charger if it is above 1.5A):
+> > * 5v AC Adaptor
+> > * 5v 2A power supply 
+> > * 12v Power Supply should work only together with any of the bellow 2 options:
+> >>  * 12v to 5v stepdown USB output
+> >>  * 12v to 9v stepdown
+> * Heatshrink
 
 ## Extended Parts
-* RobotDYN dimmer module - Dimmer 4A-400V
-* Hall Current Sensor Module ACS712 - 20A
+> * RobotDYN dimmer module - Dimmer 4A-400V
+> * Hall Current Sensor Module ACS712 - 20A
 
 * Pressure sensor - 0-1.2Mpa
 > * Fitting - 1/4" NPT threaded to 10mm push fit (PCF)
