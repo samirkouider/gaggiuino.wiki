@@ -11,8 +11,8 @@ Find out your regional settings. The code can handle either 230v/50hz (EU/UK) or
 > ## Base Parts
 > * [Arduino Nano AT328](https://www.aliexpress.com/item/4000903444456.html?spm=a2g0s.8937460.0.0.30012e0enAx90o) - (Welded with Cable)
 > * [Arduino Nano Expansion board](https://www.aliexpress.com/item/1005003677441375.html?spm=a2g0s.8937460.0.0.30012e0enAx90o)
-> * 2.4" Nextion LCD - (Basic or Discovery)
-> * [MAX6675 thermocouple](https://bit.ly/3CAUzPj) - this is just for the board
+> * [2.4" Nextion LCD](https://bit.ly/3CAUzPj) - NX3224F024
+> * [MAX6675 thermocouple - this is just for the board
 > * C-M4 screw K-Type thermocouple sensor - this is what will be used with the above board and replacement of the one on the machine
 > * 40DA SSR Relay
 > * Thermo-resistant cables (all of below):
