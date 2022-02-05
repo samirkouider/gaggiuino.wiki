@@ -33,7 +33,7 @@ List of parts for both base functionality and the extended functionality.
 # 1.1 TOOLS
 List of tools you're going to need for the complete install.
 
-# 2.0 TESTING
+# 2.0 TEST INSTALL
 ## Base Functions
 1.01 AX6675 connected to expansion board. The arduino keeps moving about so removed it for now. Long way to go from here 
 Image
