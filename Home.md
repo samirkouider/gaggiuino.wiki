@@ -1,4 +1,4 @@
-Welcome to the gaggiuino wiki!
+Welcome to the Gaggiuino wiki!
 
 Please see pages to the right. 
 
