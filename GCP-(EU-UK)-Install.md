@@ -1,12 +1,21 @@
-# Intro
+# INTRO
 This is the initial write up for the GCP. The need for this is to make it clearer for people with the GCP machine and to distinguish some things that vary between the two machines. 
 
 Initially it is expected your OPV has been tuned to 9bar. This can be done either by purchasing the 9bar spring or cutting down the original until you get 9bar reading from a pressure gauge.
 
 Find out your regional settings. The code can handle either 230v/50hz (EU/UK) or US. _THIS MUST BE CHANGED/CHECKED ON INITIAL BOOT UP FOR THE ACS SENSOR TO WORK._
 
-# 1.0 PARTS
+#SUMMARY
+Create piggyback cables
+Connect components as decried to Arduino
+Flash Arduino and LCD with code
+Plug in and check temp reading
 
+Start install by swapping out thermocouple
+Determine piggyback wires from switches
+
+# 1.0 PARTS
+List of parts for both base functionality and the extended functionality.
 ## Base Parts
 > * [Arduino Nano AT328](https://www.aliexpress.com/item/4000903444456.html?spm=a2g0s.8937460.0.0.30012e0enAx90o) - (Welded with Cable)
 > * [Arduino Nano Expansion board](https://www.aliexpress.com/item/1005003677441375.html?spm=a2g0s.8937460.0.0.30012e0enAx90o)
@@ -28,7 +37,7 @@ Find out your regional settings. The code can handle either 230v/50hz (EU/UK) or
 > * Heat-shrink
 > Check through the discord for any additional cable management parts you may like
 
-> ## Extended Parts
+## Extended Parts
 > * RobotDYN dimmer module - Dimmer 4A-400V
 > * Hall Current Sensor Module ACS712 - 20A
 
