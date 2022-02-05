@@ -6,9 +6,8 @@ Initially it is expected your OPV has been tuned to 9bar. This can be done eithe
 Find out your regional settings. The code can handle either 230v/50hz (EU/UK) or US. _THIS MUST BE CHANGED/CHECKED ON INITIAL BOOT UP FOR THE ACS SENSOR TO WORK._
 
 # 1.0 PARTS
-***
 
-> ## Base Parts
+## Base Parts
 > * [Arduino Nano AT328](https://www.aliexpress.com/item/4000903444456.html?spm=a2g0s.8937460.0.0.30012e0enAx90o) - (Welded with Cable)
 > * [Arduino Nano Expansion board](https://www.aliexpress.com/item/1005003677441375.html?spm=a2g0s.8937460.0.0.30012e0enAx90o)
 > * [2.4" Nextion LCD](https://bit.ly/3CAUzPj) - NX3224F024
