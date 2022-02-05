@@ -38,20 +38,20 @@ Find out your regional settings. The code can handle either 230v/50hz (EU/UK) or
 > > * Fitting - 6mm OR alternatively Fitting - 10mm/PE
 > > * Hose - ID 4/5 x OD 9/10mm
 
-# 1.0 TESTING
+# 1.1 TOOLS
+List of tools you're going to need for the complete install.
+
+# 2.0 TESTING
 ## Base Functions
 1.01 AX6675 connected to expansion board. The arduino keeps moving about so removed it for now. Long way to go from here 
 Image
 
-# 1.1 TOOLS
-List of tools you're going to need for the complete install.
-
-# 2.0 INSTALL
+# 2.1 INSTALL
 ## Base Functions
 
 ## Extended Functions
 
-# Appendix
+# 3.0 Appendix
 ## Soldering 
 
 ## Recommendations
