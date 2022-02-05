@@ -5,7 +5,7 @@ Initially it is expected your OPV has been tuned to 9bar. This can be done eithe
 
 Find out your regional settings. The code can handle either 230v/50hz (EU/UK) or US. _THIS MUST BE CHANGED/CHECKED ON INITIAL BOOT UP FOR THE ACS SENSOR TO WORK._
 
-#SUMMARY
+# SUMMARY
 Create piggyback cables
 Connect components as decried to Arduino
 Flash Arduino and LCD with code
