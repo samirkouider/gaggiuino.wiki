@@ -5,7 +5,7 @@ Initially it is expected your OPV has been tuned to 9bar. This can be done eithe
 
 Find out your regional settings. The code can handle either 230v/50hz (EU/UK) or US. _THIS MUST BE CHANGED/CHECKED ON INITIAL BOOT UP FOR THE ACS SENSOR TO WORK._
 
-# Parts
+# 1.0 PARTS
 ***
 
 > ## Base Parts
@@ -26,7 +26,8 @@ Find out your regional settings. The code can handle either 230v/50hz (EU/UK) or
 > > * 12v Power Supply should work only together with any of the bellow 2 options:
 > >>  * 12v to 5v stepdown USB output
 > >>  * 12v to 9v stepdown
-> * Heatshrink
+> * Heat-shrink
+> Check through the discord for any additional cable management parts you may like
 
 > ## Extended Parts
 > * RobotDYN dimmer module - Dimmer 4A-400V
@@ -42,11 +43,16 @@ Find out your regional settings. The code can handle either 230v/50hz (EU/UK) or
 1.01 AX6675 connected to expansion board. The arduino keeps moving about so removed it for now. Long way to go from here 
 Image
 
+# 1.1 TOOLS
+List of tools you're going to need for the complete install.
 
-# 1.1 INSTALL
-# Extended Functions
+# 2.0 INSTALL
+## Base Functions
 
-# Soldering 
+## Extended Functions
+
+# Appendix
+## Soldering 
 
 ## Recommendations
 * Take your time soldering perfectly (no balls)
@@ -54,7 +60,7 @@ Image
 * Tin your wires.
 
 
-# Resources
+## Resources
 * GitHub: https://github.com/Zer0-bit/gaggiuino
 * Discord: https://discord.com/channels/890339612441063494/890339612441063497
 * Soldering 1: https://youtu.be/Fb7ONG08BUk
