@@ -1,5 +1,7 @@
 Welcome to the gaggiuino wiki!
 
+Please see pages to the right. 
+
 # INTRO
 This is the initial write up for the GCP. The need for this is to make it clearer for people with the GCP machine and to distinguish some things that vary between the two machines. 
 
