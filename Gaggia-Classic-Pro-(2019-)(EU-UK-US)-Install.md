@@ -12,23 +12,23 @@ List of parts for both base functionality and the extended functionality.
 > > * AWG20, 1m, black AND red
 > > * AWG26, 5m, black, red, yellow, blue, green, purple AND white
 > * [Spade connectors Male AND Female 6.3mm](https://bit.ly/2Sjrkhu)
-> * Power Supply (select one of the below methods - could use an old mobile charger if it is above 1.5A):
-> > * 5v AC Adaptor
-> > * [5v 2A power supply](https://www.aliexpress.com/item/33012749903.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
-> > * 12v Power Supply should work only together with any of the bellow 2 options:
-> >>  * 12v to 5v stepdown USB output
-> >>  * 12v to 9v stepdown
-> * Heat-shrink
+> Power Supply (select one of the below methods - could use an old mobile charger if it is above 1.5A):
+> > * [5v AC Adaptor](https://bit.ly/3jWSrKa)
+> > * [5v 2A power supply - **_Preferred method_** ](https://www.aliexpress.com/item/33012749903.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
+> > * [12v Power Supply](https://www.aliexpress.com/item/33012749903.html) should work only together with any of the bellow 2 options:
+> >>  * [12v to 5v stepdown USB output](https://www.aliexpress.com/item/32525175131.html)
+> >>  * [12v to 9v stepdown](https://www.aliexpress.com/item/1005001534605959.html)
+> * [Heat-shrink](https://bit.ly/2PQdnqt)
 
 >Check through the discord for any additional cable management parts you may like
 
 ## Extended Parts
-> * RobotDYN dimmer module - Dimmer 4A-400V
-> * Hall Current Sensor Module ACS712 - 20A
-> * Pressure sensor - 0-1.2Mpa
+> * [RobotDYN dimmer module - Dimmer 4A-400V](https://bit.ly/3xhTwQy)
+> * [Hall Current Sensor Module ACS712 - 20A](https://bit.ly/38MCiRv)
+> * [Pressure sensor - 0-1.2Mpa](https://www.aliexpress.com/item/4000756631924.html)
 > > * [Fitting - 1/4" NPT threaded to 10mm push fit (PCF10-02)](https://www.aliexpress.com/item/1005001930776512.html?spm=a2g0o.productlist.0.0.763cc5e3C1xqwo&algo_pvid=4e743022-3ba0-4d39-9dc0-ec4f065af906&algo_exp_id=4e743022-3ba0-4d39-9dc0-ec4f065af906-7&pdp_ext_f=%7B%22sku_id%22%3A%2212000018140628355%22%7D&pdp_pi=-1%3B1.86%3B-1%3B-1%40salePrice%3BGBP%3Bsearch-mainSearch)
-> > * Fitting - 6mm OR alternatively Fitting - 10mm/PE
-> > * [Hose - ID 4/5 x OD 9/10mm](https://www.aliexpress.com/item/1005003157483270.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
+> > * [Fitting - 6mm](https://a.aliexpress.com/_vcLoZM) OR alternatively [Fitting - 10mm/PE](https://www.aliexpress.com/item/4001338085412.html)
+> > * [Hose - either 4mm/10mm or 5mm/10mm](https://www.aliexpress.com/item/1005003157483270.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
 > > * [Clamps](https://www.aliexpress.com/item/1005003341137707.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
 > * [Load Cells - HX711 x 2 AND 500g load cell x 2](https://www.aliexpress.com/item/32670225988.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
 
@@ -37,7 +37,7 @@ List of tools you're going to need for the complete install.
 * Heat gun
 * Set of screwdrivers
 * Multi-meter
-* Soldering iron
+* [Soldering iron](https://bit.ly/3tijlOI)
 * Wire strippers
 * Crimpers
 
