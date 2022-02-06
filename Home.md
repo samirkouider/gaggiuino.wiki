@@ -15,7 +15,9 @@ Find out your regional settings. The code can handle either 230v/50Hz (EU/UK) or
 > * Flash Arduino and LCD with code.
 > * Plug in and test - check for an accurate room temp reading.
 
-### Base - Estimated install time in hours 1-3, depending on understanding and experience.
+### Base
+**Estimated install time in hours 1-3, depending on understanding and experience.**
+
 > * Plan out where the components will sit inside the machine to determine cable length.
 > * Swap out thermocouple - ease out the boiler (don't fully remove it) in order to gain more access.
 > * Install the max temp board - isolate the board using an enclosure or tape it up after wiring.
@@ -24,7 +26,9 @@ Find out your regional settings. The code can handle either 230v/50Hz (EU/UK) or
 > * Wire in power delivery method - isolate the board using an enclosure or tape it up after wiring.
 > * Test.
 
-### Extended - Estimated install time in hours 0.5-2, depending on understanding and experience.
+### Extended
+**Estimated install time in hours 0.5-2, depending on understanding and experience.**
+
 > * If you have the eco timer, disable it.
 > * Install ACS - isolate the board using an enclosure or tape it up after wiring.
 > * Install dimmer - isolate the board using an enclosure or tape it up after wiring.
