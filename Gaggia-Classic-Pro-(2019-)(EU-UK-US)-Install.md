@@ -57,12 +57,9 @@ Test (INSERT IMAGE OF EXPECTED RESULTS).
 
 # 3.0 Appendix
 ## Soldering 
-
-## Recommendations
 * Take your time soldering perfectly (no balls)
 * Use the "Western Union" splice 
 * Tin your wires.
-
 
 ## Resources
 * GitHub: https://github.com/Zer0-bit/gaggiuino
