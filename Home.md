@@ -1,23 +1,21 @@
-Welcome to the Gaggiuino wiki!
-
-Please see pages to the right. 
+Welcome to the Gaggiuino wiki! Please refer to the index structure. 
 
 # INTRO
-This is the initial write up for the GCP. The need for this is to make it to distinguish some things that vary between the GCP and GC. 
+This is the write up for the GCP install. The need for this is to distinguish variances between the GCP and GC. 
 
-Initially it is expected your OPV has been tuned to 9bar. This can be done either by purchasing the 9bar spring or cutting down the original until you get 9bar reading from a pressure gauge.
+Initially, it is expected your OPV has been tuned to 9bar. This can be done either by purchasing the 9bar spring or cutting down the original until you get 9bar reading from a pressure gauge.
 
 Find out your regional settings. The code can handle either 230v/50Hz (EU/UK) or 120V and 60Hz (US). _THIS MUST BE CHANGED/CHECKED ON INITIAL BOOT UP FOR THE ACS SENSOR TO WORK._
 
 # SUMMARY STEPS OF MOD
-Intitial
-> * Purchase parts listed from Ali and expect a wait of 21 days. Any parts purchased anywhere else are done so at your own risk (they've not been tested).
-> * Create piggyback cables
-> * Connect components as decried to Arduino
-> * Flash Arduino and LCD with code
-> * Plug in and test - check a temp reading
+### Initial
+> * Purchase the parts listed, from Ali and expect a wait of 21 days. Any parts purchased anywhere else are done so at your own risk (they've not been tested).
+> * Create piggyback cables.
+> * Connect test components described in the doc to Arduino - using the expansion board twist the ends of cables and connect to the screw terminals. At this point using DuPont connections is fine but please note later we will solder to the boards or pins.
+> * Flash Arduino and LCD with code.
+> * Plug in and test - check for an accurate room temp reading.
 
-Base - Estimated install time in hours 1-3, depending on understanding and experience.
+### Base - Estimated install time in hours 1-3, depending on understanding and experience.
 > * Plan out where the components will sit inside the machine to determine cable length.
 > * Swap out thermocouple - ease out the boiler (don't fully remove it) in order to gain more access.
 > * Install the max temp board - isolate the board using an enclosure or tape it up after wiring.
@@ -25,11 +23,15 @@ Base - Estimated install time in hours 1-3, depending on understanding and exper
 > * Determine piggyback cable from the switch points.
 > * Wire in power delivery method - isolate the board using an enclosure or tape it up after wiring.
 > * Test.
-Extended - Estimated install time in hours 0.5-2, depending on understanding and experience.
-> * If you have the eco timer, disable it
-> * 
 
-Finish
+### Extended - Estimated install time in hours 0.5-2, depending on understanding and experience.
+> * If you have the eco timer, disable it.
+> * Install ACS - isolate the board using an enclosure or tape it up after wiring.
+> * Install dimmer - isolate the board using an enclosure or tape it up after wiring.
+> * Install the pressure sensor.
+
+### Finish
+> * Make sure all connections are proper i.e, no metal is exposed and well isolated, all soldering is perfect and wrapped in heat-shrink.
 > * Flash the Arduino and LCD with the latest version from GitHub (there could have been changes since).
 > * Record your first start. Post this to #first-start on discord.
 > * Find out your regional settings and set them in the settings of the Arduino.
