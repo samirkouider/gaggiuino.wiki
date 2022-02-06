@@ -4,17 +4,17 @@ List of parts for both base functionality and the extended functionality.
 > * [Arduino Nano AT328](https://www.aliexpress.com/item/4000903444456.html?spm=a2g0s.8937460.0.0.30012e0enAx90o) - (Welded with Cable)
 > * [Arduino Nano Expansion board](https://www.aliexpress.com/item/1005003677441375.html?spm=a2g0s.8937460.0.0.30012e0enAx90o)
 > * [2.4" Nextion LCD](https://bit.ly/3CAUzPj) - NX3224F024
-> * [MAX6675 thermocouple - this is just for the board
-> * C-M4 screw K-Type thermocouple sensor - this is what will be used with the above board and replacement of the one on the machine
-> * 40DA SSR Relay
-> * Thermo-resistant cables (all of below):
-> > * AWG15 1m - black and red
-> > * AWG20 1m - black and red
-> > * AWG26 5m - black, red, yellow, blue, green, purple and white
-> * Spade connectors Male and Female 6.3mm
+> * [MAX6675 thermocouple](https://bit.ly/3ejTUIj) - this is just for the board
+> * [C-M4 screw K-Type thermocouple sensor](https://bit.ly/3nP1WMm) - this is what will be used with the above board and replacement of the one on the machine
+> * [40DA SSR Relay](https://bit.ly/33g1Pjr)
+> * [Thermo-resistant cables](https://bit.ly/3tjSQbI) (all of below):
+> > * AWG15 1m - black AND red
+> > * AWG20 1m - black AND red
+> > * AWG26 5m - black, red, yellow, blue, green, purple AND white
+> * [Spade connectors Male AND Female 6.3mm](https://bit.ly/2Sjrkhu)
 > * Power Supply (select one of the below methods - could use an old mobile charger if it is above 1.5A):
 > > * 5v AC Adaptor
-> > * 5v 2A power supply 
+> > * [5v 2A power supply](https://www.aliexpress.com/item/33012749903.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
 > > * 12v Power Supply should work only together with any of the bellow 2 options:
 > >>  * 12v to 5v stepdown USB output
 > >>  * 12v to 9v stepdown
@@ -26,17 +26,30 @@ List of parts for both base functionality and the extended functionality.
 > * Hall Current Sensor Module ACS712 - 20A
 
 > * Pressure sensor - 0-1.2Mpa
-> > * Fitting - 1/4" NPT threaded to 10mm push fit (PCF)
+> > * [Fitting - 1/4" NPT threaded to 10mm push fit](https://www.aliexpress.com/item/1005001930776512.html?spm=a2g0o.productlist.0.0.763cc5e3C1xqwo&algo_pvid=4e743022-3ba0-4d39-9dc0-ec4f065af906&algo_exp_id=4e743022-3ba0-4d39-9dc0-ec4f065af906-7&pdp_ext_f=%7B%22sku_id%22%3A%2212000018140628355%22%7D&pdp_pi=-1%3B1.86%3B-1%3B-1%40salePrice%3BGBP%3Bsearch-mainSearch)
 > > * Fitting - 6mm OR alternatively Fitting - 10mm/PE
-> > * Hose - ID 4/5 x OD 9/10mm
+> > * [Hose - ID 4/5 x OD 9/10mm](https://www.aliexpress.com/item/1005003157483270.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
+> > * [Clamps](https://www.aliexpress.com/item/1005003341137707.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
+
+> * [Load Cells - HX711 x 2 AND 500g load cell x 2](https://www.aliexpress.com/item/32670225988.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
 
 # 1.1 TOOLS
 List of tools you're going to need for the complete install.
+* Heat gun
+* Set of screwdrivers
+* Multi-meter
+* Soldering iron
+* Wire strippers
+* Crimpers
 
 # 2.0 TEST INSTALL
 ## Base Functions
-1.01 AX6675 connected to expansion board. The arduino keeps moving about so removed it for now. Long way to go from here 
-Image
+Place Arduino into the expansion board the correct way round. (INSERT IMAGE)
+Connect MAX6675 to expansion board. (INSERT IMAGE)
+Connect relay to the expansion board. (INSERT IMAGE)
+Flash the Arduino and nano with the code.
+(INSERT HOW TO WITH IMAGES)
+Test (INSERT IMAGE OF EXPECTED RESULTS).
 
 # 2.1 INSTALL
 ## Base Functions
