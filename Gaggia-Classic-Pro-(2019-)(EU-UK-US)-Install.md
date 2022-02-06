@@ -1,24 +1,24 @@
 # 1.0 PARTS
 List of parts for both base functionality and the extended functionality.
 ## Base Parts
-> * [Arduino Nano AT328](https://www.aliexpress.com/item/4000903444456.html?spm=a2g0s.8937460.0.0.30012e0enAx90o) - (Welded with Cable)
-> * [Arduino Nano Expansion board](https://www.aliexpress.com/item/1005003677441375.html?spm=a2g0s.8937460.0.0.30012e0enAx90o)
-> * [2.4" Nextion LCD](https://bit.ly/3CAUzPj) - NX3224F024
-> * [MAX6675 thermocouple](https://bit.ly/3ejTUIj) - this is just for the board
-> * [C-M4 screw K-Type thermocouple sensor](https://bit.ly/3nP1WMm) - this is what will be used with the above board and replacement of the one on the machine
-> * [40DA SSR Relay](https://bit.ly/33g1Pjr)
-> * [Thermo-resistant cables](https://bit.ly/3tjSQbI) (all of below):
-> > * AWG15, 1m, black AND red
-> > * AWG20, 1m, black AND red
-> > * AWG26, 5m, black, red, yellow, blue, green, purple AND white
-> * [Spade connectors Male AND Female 6.3mm](https://bit.ly/2Sjrkhu)
+* [Arduino Nano AT328](https://www.aliexpress.com/item/4000903444456.html?spm=a2g0s.8937460.0.0.30012e0enAx90o) - (Welded with Cable)
+* [Arduino Nano Expansion board](https://www.aliexpress.com/item/1005003677441375.html?spm=a2g0s.8937460.0.0.30012e0enAx90o)
+* [2.4" Nextion LCD](https://bit.ly/3CAUzPj) - NX3224F024
+* [MAX6675 thermocouple](https://bit.ly/3ejTUIj) - this is just for the board
+* [C-M4 screw K-Type thermocouple sensor](https://bit.ly/3nP1WMm) - this is what will be used with the above board and replacement of the one on the machine
+* [40DA SSR Relay](https://bit.ly/33g1Pjr)
+* [Thermo-resistant cables](https://bit.ly/3tjSQbI) (all of below):
+> * AWG15, 1m, black AND red
+> * AWG20, 1m, black AND red
+> * AWG26, 5m, black, red, yellow, blue, green, purple AND white
+* [Spade connectors Male AND Female 6.3mm](https://bit.ly/2Sjrkhu)
 * Power Supply (select one of the below methods - could use an old mobile charger if it is above 1.5A):
-> > * [5v AC Adaptor](https://bit.ly/3jWSrKa)
-> > * [5v 2A power supply](https://www.aliexpress.com/item/33012749903.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
+> * [5v AC Adaptor](https://bit.ly/3jWSrKa)
+> * [5v 2A power supply](https://www.aliexpress.com/item/33012749903.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
  - **_Preferred method_** 
-> > * [12v Power Supply](https://www.aliexpress.com/item/33012749903.html) should work only together with any of the bellow 2 options:
-> >>  * [12v to 5v stepdown USB output](https://www.aliexpress.com/item/32525175131.html)
-> >>  * [12v to 9v stepdown](https://www.aliexpress.com/item/1005001534605959.html)
+> * [12v Power Supply](https://www.aliexpress.com/item/33012749903.html) should work only together with any of the bellow 2 options:
+> >  * [12v to 5v stepdown USB output](https://www.aliexpress.com/item/32525175131.html)
+> >  * [12v to 9v stepdown](https://www.aliexpress.com/item/1005001534605959.html)
 * [Heat-shrink](https://bit.ly/2PQdnqt)
 * Check through the discord for any additional cable management parts you may like
 
