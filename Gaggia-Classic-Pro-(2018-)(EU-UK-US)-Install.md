@@ -62,12 +62,12 @@ Do not underestimate the danger of electricity or overestimate your ability to w
 Only start working on your machine while it's completely disconnected from the mains power socket, also by agreeing to follow the below guide I cannot be deemed responsible for any of the damage you induce to your house appliances, yourself, your cat, friend or gold fish and it will be entirely your fault!
 
 
-
 POWER DELIVERY RECOMMENDATION
 
 Method 1:
 
 If choosing to power the system using the AC adapter then the arduino board and all the connected componnents will receive power by the means of the regulated 5v the AC adapter delivers through the USB port.
+
 Method 2:
 
 If powering using the [ 12v ] power supply module + [ 9v ] stepdown convertor follow the bellow scheme:
@@ -104,6 +104,7 @@ ACS712	Arduino
 VCC	5v
 GND	GND
 OUT	A0
+
 The high voltage circuit control ports will act as a passthrough for the front panel brew button LIVE wire
 
 Adding the dimmer
@@ -113,6 +114,7 @@ VCC	5v
 GND	GND
 Z-C	D2
 PSM	D9
+
 Dimmer high voltage circuit control ports will act as a passthrough for the pump LIVE and NEUTRAL wires
 
 Adding the pressure transducer
@@ -121,11 +123,13 @@ Transducer	Arduino
 RED	5v
 BLACK	GND
 YELLOW	A1
+
 ATTENTION !!!
 
 As always with such projects common sense should be applied at all times, it's expected people doing such sort of modifications will have some basic understanding.
 
 AGAIN!!! Triple check your machine is disconnected from any power sources, even better just pull the power cable out of it!
+
 BASE FUNCTIONALITY
 
 Take off the top cover by unscrewing the 2 top screws. You should be able to see something similar to the below image minus the SSR relay:
@@ -151,6 +155,7 @@ To power the Arduino system I have used an old 5v mobile charger which I'm sure 
 
 
 Now you're ready to connect everything to the arduino like you did it when testing everything, one piece of advice would be to solder all the Arduino connected cables as during the machine operation there is quite a bit of vibration and that can introduce all sorts of noise/frequent disconnects to certain pins which will lead to unexplained behaviours.
+
 EXTENDED FUNCTIONALITY
 
 While installing the ACS712 Hall current sensor please note in the photo below the way the sensor faces the camera and how the cable passthrough is done with the cable originally connected to the middle slot front panel brew button (1). It's a short cable connecting the brew button with the steam button, we leave it connected to the steam button but the end which was connected to the middle slot of the brew button connects now to the top port of the ACS712 board (1) and then the exit (2) port of the ACS712 board feeds a cable to the original front panel brew button position.
@@ -167,7 +172,6 @@ Installing the pressure transducer. The pressure sensor will be tapping into the
 It's advisable after making the connections and just before connecting the transducer itself turn on the machine and while cold engage the pump to fill the transducer hose with water as well, leaving a lot of air in the system might play funny with the readings.
 
 
-
 # 2.0.0 TEST INSTALL
 
 We are not installing inside the machine yet and we are doing minimal soldering at this point. We just want to test as much as we can before installing inside the machine. This step makes sure we've not got any duds from a base functionality point of view.
@@ -175,12 +179,14 @@ We need to understand what goes where. The schematics aren't really rocket scien
 
 The first step will be connecting the MAX6675 module to the arduino board using the pins defined in the code. You can find them defined at the top of the .ino file.
 
-MAX6675	Arduino
-VCC	5v
-GND	GND
-SCK	D6
-SO	D4
-CS	D5
+| MAX6675 | Arduino |
+| ------- | ------- |
+|   VCC   |   5v    |
+|   GND   |   GND   |
+|   SCK   |   D6    |
+|   SO    |   D4    |
+|   CS	  |   D5    |
+
 Connect the relay. For now only connect the circuit controlling ports to check whether the relay LED indicates the power states.
 
 Relay	Arduino
