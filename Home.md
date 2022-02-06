@@ -3,17 +3,35 @@ Welcome to the Gaggiuino wiki!
 Please see pages to the right. 
 
 # INTRO
-This is the initial write up for the GCP. The need for this is to make it clearer for people with the GCP machine and to distinguish some things that vary between the two machines. 
+This is the initial write up for the GCP. The need for this is to make it to distinguish some things that vary between the GCP and GC. 
 
 Initially it is expected your OPV has been tuned to 9bar. This can be done either by purchasing the 9bar spring or cutting down the original until you get 9bar reading from a pressure gauge.
 
-Find out your regional settings. The code can handle either 230v/50hz (EU/UK) or US. _THIS MUST BE CHANGED/CHECKED ON INITIAL BOOT UP FOR THE ACS SENSOR TO WORK._
+Find out your regional settings. The code can handle either 230v/50Hz (EU/UK) or 120V and 60Hz (US). _THIS MUST BE CHANGED/CHECKED ON INITIAL BOOT UP FOR THE ACS SENSOR TO WORK._
 
-# SUMMARY
-Create piggyback cables
-Connect components as decried to Arduino
-Flash Arduino and LCD with code
-Plug in and check temp reading
+# SUMMARY STEPS OF MOD
+Intitial
+> * Purchase parts listed from Ali and expect a wait of 21 days. Any parts purchased anywhere else are done so at your own risk (they've not been tested).
+> * Create piggyback cables
+> * Connect components as decried to Arduino
+> * Flash Arduino and LCD with code
+> * Plug in and test - check a temp reading
 
-Start install by swapping out thermocouple
-Determine piggyback wires from switches
+Base - Estimated install time in hours 1-3, depending on understanding and experience.
+> * Plan out where the components will sit inside the machine to determine cable length.
+> * Swap out thermocouple - ease out the boiler (don't fully remove it) in order to gain more access.
+> * Install the max temp board - isolate the board using an enclosure or tape it up after wiring.
+> * Place and wire relay - sit/attach the back plate or relay on the body of the machine, add some thermal paste.
+> * Determine piggyback cable from the switch points.
+> * Wire in power delivery method - isolate the board using an enclosure or tape it up after wiring.
+> * Test.
+Extended - Estimated install time in hours 0.5-2, depending on understanding and experience.
+> * If you have the eco timer, disable it
+> * 
+
+Finish
+> * Flash the Arduino and LCD with the latest version from GitHub (there could have been changes since).
+> * Record your first start. Post this to #first-start on discord.
+> * Find out your regional settings and set them in the settings of the Arduino.
+> * Check all other settings save correctly.
+> * Record your first shot. Post this to #first-shot on discord.
