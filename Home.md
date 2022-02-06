@@ -1,7 +1,7 @@
 Welcome to the Gaggiuino wiki! Please refer to the index structure. 
 
 # INTRO
-This is the write up for the GCP install. The need for this is to distinguish variances between the GCP and GC. 
+This is the write up for the GCP install. The need for this is to distinguish variances between the GCP and GC. The code base is exactly the same.
 
 Initially, it is expected your OPV has been tuned to 9bar. This can be done either by purchasing the 9bar spring or cutting down the original until you get 9bar reading from a pressure gauge.
 
