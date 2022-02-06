@@ -50,9 +50,17 @@ List of **suggested** tools you're going to need for the complete install.
 
 # 2.0 TEST INSTALL
 ## Base Functions
+
+### 2.1 Arduino Config 
 Place Arduino into the expansion board the correct way round. (INSERT IMAGE)
+
+### 2.2 MAX6675 Config 
 Connect MAX6675 to expansion board. (INSERT IMAGE)
+
+### 2.3 Relay Config 
 Connect relay to the expansion board. (INSERT IMAGE)
+
+### 2.2 Finalise test config
 Flash the Arduino and nano with the code.
 (INSERT HOW TO WITH IMAGES)
 Test (INSERT IMAGE OF EXPECTED RESULTS).
