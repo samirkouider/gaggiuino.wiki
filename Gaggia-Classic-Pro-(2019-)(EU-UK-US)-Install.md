@@ -8,9 +8,9 @@ List of parts for both base functionality and the extended functionality.
 > * [C-M4 screw K-Type thermocouple sensor](https://bit.ly/3nP1WMm) - this is what will be used with the above board and replacement of the one on the machine
 > * [40DA SSR Relay](https://bit.ly/33g1Pjr)
 > * [Thermo-resistant cables](https://bit.ly/3tjSQbI) (all of below):
-> > * AWG15 1m - black AND red
-> > * AWG20 1m - black AND red
-> > * AWG26 5m - black, red, yellow, blue, green, purple AND white
+> > * AWG15, 1m - black AND red
+> > * AWG20, 1m - black AND red
+> > * AWG26, 5m - black, red, yellow, blue, green, purple AND white
 > * [Spade connectors Male AND Female 6.3mm](https://bit.ly/2Sjrkhu)
 > * Power Supply (select one of the below methods - could use an old mobile charger if it is above 1.5A):
 > > * 5v AC Adaptor
