@@ -181,11 +181,11 @@ The first step will be connecting the MAX6675 module to the arduino board using 
 
 | MAX6675 | Arduino |
 | ------- | ------- |
-|   VCC   |   5v    |
-|   GND   |   GND   |
-|   SCK   |   D6    |
-|   SO    |   D4    |
-|   CS	  |   D5    |
+| VCC | 5v |
+| GND | GND |
+| SCK | D6 |
+| SO  | D4 |
+| CS  | D5 |
 
 Connect the relay. For now only connect the circuit controlling ports to check whether the relay LED indicates the power states.
 
