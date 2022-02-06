@@ -194,7 +194,7 @@ Only start working on your machine while it's completely disconnected from the m
 
 ## Base Functionality
 
-## 2.1.1 Power Delivery
+### 2.1.1 Power Delivery
 Place Arduino into the expansion board the correct way round. (INSERT IMAGE)
 Take off the top cover by unscrewing the 2 top screws. You should be able to see something similar to the below image minus the SSR relay:
 (INSERT IMAGE)
