@@ -14,7 +14,8 @@ List of parts for both base functionality and the extended functionality.
 > * [Spade connectors Male AND Female 6.3mm](https://bit.ly/2Sjrkhu)
 > Power Supply (select one of the below methods - could use an old mobile charger if it is above 1.5A):
 > > * [5v AC Adaptor](https://bit.ly/3jWSrKa)
-> > * [5v 2A power supply - **_Preferred method_** ](https://www.aliexpress.com/item/33012749903.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
+> > * [5v 2A power supply](https://www.aliexpress.com/item/33012749903.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
+ - **_Preferred method_** 
 > > * [12v Power Supply](https://www.aliexpress.com/item/33012749903.html) should work only together with any of the bellow 2 options:
 > >>  * [12v to 5v stepdown USB output](https://www.aliexpress.com/item/32525175131.html)
 > >>  * [12v to 9v stepdown](https://www.aliexpress.com/item/1005001534605959.html)
