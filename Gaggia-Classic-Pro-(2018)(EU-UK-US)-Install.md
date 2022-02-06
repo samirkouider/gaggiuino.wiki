@@ -62,48 +62,6 @@ Do not underestimate the danger of electricity or overestimate your ability to w
 Only start working on your machine while it's completely disconnected from the mains power socket, also by agreeing to follow the below guide I cannot be deemed responsible for any of the damage you induce to your house appliances, yourself, your cat, friend or gold fish and it will be entirely your fault!
 
 
-The first step will be connecting the MAX6675 module to the arduino board using the pins defined in the code. You can find them defined at the top of the .ino file.
-
-MAX6675	Arduino
-VCC	5v
-GND	GND
-SCK	D6
-SO	D4
-CS	D5
-Connect the relay. For now only connect the circuit controlling ports to check whether the relay LED indicates the power states.
-
-Relay	Arduino
-4	GND
-3	D8
-Relay ports [1] and [2] are the high voltage circuit breaker
-
-Plug the arduino board in using the mini USB cable that came with it and upload the code to the arduino board.
-
-Note: uploading won't work with the LCD connected
-Nextion LCD wiring
-
-Nextion	Arduino
-TX	RX
-RX	TX
-VCC	5v
-GND	GND
-Uploading the LCD ROM code
-
-Method 1
-
- Just copy the *.tft file on a FAT32 formatted microSD card and upload onthe LCD panel using the onboard card reader
-Method2
-
- Open the .HMI file using Nextion Editor and using the File menu upload it on a microSD card
-Note: card needs to be FAT32 formatted
-After the upload is finished get the card out and power cycle the LCD.
-
-You should see temp readings on your screen if everything went according to plan.
-
-Don't forget to test the thermocouple/relay combo operation, apply some heat to the thermocouple end and see whether the relay led operates in HIGH/LOW modes
-
-Due to the way the Arduino design works as well as the nature of how the on-board ADC functions in order to avoid a loop in regards to the BREW MODE it's required to connect the pins A0 -> GND, this is only needed if the ACS712 sensor board is not connected to the Arduino.
-At this point if all the above works as expected you're ready to install it all inside the machine. For this we'll need to prepare some splitters that we'll use to connect to the Gaggia internals without introducing any permanent modifications so in the event of a desire to revert to stock it's a few disconnects away!
 
 POWER DELIVERY RECOMMENDATION
 
@@ -213,7 +171,52 @@ It's advisable after making the connections and just before connecting the trans
 # 2.0.0 TEST INSTALL
 
 We are not installing inside the machine yet and we are doing minimal soldering at this point. We just want to test as much as we can before installing inside the machine. This step makes sure we've not got any duds from a base functionality point of view.
-First we need to understand what goes where. The schematics aren't really rocket science but for someone who's never disasembled or has no experience working with electrical circuits it might get confusing really fast so I will try to describe it as simple as possible yet limited by my vocabulary. First let's check that the setup works as expected while outside the machine so you don't have it all installed and realise just afterwards it's not reading any temperature because of a faulty component or the relay doesn't switch between the ON/OFF modes.
+We need to understand what goes where. The schematics aren't really rocket science but for someone who's never disassembled or has no experience working with electrical circuits it might get confusing really fast so I will try to describe it as simple as possible. First let's check that the setup works as expected while outside the machine so you don't have it all installed and realise just afterwards it's not reading any temperature because of a faulty component or the relay doesn't switch between the ON/OFF modes.
+
+The first step will be connecting the MAX6675 module to the arduino board using the pins defined in the code. You can find them defined at the top of the .ino file.
+
+MAX6675	Arduino
+VCC	5v
+GND	GND
+SCK	D6
+SO	D4
+CS	D5
+Connect the relay. For now only connect the circuit controlling ports to check whether the relay LED indicates the power states.
+
+Relay	Arduino
+4	GND
+3	D8
+Relay ports [1] and [2] are the high voltage circuit breaker
+
+Plug the arduino board in using the mini USB cable that came with it and upload the code to the arduino board.
+
+Note: uploading won't work with the LCD connected
+Nextion LCD wiring
+
+Nextion	Arduino
+TX	RX
+RX	TX
+VCC	5v
+GND	GND
+Uploading the LCD ROM code
+
+Method 1
+
+ Just copy the *.tft file on a FAT32 formatted microSD card and upload onthe LCD panel using the onboard card reader
+Method2
+
+ Open the .HMI file using Nextion Editor and using the File menu upload it on a microSD card
+Note: card needs to be FAT32 formatted
+After the upload is finished get the card out and power cycle the LCD.
+
+You should see temp readings on your screen if everything went according to plan.
+
+Don't forget to test the thermocouple/relay combo operation, apply some heat to the thermocouple end and see whether the relay led operates in HIGH/LOW modes
+
+Due to the way the Arduino design works as well as the nature of how the on-board ADC functions in order to avoid a loop in regards to the BREW MODE it's required to connect the pins A0 -> GND, this is only needed if the ACS712 sensor board is not connected to the Arduino.
+At this point if all the above works as expected you're ready to install it all inside the machine. For this we'll need to prepare some splitters that we'll use to connect to the Gaggia internals without introducing any permanent modifications so in the event of a desire to revert to stock it's a few disconnects away!
+
+
 
 Note 1 - no permanent connections are needed during testing so no soldering needed for now.
 
