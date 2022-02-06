@@ -14,14 +14,17 @@ List of parts for both base functionality and the extended functionality.
 * [Spade connectors Male AND Female 6.3mm](https://bit.ly/2Sjrkhu)
 
 Power Supply (select ONE of the methods below) - could use an old mobile charger if it is above 1.5A
-> * [5v 2A power supply](https://www.aliexpress.com/item/33012749903.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4) - **_Preferred method_**
-> * [5v AC Adaptor](https://bit.ly/3jWSrKa)
-> * [12v Power Supply](https://www.aliexpress.com/item/33012749903.html) should work only together with any of the following options: 
-> > * [12v to 5v stepdown USB output](https://www.aliexpress.com/item/32525175131.html) 
-> > * [12v to 9v stepdown](https://www.aliexpress.com/item/1005001534605959.html)
+* [5v 2A power supply](https://www.aliexpress.com/item/33012749903.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4) - **_Preferred method_**
+* [5v AC Adaptor](https://bit.ly/3jWSrKa)
+* [12v Power Supply](https://www.aliexpress.com/item/33012749903.html) should work only together with any of the following options: 
+> * [12v to 5v stepdown USB output](https://www.aliexpress.com/item/32525175131.html) 
+> * [12v to 9v stepdown](https://www.aliexpress.com/item/1005001534605959.html)
+
 * [Heat-shrink](https://bit.ly/2PQdnqt)
 
 Check through the discord for any additional cable management parts you may like
+
+***
 
 ## Extended Parts
 * [RobotDYN dimmer module - Dimmer 4A-400V](https://bit.ly/3xhTwQy)
@@ -31,6 +34,7 @@ Check through the discord for any additional cable management parts you may like
 > * [Fitting - 6mm](https://a.aliexpress.com/_vcLoZM) OR alternatively [Fitting - 10mm/PE](https://www.aliexpress.com/item/4001338085412.html)
 > * [Hose - either 4mm/10mm or 5mm/10mm](https://www.aliexpress.com/item/1005003157483270.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
 > * [Clamps](https://www.aliexpress.com/item/1005003341137707.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
+* PTFE tape for sealing fittings (cheaper to get from a local hardware store.
 * [Load Cells - HX711 x 2 AND 500g load cell x 2](https://www.aliexpress.com/item/32670225988.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
 
 # 1.1 TOOLS
