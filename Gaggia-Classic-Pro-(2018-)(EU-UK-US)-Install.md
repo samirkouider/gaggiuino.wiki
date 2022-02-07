@@ -228,14 +228,14 @@ It's advisable after making the connections and just before connecting the trans
 ### 2.1.6 Pressure Transducer Config
 
 # 3.0 Appendix
-# 3.1 Schematics & Diagrams
-## Schematics
+## 3.1 Schematics & Diagrams
+### Schematics
 [GAGGIA Classic Pro](https://github.com/Zer0-bit/gaggiuino/blob/release-0.2.2/schematics/gcp-schematics.png)
 
-## Diagrams
+### Diagrams
 [GAGGIA Classic Pro](https://github.com/Zer0-bit/gaggiuino/blob/release-0.2.2/schematics/GCP-CONNECTIONS-DIAGRAM.png)
 
-# 3.2 Component Wiring 
+## 3.2 Component Wiring 
 
 You can find the defined pins at the top of the .ino file.
 
@@ -267,7 +267,7 @@ All the other boards below will get their power from the arduino 5v / GND pins a
 | SO  | D4 |
 | CS  | D5 | 
 
-3. Relay WIRING 
+3. RELAY WIRING 
 
 | Relay | Arduino |
 | --- | --- |
@@ -276,7 +276,7 @@ All the other boards below will get their power from the arduino 5v / GND pins a
 
 Relay ports [1] and [2] are the high voltage circuit breaker
 
-4. Nextion WIRING
+4. NEXTION WIRING
 
 |Nextion | Arduino|
 | --- | --- |
@@ -319,12 +319,13 @@ Relay ports [1] and [2] are the high voltage circuit breaker
 
 ***
 
-## Soldering 
-* Take your time soldering perfectly (no balls)
+## 3.3 Recommendations
+### Soldering 
+* Take your time soldering perfectly (no air balls)
 * Use the "Western Union" splice 
 * Tin your wires.
 
-## Resources
+### Resources
 * GitHub: https://github.com/Zer0-bit/gaggiuino
 * Discord: https://discord.com/channels/890339612441063494/890339612441063497
 * Soldering 1: https://youtu.be/Fb7ONG08BUk
