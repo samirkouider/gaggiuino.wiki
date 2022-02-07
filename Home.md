@@ -8,9 +8,10 @@ Initially, it is expected your OPV has been tuned to 9bar. This can be done eith
 Find out your regional settings. The code can handle either 230v/50Hz (EU/UK) or 120V/60Hz (US). _THIS MUST BE CHANGED/CHECKED ON INITIAL BOOT UP FOR THE ACS SENSOR TO WORK._
 
 # SUMMARY STEPS OF MOD
-### Initial
+
 **Total estimated install time in hours; 3-6, depending on understanding and experience.**
 
+### Initial
 > * Purchase the parts listed, from Ali and expect a wait of 21 days. Any parts purchased anywhere else are done so at your own risk (they've not been tested).
 > * Connect test components described in the doc to Arduino - using the expansion board twist the ends of cables and connect to the screw terminals. At this point using DuPont connections is fine but please note later we will solder to the boards or pins.
 > * Flash Arduino and LCD with code.
