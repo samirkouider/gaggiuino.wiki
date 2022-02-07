@@ -151,11 +151,11 @@ Method 2 - Open the .HMI file using Nextion Editor and using the File menu uploa
 
 7. If everything looks good, move on to Installing into the Gaggia Classic Pro
 
+_**AGAIN!! Due to the way the Arduino design works as well as the nature of how the on-board ADC functions in order to avoid a loop in regards to the BREW MODE it's required to connect the pins A0 -> GND, this is only needed if the ACS712 sensor board is not connected to the Arduino.**_
+
 (INSERT IMAGE OF EXPECTED RESULTS).
 
 _**At this point if all the above works as expected you're ready to install it all inside the machine. For this we'll need to prepare some splitters that we'll use to connect to the Gaggia internals without introducing any permanent modifications so in the event of a desire to revert to stock it's a few disconnects away!**_
-
-_**AGAIN!! Due to the way the Arduino design works as well as the nature of how the on-board ADC functions in order to avoid a loop in regards to the BREW MODE it's required to connect the pins A0 -> GND, this is only needed if the ACS712 sensor board is not connected to the Arduino.**_
 
 # 2.1.0 INSTALL
 
