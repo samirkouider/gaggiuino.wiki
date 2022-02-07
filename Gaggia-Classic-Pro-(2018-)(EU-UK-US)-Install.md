@@ -241,6 +241,8 @@ It's advisable after making the connections and just before connecting the trans
 
 You can find the defined pins at the top of the .ino file.
 
+A suggestion on wiring; components that are inside same enclosure, the same connection can be linked. i.e solder a cable to the 5v pin then take the other end and solder to the 5V of the other component, from there take one cable to the Arduino. An alternative way is to  solder similar connections and apply heat-shrink before the exit to the machine then take one wire through the machine to the Arduino.
+
 1. POWER DELIVERY RECOMMENDATION
 
 Method 1 - If choosing to power the system using the AC adapter then the Arduino board and all the connected components will receive power by the means of the regulated 5v the AC adapter delivers through the USB port.
