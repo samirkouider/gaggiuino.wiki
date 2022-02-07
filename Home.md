@@ -10,7 +10,6 @@ Find out your regional settings. The code can handle either 230v/50Hz (EU/UK) or
 # SUMMARY STEPS OF MOD
 ### Initial
 > * Purchase the parts listed, from Ali and expect a wait of 21 days. Any parts purchased anywhere else are done so at your own risk (they've not been tested).
-> * Create piggyback cables.
 > * Connect test components described in the doc to Arduino - using the expansion board twist the ends of cables and connect to the screw terminals. At this point using DuPont connections is fine but please note later we will solder to the boards or pins.
 > * Flash Arduino and LCD with code.
 > * Plug in and test - check for an accurate room temp reading.
@@ -22,7 +21,7 @@ Find out your regional settings. The code can handle either 230v/50Hz (EU/UK) or
 > * Swap out thermocouple - ease out the boiler (don't fully remove it) in order to gain more access.
 > * Install the max temp board - isolate the board using an enclosure or tape it up after wiring.
 > * Place and wire relay - sit/attach the back plate or relay on the body of the machine, add some thermal paste.
-> * Determine piggyback cable from the switch points.
+> * Create piggyback cables. Determine what switch points to piggyback from.
 > * Wire in power delivery method - isolate the board using an enclosure or tape it up after wiring.
 > * Test.
 
