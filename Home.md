@@ -9,7 +9,7 @@ Find out your regional settings. The code can handle either 230v/50Hz (EU/UK) or
 
 # SUMMARY STEPS OF MOD
 
-**Total estimated install time in hours; 3-6 (depending on understanding and experience).**
+**Total estimated install time in hours; 3-7 (depending on understanding and experience).**
 
 ### Initial
 > * Purchase the parts listed, from Ali and expect a wait of 21 days. Any parts purchased anywhere else are done so at your own risk (they've not been tested).
