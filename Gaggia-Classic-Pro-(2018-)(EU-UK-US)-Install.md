@@ -228,14 +228,14 @@ It's advisable after making the connections and just before connecting the trans
 ### 2.1.6 Pressure Transducer Config
 
 # 3.0 Appendix
-## 3.1 Schematics & Diagrams
+## 3.0.1 Schematics & Diagrams
 ### Schematics
 [GAGGIA Classic Pro](https://github.com/Zer0-bit/gaggiuino/blob/release-0.2.2/schematics/gcp-schematics.png)
 
 ### Diagrams
 [GAGGIA Classic Pro](https://github.com/Zer0-bit/gaggiuino/blob/release-0.2.2/schematics/GCP-CONNECTIONS-DIAGRAM.png)
 
-## 3.2 Component Wiring 
+## 3.0.2 Component Wiring 
 
 You can find the defined pins at the top of the .ino file.
 
@@ -319,7 +319,7 @@ Relay ports [1] and [2] are the high voltage circuit breaker
 
 ***
 
-## 3.3 Recommendations
+## 3.0.3 Recommendations
 ### Soldering 
 * Take your time soldering perfectly (no air balls)
 * Use the "Western Union" splice 
