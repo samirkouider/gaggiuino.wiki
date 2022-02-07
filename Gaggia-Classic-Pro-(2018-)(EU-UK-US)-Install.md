@@ -195,6 +195,10 @@ Prepare 2 more 10cm cables( also colour coded accordingly) which should be crimp
  
 Connect the front panel cables to any of the free male ends of the splitters as well, black one for the negative cable and red for the positive one (on my machine the positive is having 2 cables crimped together).
 
+On your selected power supply see appendix for wiring.
+
+If using the 5v PS - the 2 AC IN ports will be where one of your red or black piggyback cable go it doesn't matter which way round (yes, you need to fiddle about getting wires in and solder correctly - recommended to trim, twist, tin and apply heat shrink).
+
 Now you're ready to connect everything to the arduino like you did it when testing everything, one piece of advice would be to solder all the Arduino connected cables as during the machine operation there is quite a bit of vibration and that can introduce all sorts of noise/frequent disconnects to certain pins which will lead to unexplained behaviours.
 
 ### 2.1.2 Thermocouple and MAX6675 Config 
@@ -238,6 +242,11 @@ You can find the defined pins at the top of the .ino file.
 1. POWER DELIVERY RECOMMENDATION
 
 Method 1 - If choosing to power the system using the AC adapter then the Arduino board and all the connected components will receive power by the means of the regulated 5v the AC adapter delivers through the USB port.
+
+| PS | Arduino | 
+| --- | --- |
+| VCC OUT | 5v | 
+| GND OUT | GND |
 
 Method 2 - If powering using the [ 12v ] power supply module + [ 9v ] step-down convertor follow the bellow scheme:
 
@@ -300,7 +309,7 @@ Relay ports [1] and [2] are the high voltage circuit breaker
 | Z-C | D2 |
 | PSM | D9 |
 
-8. TRASDUCER WIRING
+8. TRANSDUCER WIRING
 
 | Transducer | Arduino |
 | --- | --- |
