@@ -68,6 +68,13 @@ Note 2 - The 5v/GND Arduino board pins will be shared between all the connected 
 
 ## 2.0.1 Arduino Config 
 Place Arduino into the expansion board the correct way round. Power it through USB adapter for now during the testing phase.
+
+(INSERT IMAGE)
+
+If you have to solder your pins then take the time now to get your soldering perfect. It'll save time in the long run. 
+
+_**Attention! You are not soldering the Arduino to the expansion board itself. You are only soldering the pins to the Arduino and pins to the expansion board. The Arduino then just sits/connects into the expansion board pins.**_
+
 (INSERT IMAGE)
 
 For the below section you are using **AWG26** cable to connect to the Arduino board. 
@@ -179,11 +186,6 @@ For each of the components we want to start guesstimating on cable length. You c
 ## Base Functionality
 
 ### 2.1.1 Power Delivery
-Place Arduino into the expansion board the correct way round. If you had to solder your pins then take the time now to get your soldering perfect. It'll save time in the long run. 
-
-_**Attention! You are not soldering the Arduino to the expansion board itself. You are only soldering the pins to the Arduino and pins to the expansion board. The Arduino then just connects into the expansion board through the use of the pins.**_
-
-(INSERT IMAGE)
 
 Prepare 2 splitters like in the below image using the AWG18 cable, be sure one splitter to be black(negative) and one red(positive)
 
