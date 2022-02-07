@@ -37,6 +37,8 @@ Check through the discord for any additional cable management parts you may like
 * PTFE aka teflon aka plumbers tape for sealing fittings (cheaper to get from a local hardware store)
 * Load Cells - [HX711 AND 500g Load Cells](https://www.aliexpress.com/item/32670225988.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4) - _**TWO OF EACH**_
 
+* Min 32GB microSD card
+
 # 1.1 TOOLS
 List of **suggested** tools you're going to need for the complete install.
 * Heat gun
@@ -51,13 +53,13 @@ List of **suggested** tools you're going to need for the complete install.
 *** 
 
 # 2.0.0 TEST INSTALL
-We are not installing inside the machine yet and we are doing minimal soldering at this point. We just want to test as much as we can before installing inside the machine. This step makes sure we've not got any duds from a base functionality point of view.
+We are not installing inside the machine yet and we are doing minimal soldering at this point. We just want to test as much as we can to make sure we've not got any duds from a base functionality point of view.
 
-We need to understand what goes where. The schematics aren't really rocket science but for someone who's never disassembled or has no experience working with electrical circuits it might get confusing really fast so I will try to describe it as simple as possible. First let's check that the setup works as expected while outside the machine so you don't have it all installed and realise just afterwards it's not reading any temperature because of a faulty component or the relay doesn't switch between the ON/OFF modes.
+We need to understand what goes where. The schematics aren't really rocket science but for someone who's never disassembled or has no experience working with electrical circuits it might get confusing really fast. 
 
-You should see temp readings on your screen if everything went according to plan.
+Test the thermocouple/relay combo operation, apply some heat to the thermocouple end and see whether the relay led operates in HIGH/LOW modes.
 
-Don't forget to test the thermocouple/relay combo operation, apply some heat to the thermocouple end and see whether the relay led operates in HIGH/LOW modes
+After testing you should see temp readings on your screen if everything went according to plan (you may get a brew loop and that is expected behaviour if there is nothing connected to A0).
 
 _**Due to the way the Arduino design works as well as the nature of how the on-board ADC functions in order to avoid a loop in regards to the BREW MODE it's required to connect the pins A0 -> GND, this is only needed if the ACS712 sensor board is not connected to the Arduino.**_
 
@@ -65,17 +67,24 @@ Note 1 - No permanent connections are needed during testing so no soldering need
 
 Note 2 - The 5v/GND Arduino board pins will be shared between all the connected devices.
 
-## Base Functions
+## Base Functionality
 
 ### 2.0.1 Arduino Config 
-Place Arduino into the expansion board the correct way round. 
+Place Arduino into the expansion board the correct way round. Power it through USB adapter for now during the testing phase.
 (INSERT IMAGE)
 
 For the below section you are using **AWG26** cable to connect to the Arduino board. 
 
-### 2.0.2 Maxx Config refer to the appendix wiring.
-### 2.0.3 Nextion Config refer to the appendix wiring.
-### 2.0.4 Relay Config refer to the appendix wiring.
+### 2.0.2 MAX6675 Config - refer to the appendix 3.2 for component wiring.
+You should have bought and received a MAX6675 board which comes with a test thermocouple. We're swapping this for the "C-M4 screw K-Type thermocouple sensor" as this is what will be replacing the original that's in the machine.
+ 
+### 2.0.3 Nextion Config - refer to the appendix 3.2 for component wiring.
+The correct screen size is 2.4". If yours does not have markings for wiring then please see below image
+(INSERT IMAGE)
+
+### 2.0.4 Relay Config - refer to the appendix 3.2 for component wiring.
+This relay is what manages the temp by cutting the voltage when the thermocouple is at a set temp. 
+
 ### 2.0.5 Finalise test config - Flash Arduino and Nextion
 Plug the Arduino board in to PC/Mac using the mini USB cable that came with it and upload the code to the Arduino board.
 Note: Uploading won't work with the LCD connected
