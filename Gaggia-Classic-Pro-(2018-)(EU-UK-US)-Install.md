@@ -102,6 +102,8 @@ Test (INSERT IMAGE OF EXPECTED RESULTS).
 
 _**At this point if all the above works as expected you're ready to install it all inside the machine. For this we'll need to prepare some splitters that we'll use to connect to the Gaggia internals without introducing any permanent modifications so in the event of a desire to revert to stock it's a few disconnects away!**_
 
+_**AGAIN!! Due to the way the Arduino design works as well as the nature of how the on-board ADC functions in order to avoid a loop in regards to the BREW MODE it's required to connect the pins A0 -> GND, this is only needed if the ACS712 sensor board is not connected to the Arduino.**_
+
 # 2.1.0 INSTALL
 At this point you want to undo everything as we will now install into the machine. 
 
@@ -158,8 +160,10 @@ The image above is provided as a reference to understand how the connection thro
 Installing the pressure transducer. The pressure sensor will be tapping into the hose connecting the pump outlet and the boiler inlet, the way people connect it is up to individuals, i would generally advise to take out the original hose and use the one ordered together with the pressure sensor, cut a similarly sized one out of the bought one and use the rest of the left length as additional transducer buffer.
 It's advisable after making the connections and just before connecting the transducer itself turn on the machine and while cold engage the pump to fill the transducer hose with water as well, leaving a lot of air in the system might play funny with the readings.
 
+### 2.1.6 Pressure Transducer Config
+
 # 3.0 Appendix
-# 3.1 Schematics & diagrams
+# 3.1 Schematics & Diagrams
 ## Schematics
 [GAGGIA Classic Pro](https://github.com/Zer0-bit/gaggiuino/blob/release-0.2.2/schematics/gcp-schematics.png)
 
