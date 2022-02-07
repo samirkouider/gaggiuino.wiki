@@ -9,13 +9,15 @@ Find out your regional settings. The code can handle either 230v/50Hz (EU/UK) or
 
 # SUMMARY STEPS OF MOD
 ### Initial
+**Total estimated install time in hours; 3-6, depending on understanding and experience.**
+
 > * Purchase the parts listed, from Ali and expect a wait of 21 days. Any parts purchased anywhere else are done so at your own risk (they've not been tested).
 > * Connect test components described in the doc to Arduino - using the expansion board twist the ends of cables and connect to the screw terminals. At this point using DuPont connections is fine but please note later we will solder to the boards or pins.
 > * Flash Arduino and LCD with code.
 > * Plug in and test - check for an accurate room temp reading.
 
 ### Base
-**Estimated install time in hours 1-3, depending on understanding and experience.**
+**Estimated install time in hours; 2-4, depending on understanding and experience.**
 
 > * Plan out where the components will sit inside the machine to determine cable length.
 > * Swap out thermocouple - ease out the boiler (don't fully remove it) in order to gain more access.
@@ -26,7 +28,7 @@ Find out your regional settings. The code can handle either 230v/50Hz (EU/UK) or
 > * Test.
 
 ### Extended
-**Estimated install time in hours 0.5-2, depending on understanding and experience.**
+**Estimated install time in hours; 1-3, depending on understanding and experience.**
 
 > * If you have the eco timer, disable it.
 > * Install ACS - isolate the board using an enclosure or tape it up after wiring.
