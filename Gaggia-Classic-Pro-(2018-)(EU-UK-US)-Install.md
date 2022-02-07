@@ -37,8 +37,6 @@ Check through the discord for any additional cable management parts you may like
 * PTFE aka teflon aka plumbers tape for sealing fittings (cheaper to get from a local hardware store)
 * Load Cells - [HX711 AND 500g Load Cells](https://www.aliexpress.com/item/32670225988.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4) - _**TWO OF EACH**_
 
-* Min 32GB microSD card
-
 # 1.1 TOOLS
 List of **suggested** tools you're going to need for the complete install.
 * Heat gun
@@ -49,6 +47,7 @@ List of **suggested** tools you're going to need for the complete install.
 * Crimpers
 * Pliers 
 * Vice grip
+* Min 32GB microSD card
 
 *** 
 
