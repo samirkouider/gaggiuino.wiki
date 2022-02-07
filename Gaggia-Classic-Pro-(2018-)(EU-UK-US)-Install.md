@@ -109,23 +109,30 @@ At this point you want to undo everything as we will now install into the machin
 All components except the Arduino and LCD will be internal to the machine. Remember this when wiring the LCD. 
 For each of the components we want to start guesstimating on cable length. You can do this by placing components where you want to place them. Close together components can share similar wiring i.e 5v and GND.
 
-!! WARNING !!
+***
 
-Do not underestimate the danger of electricity or overestimate your ability to work around it. 
-Only start working on your machine while it's completely disconnected from the mains power socket, also by agreeing to follow the below guide I cannot be deemed responsible for any of the damage you induce to your house appliances, yourself, your cat, friend or gold fish and it will be entirely your fault!
+_**!! WARNING !!**_
 
-!!! Triple check your machine is disconnected from any power sources, even better just pull the power cable out of it!!!
+_**Do not underestimate the danger of electricity or overestimate your ability to work around it.**_
+
+_**Triple check your machine is disconnected from any power sources, even better just pull the power cable out of it!!!**_
+
+_**Only start working on your machine while it's completely disconnected from the mains power socket, also by agreeing to follow the below guide I cannot be deemed responsible for any of the damage you induce to your house appliances, yourself, your cat, friend or gold fish and it will be entirely your fault! **_
+
+***
 
 ## Base Functionality
 
 ### 2.1.1 Power Delivery
-Place Arduino into the expansion board the correct way round. (INSERT IMAGE)
-Take off the top cover by unscrewing the 2 top screws. You should be able to see something similar to the below image minus the SSR relay:
+Place Arduino into the expansion board the correct way round. If you had to solder your pins then take the time now to get your soldering perfect. It'll save time in the long run. 
+
+_**Attention! You are not soldering the Arduino to the expansion board itself. You are only soldering the pins to the Arduino and pins to the expansion board. The Arduino then just connects into the expansion board through the use of the pins.**_
+
 (INSERT IMAGE)
 
 Prepare 2 splitters like in the below image using the AWG18 cable, be sure one splitter to be black(negative) and one red(positive)
 
-Be sure to mark your top left power connector so you don't mix them up ( even though it's not that hard to understand which one is which)
+Take off the top cover of your machine by unscrewing the 2 top screws. Be sure to mark your top left power connector so you don't mix them up (even though it's not that hard to understand which one is which).
 
 Prepare 2 more 10cm cables( also colour coded accordingly) which should be crimpled with M/F spade connectors at each end, the female end will go in Gaggia's front panel and the male end will go to the female end of the previously prepared (2) splitters, as below:
 
@@ -136,7 +143,7 @@ Connect the front panel cables to any of the free male ends of the splitters as 
 Now you're ready to connect everything to the arduino like you did it when testing everything, one piece of advice would be to solder all the Arduino connected cables as during the machine operation there is quite a bit of vibration and that can introduce all sorts of noise/frequent disconnects to certain pins which will lead to unexplained behaviours.
 
 ### 2.1.2 Thermocouple and MAX6675 Config 
-Detach the boiler (don't remove completely) and replace the original thermocouple with the  MAX6675 to expansion board. Be sure to apply some thermal paste (just a teeny tiny bit) on the thermocouple _**threads**_. Also it is important to tighten to barely fingertip strength. 
+Detach the boiler (don't remove completely) and replace the original thermocouple with the  MAX6675 to expansion board. Be sure to apply some thermal paste (just a teeny tiny bit) on the thermocouple _**threads**_. Also it is important to barely tighten the m4 bolt at fingertip strength. 
 
 (INSERT IMAGE)
 
@@ -151,7 +158,7 @@ So you end up having them connected like this: (INSERT IMAGE)
 While installing the ACS712 Hall current sensor please note in the photo below the way the sensor faces the camera and how the cable passthrough is done with the cable originally connected to the middle slot front panel brew button (1). It's a short cable connecting the brew button with the steam button, we leave it connected to the steam button but the end which was connected to the middle slot of the brew button connects now to the top port of the ACS712 board (1) and then the exit (2) port of the ACS712 board feeds a cable to the original front panel brew button position.
 It is important to connect the cables properly as the sensor has a polarity and when incorrectly connected outputs a negative value! Another VERY important aspect is to have the board connected just as shown in the picture (location and position) as well as only the necessary cables connected to the sensor board itself, no additional wires(high or low voltage) should be positioned anywhere around the hall effect sensor as this will most likely create unexpected reads that will confuse the program. A easy way to understand whether your program has false readings is if the shot timer keeps starting randomly when the machine is in idle state.
 
-PLEASE DON'T FORGET TO INSULATE THE ACS SENSOR WHEN STICKING IT TO THE GAGGIA BODY, STAINLESS STEEL IS A GREAT ELECTRICAL CONDUCTOR!
+_**INSULATE THE ACS SENSOR WHEN STICKING IT TO THE GAGGIA BODY, CONTACT WITH THE STAINLESS STEEL WILL CAUSE DAMAGE AS IT IS A GREAT ELECTRICAL CONDUCTOR!**_
 
 ### 2.1.5 RobotDYN Dimmer Config
 
