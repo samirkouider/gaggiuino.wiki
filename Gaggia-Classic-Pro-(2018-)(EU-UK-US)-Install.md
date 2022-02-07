@@ -66,48 +66,98 @@ Note 1 - No permanent connections are needed during testing so no soldering need
 
 Note 2 - The 5v/GND Arduino board pins will be shared between all the connected devices.
 
-## Base Functionality
-
-### 2.0.1 Arduino Config 
+## 2.0.1 Arduino Config 
 Place Arduino into the expansion board the correct way round. Power it through USB adapter for now during the testing phase.
 (INSERT IMAGE)
 
 For the below section you are using **AWG26** cable to connect to the Arduino board. 
 
-### 2.0.2 MAX6675 Config - refer to the appendix 3.2 for component wiring.
+## 2.0.2 MAX6675 Config - refer to the appendix 3.2 for component wiring.
 You should have bought and received a MAX6675 board which comes with a test thermocouple. We're swapping this for the "C-M4 screw K-Type thermocouple sensor" as this is what will be replacing the original that's in the machine.
  
-### 2.0.3 Nextion Config - refer to the appendix 3.2 for component wiring.
-The correct screen size is 2.4". If yours does not have markings for wiring then please see below image
 (INSERT IMAGE)
 
-### 2.0.4 Relay Config - refer to the appendix 3.2 for component wiring.
+## 2.0.3 Nextion Config - refer to the appendix 3.2 for component wiring.
+The correct screen size is 2.4". If yours does not have markings for wiring then please see below image
+
+(INSERT IMAGE)
+
+## 2.0.4 Relay Config - refer to the appendix 3.2 for component wiring.
 This relay is what manages the temp by cutting the voltage when the thermocouple is at a set temp. 
 
-### 2.0.5 Finalise test config - Flash Arduino and Nextion
+(INSERT IMAGE)
+
+## 2.0.5 Software Install - Flash Arduino and Nextion
+
+### Arduino Software Upload
 Plug the Arduino board in to PC/Mac using the mini USB cable that came with it and upload the code to the Arduino board.
 Note: Uploading won't work with the LCD connected
 
-Uploading the LCD ROM code - note: Card needs to be FAT32 formatted
+1. Download/Install Arduino IDE
+2. Download/Install CH340 USB Driver for the Arduino Nano (the linked driver is the one needed for the knock-off board available through aliexpress)
+3. Download the latest version of Gaggiuino.  Copy the unzipped files to an easily accessible location
+4. Add Standard Libraries:
+* Click Sketch\Include Libraries\Manage Libraries
+* Type in the Library name and install most recent version
+* Install 2 Libraries:
+* * Easy Nextion Library
+* * MAX6675 by Adafruit
+ 
+(INSERT IMAGE)
 
+(INSERT IMAGE)
+ 
+5. Add External Libraries:
+* Download Library Zip Files:
+* * ACS712 
+* * RBD Dimmer
+**Must be UnZipped** Files to the Arduino Library folder (default path is located in your local documents folder.  You should see the added libraries from step 4 here as well.)
+6. Open Gaggiuino.ino (located in Gaggiuino folder from step 3). If prompted to create a sketch folder, press OK
+7. Unplug the LCD from our Arduino Board mock setup
+8. Plug the Arduino in via USB cable (must be a data transfer cable, not just a power cable)
+9. Set Board, Processor, Port:  Navigate to “Tools” in the top menu: 
+* Board: “Arduino Nano”
+* Processor: “ATmega328P”
+* * Use the “Old Bootloader” version, but results may vary depending on your hardware.
+* * When plugged in and the “port” section should be active and something should be selected.  If not manually select the port that contains the Arduino.  Mine was on “Com4”. Try unplugging then plugging in again if it doesn't work.
+
+(INSERT IMAGE)
+ 
+10. Press Upload (***Make sure LCD is UNPLUGGED before uploading otherwise upload will fail***)
+
+(INSERT IMAGE)
+ 
+11. If upload is Successful, unplug Arduino Board from computer
+
+### Flashing the Nextion LCD Software Upload
+
+_Uploading the LCD ROM code - note: Card needs to be FAT32 formatted_
 Method 1 - Download and unzip the *.tft file on a FAT32 formatted microSD card and upload on the LCD panel using the onboard card reader.
 
-Method2 - Open the .HMI file using Nextion Editor and using the File menu upload it on a microSD card
-
-After the upload is finished get take out the microSD card and turn the power off then back on.
+Method 2 - Open the .HMI file using Nextion Editor and using the File menu upload it on a microSD card
 
 (INSERT HOW TO WITH IMAGES)
-Test (INSERT IMAGE OF EXPECTED RESULTS).
+
+1. Plug LCD back into Arduino Board Setup
+2. Locate “nextion-discovery-lcd.tft” or “nextion-basic-lcd.tft” (depends on what you purchased)
+3. Copy the file to a FAT32 formatted MicroSD card
+* If on Mac for some reason it adds a second file beginning with a "." use terminal to remove that file.
+4. Insert MicroSD card into Nextion display
+5. Power on the Arduino Board Setup and installation should occur automatically
+6. Once “successed” Reboot the Arduino
+* At this point you should now see the Gaggiuino project on the LCD
+* If your connections are all right (and well secured), you should see a temperature reading from the thermocouple
+* Try applying heat with your hand and you should see the temperature respond (if not, I recommend confirming all connections are correct and adequately tightened.  Mine did not respond at first and turned out one of the connections to the Arduino board was not tight enough)
+
+7. If everything looks good, move on to Installing into the Gaggia Classic Pro
+
+(INSERT IMAGE OF EXPECTED RESULTS).
 
 _**At this point if all the above works as expected you're ready to install it all inside the machine. For this we'll need to prepare some splitters that we'll use to connect to the Gaggia internals without introducing any permanent modifications so in the event of a desire to revert to stock it's a few disconnects away!**_
 
 _**AGAIN!! Due to the way the Arduino design works as well as the nature of how the on-board ADC functions in order to avoid a loop in regards to the BREW MODE it's required to connect the pins A0 -> GND, this is only needed if the ACS712 sensor board is not connected to the Arduino.**_
 
 # 2.1.0 INSTALL
-At this point you want to undo everything as we will now install into the machine. 
-
-All components except the Arduino and LCD will be internal to the machine. Remember this when wiring the LCD. 
-For each of the components we want to start guesstimating on cable length. You can do this by placing components where you want to place them. Close together components can share similar wiring i.e 5v and GND.
 
 ***
 
@@ -120,6 +170,11 @@ _**Triple check your machine is disconnected from any power sources, even better
 _**Only start working on your machine while it's completely disconnected from the mains power socket, also by agreeing to follow the below guide I cannot be deemed responsible for any of the damage you induce to your house appliances, yourself, your cat, friend or gold fish and it will be entirely your fault! **_
 
 ***
+
+At this point you want to undo everything as we will now install into the machine. 
+
+All components except the Arduino and LCD will be internal to the machine. Remember this when wiring the LCD. 
+For each of the components we want to start guesstimating on cable length. You can do this by placing components where you want to place them. Close together components can share similar wiring i.e 5v and GND.
 
 ## Base Functionality
 
