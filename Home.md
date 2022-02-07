@@ -9,7 +9,7 @@ Find out your regional settings. The code can handle either 230v/50Hz (EU/UK) or
 
 # SUMMARY STEPS OF MOD
 
-**Total estimated install time in hours; 3-7 (depending on understanding and experience).**
+**Total estimated install time will be based on understanding and experience.**
 
 ### Initial
 > * Purchase the parts listed, from Ali and expect a wait of 21 days. Any parts purchased anywhere else are done so at your own risk (they've not been tested).
@@ -18,7 +18,6 @@ Find out your regional settings. The code can handle either 230v/50Hz (EU/UK) or
 > * Plug in and test - check for an accurate room temp reading.
 
 ### Base
-**Estimated install time in hours; 2-4 (depending on understanding and experience).**
 
 > * Plan out where the components will sit inside the machine to determine cable length.
 > * Swap out thermocouple - ease out the boiler (don't fully remove it) in order to gain more access.
@@ -29,7 +28,6 @@ Find out your regional settings. The code can handle either 230v/50Hz (EU/UK) or
 > * Test.
 
 ### Extended
-**Estimated install time in hours; 1-3 (depending on understanding and experience).**
 
 > * If you have the eco timer, disable it.
 > * Install ACS - isolate the board using an enclosure or tape it up after wiring.
