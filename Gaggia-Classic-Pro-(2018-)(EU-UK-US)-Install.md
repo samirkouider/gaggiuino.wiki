@@ -69,13 +69,17 @@ Note 2 - The 5v/GND Arduino board pins will be shared between all the connected 
 ## 2.0.1 Arduino Config 
 Place Arduino into the expansion board the correct way round. Power it through USB adapter for now during the testing phase.
 
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/arduino-soldering.jpg" width="100" height="100">
+Image of Arduino with pins soldered:
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/arduino-soldering.jpg" width="300" height="150">
+
+Image of expansion with pins solder:
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/expansion.png" width="300" height="150">
+
+Make sure the terminals are correct way round and place the Arduino into the expansion board.
 
 If you have to solder your pins then take the time now to get your soldering perfect. It'll save time in the long run. 
 
 _**Attention! You are not soldering the Arduino to the expansion board itself. You are only soldering the pins to the Arduino and pins to the expansion board. The Arduino then just sits/connects into the expansion board pins.**_
-
-(INSERT IMAGE)
 
 For the below section you are using **AWG26** cable to connect to the Arduino board. 
 
@@ -193,7 +197,8 @@ Take off the top cover of your machine by unscrewing the 2 top screws. Be sure t
 
 Prepare 2 more 10cm cables( also colour coded accordingly) which should be crimpled with M/F spade connectors at each end, the female end will go in Gaggia's front panel and the male end will go to the female end of the previously prepared (2) splitters, as below:
 
-(INSERT IMAGE)
+UK piggyback from switch locations:
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ACS-UK-WIRING.jpg" width="300" height="150">
  
 Connect the front panel cables to any of the free male ends of the splitters as well, black one for the negative cable and red for the positive one (on my machine the positive is having 2 cables crimped together).
 
