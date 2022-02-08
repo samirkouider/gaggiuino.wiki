@@ -70,9 +70,11 @@ Note 2 - The 5v/GND Arduino board pins will be shared between all the connected 
 Place Arduino into the expansion board the correct way round. Power it through USB adapter for now during the testing phase.
 
 Image of Arduino with pins soldered:
+
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/arduino-soldering.jpg" width="300" height="150">
 
 Image of expansion with pins solder:
+
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/expansion.png" width="300" height="150">
 
 Make sure the terminals are correct way round and place the Arduino into the expansion board.
@@ -198,8 +200,8 @@ Take off the top cover of your machine by unscrewing the 2 top screws. Be sure t
 Prepare 2 more 10cm cables( also colour coded accordingly) which should be crimpled with M/F spade connectors at each end, the female end will go in Gaggia's front panel and the male end will go to the female end of the previously prepared (2) splitters, as below:
 
 UK piggyback from switch locations:
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ACS-UK-WIRING.jpg" width="300" height="150">
- 
+
+
 Connect the front panel cables to any of the free male ends of the splitters as well, black one for the negative cable and red for the positive one (on my machine the positive is having 2 cables crimped together).
 
 On your selected power supply see appendix for wiring.
@@ -224,7 +226,11 @@ So you end up having them connected like this: (INSERT IMAGE)
 While installing the ACS712 Hall current sensor please note in the photo below the way the sensor faces the camera and how the cable passthrough is done with the cable originally connected to the middle slot front panel brew button (1). It's a short cable connecting the brew button with the steam button, we leave it connected to the steam button but the end which was connected to the middle slot of the brew button connects now to the top port of the ACS712 board (1) and then the exit (2) port of the ACS712 board feeds a cable to the original front panel brew button position.
 It is important to connect the cables properly as the sensor has a polarity and when incorrectly connected outputs a negative value! Another VERY important aspect is to have the board connected just as shown in the picture (location and position) as well as only the necessary cables connected to the sensor board itself, no additional wires(high or low voltage) should be positioned anywhere around the hall effect sensor as this will most likely create unexpected reads that will confuse the program. A easy way to understand whether your program has false readings is if the shot timer keeps starting randomly when the machine is in idle state.
 
-_**INSULATE THE ACS SENSOR WHEN STICKING IT TO THE GAGGIA BODY, CONTACT WITH THE STAINLESS STEEL WILL CAUSE DAMAGE AS IT IS A GREAT ELECTRICAL CONDUCTOR!**_
+Image of UK ACS wiring
+
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ACS-UK-WIRING.jpg" width="300" height="150">
+
+_**INSULATE THE ACS SENSOR BY APPLYING INSULATION TAPE TO THE BACK OF THE BOARD OR PUT IT INSIDE AN ENCLOSURE. TAKE EXTRA CARE AND DO NOT LET EXPOSED METAL TOUCH THE GAGGIA BODY. CONTACT WITH THE STAINLESS STEEL WILL CAUSE DAMAGE AS IT IS A GREAT ELECTRICAL CONDUCTOR!**_
 
 ### 2.1.5 RobotDYN Dimmer Config
 
