@@ -188,11 +188,20 @@ For each of the components we want to start guesstimating on cable length. You c
 
 ### 2.1.1 Power Delivery
 
-Prepare 2 splitters like in the below image using the AWG18 cable, be sure one splitter to be black(negative) and one red(positive)
-
 Take off the top cover of your machine by unscrewing the 2 top screws. Be sure to mark your top left power connector so you don't mix them up (even though it's not that hard to understand which one is which).
 
-Prepare 2 more 10cm cables( also colour coded accordingly) which should be crimpled with M/F spade connectors at each end, the female end will go in Gaggia's front panel and the male end will go to the female end of the previously prepared (2) splitters, as below:
+Prepare 4 cable:
+18/20AWG about 10cm 
+
+cables (GND BLACK, LIVE RED) which should be crimped with a male spade on one end and female spade on the other. The female end will go in Gaggia's front panel and the male end will go to the female end of the previously prepared (2) splitters, as below
+
+Prepare 2 splitters like in the below image using the 18AWG cable, be sure one splitter to be black(GND) and one red(LIVE)
+
+
+Connect the front panel cables to any of the free male ends of the splitters as well, black one for the negative cable and red for the positive one (on my machine the positive is having 2 cables crimped together).
+
+
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/red-piggyback-prep.jpg" width="600" height="450">
 
 UK piggyback from switch locations:
 
@@ -202,9 +211,8 @@ US piggyback from switch locations:
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/US-piggyback-power.jpg" width="600" height="450">
 
-Connect the front panel cables to any of the free male ends of the splitters as well, black one for the negative cable and red for the positive one (on my machine the positive is having 2 cables crimped together).
 
-On your selected power supply see appendix for wiring.
+On your selected power supply see appendix for wiring. 
 
 If using the 5v PS - the 2 AC IN ports will be where one of your red or black piggyback cable go it doesn't matter which way round (yes, you need to fiddle about getting wires in and solder correctly - recommended to trim, twist, tin and apply heat shrink).
 
@@ -224,18 +232,23 @@ Detach the boiler (don't remove completely) and replace the original thermocoupl
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/m4-thermo.jpg" width="600" height="450">
 
 ### 2.1.3 Relay Config 
-Prepare 2 cables you'll use to connect the cables disconnected from the thermostat to the port 1 and 2 of the SSR relay. Use the red cable for that. They shouldn't be too long, about 10cm will suffice, one end should be crimpled with a male spade connector and the loose end screwed to the relay and attach the relay to the machine case itself, I have no clue what screw size I used as i have just matched one by trial and error lol, but be sure to apply some thermal paste to the SSR backplate that will make contact with the metal case of the machine.
+Prepare 2 red 15AWG cables you'll use to connect to what was disconnected from the thermostat to the port 1 and 2 of the SSR relay. About 10cm will suffice, one end should be crimped with a male spade connector and the loose end should be bare stripped wire about 2cm exposed and screw down to the relay.  
 
-So you end up having them connected like this: (INSERT IMAGE)
+So you end up having them connected like this:
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/SSR-Relay-wiring.jpg" width="600" height="450">
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ssr-relay-attached.jpg" width="600" height="450">
 
+Use 15AWG
+
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ssr-test.jpg" width="600" height="450">
+
 ## Extended Functionality
 
 ### 2.1.3 ACS Sensor Config
 While installing the ACS712 Hall current sensor please note in the photo below the way the sensor faces the camera and how the cable passthrough is done with the cable originally connected to the middle slot front panel brew button (1). It's a short cable connecting the brew button with the steam button, we leave it connected to the steam button but the end which was connected to the middle slot of the brew button connects now to the top port of the ACS712 board (1) and then the exit (2) port of the ACS712 board feeds a cable to the original front panel brew button position.
+
 It is important to connect the cables properly as the sensor has a polarity and when incorrectly connected outputs a negative value! Another VERY important aspect is to have the board connected just as shown in the picture (location and position) as well as only the necessary cables connected to the sensor board itself, no additional wires(high or low voltage) should be positioned anywhere around the hall effect sensor as this will most likely create unexpected reads that will confuse the program. A easy way to understand whether your program has false readings is if the shot timer keeps starting randomly when the machine is in idle state.
 
 Image of UK ACS wiring
@@ -362,3 +375,5 @@ SOLDERING GUIDE
 * Soldering 1: https://youtu.be/Fb7ONG08BUk
 * Soldering 2: https://youtu.be/Fp37DPZVdRI
 * Nextion : https://nextion.tech/faq-items/using-nextion-microsd/
+
+* TODO PROPER CRIMPING OF SPADES
