@@ -90,7 +90,9 @@ For the below section you are using **AWG26** cable to connect to the Arduino bo
 ## 2.0.2 MAX6675 Config - refer to the appendix 3.2 for component wiring.
 You should have bought and received a MAX6675 board which comes with a test thermocouple. We're swapping this for the "C-M4 screw K-Type thermocouple sensor" as this is what will be replacing the original that's in the machine.
  
-(INSERT IMAGE)
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/Max6675-Connections-test.jpg" width="400" height="250">
+
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/Thermocouple-Connections-test-m4.jpg" width="400" height="250">
 
 ## 2.0.3 Nextion Config - refer to the appendix 3.2 for component wiring.
 The correct screen size is **2.4**". If yours does not have markings for wiring then please see below image
