@@ -1,3 +1,6 @@
+<img src="/wiki_images/5v-pd.jpg" width="300" height="150">
+
+
 # 1.0 PARTS
 List of parts for both base functionality and the extended functionality.
 ## Base Parts
