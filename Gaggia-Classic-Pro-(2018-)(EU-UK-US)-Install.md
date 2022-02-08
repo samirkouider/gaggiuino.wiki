@@ -1,6 +1,3 @@
-[[/wiki_images/5v-pd.jpg]]
-
-
 # 1.0 PARTS
 List of parts for both base functionality and the extended functionality.
 ## Base Parts
@@ -96,7 +93,7 @@ You should have bought and received a MAX6675 board which comes with a test ther
 (INSERT IMAGE)
 
 ## 2.0.3 Nextion Config - refer to the appendix 3.2 for component wiring.
-The correct screen size is 2.4". If yours does not have markings for wiring then please see below image
+The correct screen size is **2.4**". If yours does not have markings for wiring then please see below image
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/nextion-pins.png" width="300" height="150">
 
@@ -119,12 +116,7 @@ Note: Uploading won't work with the LCD connected
 * Type in the Library name and install most recent version
 * Install 2 Libraries:
 * * Easy Nextion Library
-* * MAX6675 by Adafruit
- 
-(INSERT IMAGE)
-
-(INSERT IMAGE)
- 
+* * MAX6675 by Ada-fruit
 5. Add External Libraries:
 * Download Library Zip Files:
 * * ACS712 
@@ -139,12 +131,9 @@ Note: Uploading won't work with the LCD connected
 * * Use the “Old Bootloader” version, but results may vary depending on your hardware.
 * * When plugged in and the “port” section should be active and something should be selected.  If not manually select the port that contains the Arduino.  Mine was on “Com4”. Try unplugging then plugging in again if it doesn't work.
 
-(INSERT IMAGE)
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/old-boot.png" width="300" height="150">
  
 10. Press Upload (***Make sure LCD is UNPLUGGED before uploading otherwise upload will fail***)
-
-(INSERT IMAGE)
- 
 11. If upload is Successful, unplug Arduino Board from computer
 
 ### Flashing the Nextion LCD Software Upload
@@ -153,8 +142,6 @@ _Uploading the LCD ROM code_
 Method 1 - Download and unzip the *.tft file on a FAT32(MS-DOS (FAT32)) formatted microSD card and upload on the LCD panel using the onboard card reader.
 
 Method 2 - Open the .HMI file using Nextion Editor and using the File menu upload it on a microSD card
-
-(INSERT HOW TO WITH IMAGES)
 
 1. Plug LCD back into Arduino Board Setup
 2. Locate “nextion-discovery-lcd.tft” or “nextion-basic-lcd.tft” (depends on what you purchased)
@@ -166,7 +153,6 @@ Method 2 - Open the .HMI file using Nextion Editor and using the File menu uploa
 * At this point you should now see the Gaggiuino project on the LCD
 * If your connections are all right (and well secured), you should see a temperature reading from the thermocouple
 * Try applying heat with your hand and you should see the temperature respond (if not, I recommend confirming all connections are correct and adequately tightened.  Mine did not respond at first and turned out one of the connections to the Arduino board was not tight enough)
-
 7. If everything looks good, move on to Installing into the Gaggia Classic Pro
 
 _**AGAIN!! Due to the way the Arduino design works as well as the nature of how the on-board ADC functions in order to avoid a loop in regards to the BREW MODE it's required to connect the pins A0 -> GND, this is only needed if the ACS712 sensor board is not connected to the Arduino.**_
@@ -206,11 +192,11 @@ Prepare 2 more 10cm cables( also colour coded accordingly) which should be crimp
 
 UK piggyback from switch locations:
 
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/UK-piggyback-power.JPG" width="600" height="350">
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/UK-piggyback-power.JPG" width="600" height="450">
 
 US piggyback from switch locations:
 
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/US-piggyback-power.jpg" width="600" height="350">
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/US-piggyback-power.jpg" width="600" height="450">
 
 Connect the front panel cables to any of the free male ends of the splitters as well, black one for the negative cable and red for the positive one (on my machine the positive is having 2 cables crimped together).
 
@@ -218,9 +204,9 @@ On your selected power supply see appendix for wiring.
 
 If using the 5v PS - the 2 AC IN ports will be where one of your red or black piggyback cable go it doesn't matter which way round (yes, you need to fiddle about getting wires in and solder correctly - recommended to trim, twist, tin and apply heat shrink).
 
-Do the following if you have the ECO version (the machine turns off automatically after 20mins)
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/5v-pd.jpg"600" height="350">
 
-Bridge your brew switch as per below 
+**_If you have the ECO version (the machine turns off automatically after 20mins) bridge your brew switch as per below:_**
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/eco-timer-bridge.jpg" width="600" height="350">
 
@@ -229,6 +215,8 @@ Now you're ready to connect everything to the arduino like you did it when testi
 ### 2.1.2 Thermocouple and MAX6675 Config 
 Detach the boiler (don't remove completely) and replace the original thermocouple with the  MAX6675 to expansion board. Be sure to apply some thermal paste (just a teeny tiny bit) on the thermocouple _**threads**_. Also it is important to barely tighten the m4 bolt at fingertip strength. 
 
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/Thermocouple-removal.jpg" width="600" height="350">
+
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/m4-thermo.jpg" width="600" height="350">
 
 ### 2.1.3 Relay Config 
@@ -236,9 +224,9 @@ Prepare 2 cables you'll use to connect the cables disconnected from the thermost
 
 So you end up having them connected like this: (INSERT IMAGE)
 
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/SSR-Relay-wiring.jpg" width="600" height="350">
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/SSR-Relay-wiring.jpg" width="600" height="450">
 
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ssr-relay-attached.jpg" width="600" height="350">
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ssr-relay-attached.jpg" width="600" height="450">
 
 ## Extended Functionality
 
