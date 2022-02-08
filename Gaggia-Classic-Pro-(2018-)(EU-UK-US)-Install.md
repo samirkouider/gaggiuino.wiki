@@ -71,6 +71,8 @@ Place Arduino into the expansion board the correct way round. Power it through U
 
 (INSERT IMAGE)
 
+replace ![ image](https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/arduino-soldering.jpg) with <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/arduino-soldering.jpg" width="100" height="100"
+
 If you have to solder your pins then take the time now to get your soldering perfect. It'll save time in the long run. 
 
 _**Attention! You are not soldering the Arduino to the expansion board itself. You are only soldering the pins to the Arduino and pins to the expansion board. The Arduino then just sits/connects into the expansion board pins.**_
