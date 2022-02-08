@@ -190,20 +190,13 @@ For each of the components we want to start guesstimating on cable length. You c
 
 Take off the top cover of your machine by unscrewing the 2 top screws. Be sure to mark your top left power connector so you don't mix them up (even though it's not that hard to understand which one is which).
 
-Prepare 4 cables with the below specs:
+Prepare 2 splitter cables with the below specs:
+The female end will go in Gaggia's front panel. One male splitter end will go into the connection that came out of the switch position the other male will be for some more wires further down.
 
-For the two below, the female end will go in Gaggia's front panel and the male end will go to the female end of the splitters detailed further down.
-1. * 1 x Black, 18/20AWG about 10cm, male spade end, female spade end
+1. 1 x Black splitter, 18/20AWG about 10cm, male end, male end
+2. 1 x Red splitter, 18/20AWG about 10cm, male end, male end
 
-2. * 1 x Red, 18/20AWG about 10cm, male spade end, female spade end
-
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/prep-psu-cable.jpg" width="600" height="450">
-
-3. 1 x Black splitter, 18/20AWG about 10cm, male end, exposed cable end
-
-4. 1 x Red splitter, 18/20AWG about 10cm, male end, exposed cable end
-
-Connect the front panel cables to any of the free male ends of the splitters as well, black one for the negative cable and red for the positive one (on my machine the positive is having 2 cables crimped together).
+Example of a splitter: (INSERT IMAGE)
 
 UK piggyback from switch locations:
 
@@ -215,7 +208,14 @@ US piggyback from switch locations:
 
 On your selected power supply see 3.0 Appendix for wiring to the Arduino. 
 
-If using the 5v PS - the 2 AC IN ports will be where one of your red or black piggyback cable go it doesn't matter which way round (yes, you need to fiddle about getting wires in and solder correctly - recommended to trim, twist, tin and apply heat shrink).
+Prepare two more cables with the below spec:
+
+1. 1 x Black, 18/20AWG about 10cm, female spade end, exposed end
+2. 1 x Red, 18/20AWG about 10cm, female spade end, exposed end
+
+Connect the female end to the male end of the panel cable from above step (match the colours)
+
+If using the 5v PS - the 2 AC IN ports will be where the exposed end of your red or black piggyback cable go, it doesn't matter which way round (yes, you need to fiddle about getting wires in and solder correctly - recommended to trim, twist, tin and apply heat shrink).
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/5v-pd.jpg" width="600" height="450">
 
