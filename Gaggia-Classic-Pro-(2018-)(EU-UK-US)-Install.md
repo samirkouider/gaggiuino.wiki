@@ -99,6 +99,8 @@ The correct screen size is **2.4**". If yours does not have markings for wiring 
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/nextion-pins.png" width="400" height="250">
 
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/nextion-test-basic.jpg" width="400" height="250">
+
 ## 2.0.4 Relay Config - refer to the appendix 3.2 for component wiring.
 This relay is what manages the temp by cutting the voltage when the thermocouple is at a set temp. 
 
