@@ -75,7 +75,7 @@ Image of Arduino with pins soldered:
 
 Image of expansion with pins (solder from the bottom):
 
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/expansion.png" width="300" height="150">
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/expansion.png" width="400" height="250">
 
 Make sure the terminals are correct way round and place the Arduino into the expansion board.
 
@@ -204,7 +204,7 @@ On your selected power supply see appendix for wiring.
 
 If using the 5v PS - the 2 AC IN ports will be where one of your red or black piggyback cable go it doesn't matter which way round (yes, you need to fiddle about getting wires in and solder correctly - recommended to trim, twist, tin and apply heat shrink).
 
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/5v-pd.jpg"600" height="350">
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/5v-pd.jpg" width="600" height="450">
 
 **_If you have the ECO version (the machine turns off automatically after 20mins) bridge your brew switch as per below:_**
 
