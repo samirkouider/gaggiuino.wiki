@@ -13,7 +13,7 @@ Find out your regional settings. The code can handle either 230v/50Hz (EU/UK) or
 
 Below is a pic of the mod with all the components
 
-[[(wiki_images/mod-wiring.jpg)]]
+[[/wiki_images/mod-wiring.jpg]]
 
 ### Initial
 > * Purchase the parts listed, from Ali and expect a wait of 21 days. Any parts purchased anywhere else are done so at your own risk (they've not been tested).
