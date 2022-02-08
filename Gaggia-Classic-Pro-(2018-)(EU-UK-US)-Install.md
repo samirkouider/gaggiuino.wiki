@@ -47,7 +47,7 @@ List of **suggested** tools you're going to need for the complete install.
 * Crimpers
 * Pliers 
 * Vice grip
-* Min 32GB microSD card
+* Max 32GB microSD card
 
 *** 
 
@@ -350,3 +350,4 @@ Relay ports [1] and [2] are the high voltage circuit breaker
 * Discord: https://discord.com/channels/890339612441063494/890339612441063497
 * Soldering 1: https://youtu.be/Fb7ONG08BUk
 * Soldering 2: https://youtu.be/Fp37DPZVdRI
+* Nextion : https://nextion.tech/faq-items/using-nextion-microsd/
