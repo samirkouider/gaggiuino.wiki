@@ -69,7 +69,7 @@ Note 2 - The 5v/GND Arduino board pins will be shared between all the connected 
 ## 2.0.1 Arduino Config 
 Place Arduino into the expansion board the correct way round. Power it through USB adapter for now during the testing phase.
 
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/arduino-soldering.jpg" width="100" height="100"
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/arduino-soldering.jpg" width="100" height="100">
 
 If you have to solder your pins then take the time now to get your soldering perfect. It'll save time in the long run. 
 
