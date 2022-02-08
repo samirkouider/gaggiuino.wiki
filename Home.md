@@ -11,6 +11,10 @@ Find out your regional settings. The code can handle either 230v/50Hz (EU/UK) or
 
 **Total estimated install time will be based on understanding and experience.**
 
+Below is a pic of the mod with all the components
+
+![](wiki_images/mod-wiring.jpg)
+
 ### Initial
 > * Purchase the parts listed, from Ali and expect a wait of 21 days. Any parts purchased anywhere else are done so at your own risk (they've not been tested).
 > * Connect test components described in the doc to Arduino - using the expansion board twist the ends of cables and connect to the screw terminals. At this point using DuPont connections is fine but please note later we will solder to the boards or pins.
