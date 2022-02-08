@@ -144,8 +144,8 @@ Note: Uploading won't work with the LCD connected
 
 ### Flashing the Nextion LCD Software Upload
 
-_Uploading the LCD ROM code - note: Card needs to be FAT32 formatted_
-Method 1 - Download and unzip the *.tft file on a FAT32 formatted microSD card and upload on the LCD panel using the onboard card reader.
+_Uploading the LCD ROM code_
+Method 1 - Download and unzip the *.tft file on a FAT32(MS-DOS (FAT32)) formatted microSD card and upload on the LCD panel using the onboard card reader.
 
 Method 2 - Open the .HMI file using Nextion Editor and using the File menu upload it on a microSD card
 
@@ -154,7 +154,7 @@ Method 2 - Open the .HMI file using Nextion Editor and using the File menu uploa
 1. Plug LCD back into Arduino Board Setup
 2. Locate “nextion-discovery-lcd.tft” or “nextion-basic-lcd.tft” (depends on what you purchased)
 3. Copy the file to a FAT32 formatted MicroSD card
-* If on Mac for some reason it adds a second file beginning with a "." use terminal to remove that file.
+* If on Mac for some reason it adds a second file beginning with a "." use terminal to change directory to the microSD and use "rm ._nextion-*YOUR-VERSION*-lcd.tft" to remove that file.
 4. Insert MicroSD card into Nextion display
 5. Power on the Arduino Board Setup and installation should occur automatically
 6. Once “successed” Reboot the Arduino
