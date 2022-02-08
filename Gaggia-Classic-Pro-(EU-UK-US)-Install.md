@@ -190,18 +190,18 @@ For each of the components we want to start guesstimating on cable length. You c
 
 Take off the top cover of your machine by unscrewing the 2 top screws. Be sure to mark your top left power connector so you don't mix them up (even though it's not that hard to understand which one is which).
 
-Prepare 4 cable:
-18/20AWG about 10cm 
+Prepare 4 cables with the below specs:
 
-cables (GND BLACK, LIVE RED) which should be crimped with a male spade on one end and female spade on the other. The female end will go in Gaggia's front panel and the male end will go to the female end of the previously prepared (2) splitters, as below
-
-Prepare 2 splitters like in the below image using the 18AWG cable, be sure one splitter to be black(GND) and one red(LIVE)
-
-
-Connect the front panel cables to any of the free male ends of the splitters as well, black one for the negative cable and red for the positive one (on my machine the positive is having 2 cables crimped together).
-
+For the two below, the female end will go in Gaggia's front panel and the male end will go to the female end of the splitters detailed further down.
+1 x Black, 18/20AWG about 10cm, male spade end, female spade end
+1 x Red, 18/20AWG about 10cm, male spade end, female spade end
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/red-piggyback-prep.jpg" width="600" height="450">
+
+1 x Black splitter, 18/20AWG about 10cm, male end, exposed cable end
+1 x Red splitter, 18/20AWG about 10cm, male end, exposed cable end
+
+Connect the front panel cables to any of the free male ends of the splitters as well, black one for the negative cable and red for the positive one (on my machine the positive is having 2 cables crimped together).
 
 UK piggyback from switch locations:
 
@@ -211,8 +211,7 @@ US piggyback from switch locations:
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/US-piggyback-power.jpg" width="600" height="450">
 
-
-On your selected power supply see appendix for wiring. 
+On your selected power supply see 3.0 Appendix for wiring to the Arduino. 
 
 If using the 5v PS - the 2 AC IN ports will be where one of your red or black piggyback cable go it doesn't matter which way round (yes, you need to fiddle about getting wires in and solder correctly - recommended to trim, twist, tin and apply heat shrink).
 
