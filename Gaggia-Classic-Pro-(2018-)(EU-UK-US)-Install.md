@@ -100,7 +100,7 @@ The correct screen size is **2.4**". If yours does not have markings for wiring 
 ## 2.0.4 Relay Config - refer to the appendix 3.2 for component wiring.
 This relay is what manages the temp by cutting the voltage when the thermocouple is at a set temp. 
 
-(INSERT IMAGE)
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/Relay-basic-test.jpg" width="600" height="450">
 
 ## 2.0.5 Software Install - Flash Arduino and Nextion
 
@@ -119,9 +119,9 @@ Note: Uploading won't work with the LCD connected
 * * MAX6675 by Ada-fruit
 5. Add External Libraries:
 * Download Library Zip Files:
-* * ACS712 
-* * RBD Dimmer
-**Must be UnZipped** Files to the Arduino Library folder (default path is located in your local documents folder.  You should see the added libraries from step 4 here as well.)
+* * [ACS712](https://github.com/rkoptev/ACS712-arduino) 
+* * [RBD Dimmer](https://github.com/RobotDynOfficial/RBDDimmer)
+**Must be UnZipped** UNZIP the files to the Arduino Library folder (default path is located in your local documents folder.  You should see the added libraries from step 4 here as well.)
 6. Open Gaggiuino.ino (located in Gaggiuino folder from step 3). If prompted to create a sketch folder, press OK
 7. Unplug the LCD from our Arduino Board mock setup
 8. Plug the Arduino in via USB cable (must be a data transfer cable, not just a power cable)
