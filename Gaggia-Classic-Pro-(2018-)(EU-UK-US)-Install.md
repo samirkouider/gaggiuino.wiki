@@ -73,13 +73,15 @@ Image of Arduino with pins soldered:
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/arduino-soldering.jpg" width="300" height="150">
 
-Image of expansion with pins solder:
+Image of expansion with pins (solder from the bottom):
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/expansion.png" width="300" height="150">
 
 Make sure the terminals are correct way round and place the Arduino into the expansion board.
 
-If you have to solder your pins then take the time now to get your soldering perfect. It'll save time in the long run. 
+If you have to solder your pins then take the time now to get your soldering perfect. It'll save time in the long run. REFER TO THE APPENDIX *3.0.3 Recommendations* FOR SOLDERING GUIDES!
+
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/proper-solder.jpg" width="300" height="150">
 
 _**Attention! You are not soldering the Arduino to the expansion board itself. You are only soldering the pins to the Arduino and pins to the expansion board. The Arduino then just sits/connects into the expansion board pins.**_
 
@@ -93,7 +95,7 @@ You should have bought and received a MAX6675 board which comes with a test ther
 ## 2.0.3 Nextion Config - refer to the appendix 3.2 for component wiring.
 The correct screen size is 2.4". If yours does not have markings for wiring then please see below image
 
-(INSERT IMAGE)
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/nextion-pins.png" width="300" height="150">
 
 ## 2.0.4 Relay Config - refer to the appendix 3.2 for component wiring.
 This relay is what manages the temp by cutting the voltage when the thermocouple is at a set temp. 
@@ -213,17 +215,27 @@ On your selected power supply see appendix for wiring.
 
 If using the 5v PS - the 2 AC IN ports will be where one of your red or black piggyback cable go it doesn't matter which way round (yes, you need to fiddle about getting wires in and solder correctly - recommended to trim, twist, tin and apply heat shrink).
 
+Do the following if you have the ECO version (the machine turns off automatically after 20mins)
+
+Bridge your brew switch as per below 
+
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/eco-timer-bridge.jpg" width="600" height="350">
+
 Now you're ready to connect everything to the arduino like you did it when testing everything, one piece of advice would be to solder all the Arduino connected cables as during the machine operation there is quite a bit of vibration and that can introduce all sorts of noise/frequent disconnects to certain pins which will lead to unexplained behaviours.
 
 ### 2.1.2 Thermocouple and MAX6675 Config 
 Detach the boiler (don't remove completely) and replace the original thermocouple with the  MAX6675 to expansion board. Be sure to apply some thermal paste (just a teeny tiny bit) on the thermocouple _**threads**_. Also it is important to barely tighten the m4 bolt at fingertip strength. 
 
-(INSERT IMAGE)
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/m4-thermo.jpg" width="600" height="350">
 
 ### 2.1.3 Relay Config 
 Prepare 2 cables you'll use to connect the cables disconnected from the thermostat to the port 1 and 2 of the SSR relay. Use the red cable for that. They shouldn't be too long, about 10cm will suffice, one end should be crimpled with a male spade connector and the loose end screwed to the relay and attach the relay to the machine case itself, I have no clue what screw size I used as i have just matched one by trial and error lol, but be sure to apply some thermal paste to the SSR backplate that will make contact with the metal case of the machine.
 
 So you end up having them connected like this: (INSERT IMAGE)
+
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/SSR-Relay-wiring.jpg" width="600" height="350">
+
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ssr-relay-attached.jpg" width="600" height="350">
 
 ## Extended Functionality
 
@@ -344,6 +356,9 @@ Relay ports [1] and [2] are the high voltage circuit breaker
 * Take your time soldering perfectly (no air balls)
 * Use the "Western Union" splice 
 * Tin your wires.
+
+SOLDERING GUIDE
+<img src=" https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/proper-solder.jpg" width="300" height="150">
 
 ### Resources
 * GitHub: https://github.com/Zer0-bit/gaggiuino
