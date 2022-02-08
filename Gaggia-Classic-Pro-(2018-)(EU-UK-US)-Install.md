@@ -1,4 +1,4 @@
-<img src="/wiki_images/5v-pd.jpg" width="300" height="150">
+[[/wiki_images/5v-pd.jpg]]
 
 
 # 1.0 PARTS
