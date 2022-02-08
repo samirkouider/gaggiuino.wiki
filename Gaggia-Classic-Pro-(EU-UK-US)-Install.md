@@ -193,13 +193,15 @@ Take off the top cover of your machine by unscrewing the 2 top screws. Be sure t
 Prepare 4 cables with the below specs:
 
 For the two below, the female end will go in Gaggia's front panel and the male end will go to the female end of the splitters detailed further down.
-1 x Black, 18/20AWG about 10cm, male spade end, female spade end
-1 x Red, 18/20AWG about 10cm, male spade end, female spade end
+1. * 1 x Black, 18/20AWG about 10cm, male spade end, female spade end
 
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/red-piggyback-prep.jpg" width="600" height="450">
+2. * 1 x Red, 18/20AWG about 10cm, male spade end, female spade end
 
-1 x Black splitter, 18/20AWG about 10cm, male end, exposed cable end
-1 x Red splitter, 18/20AWG about 10cm, male end, exposed cable end
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/prep-psu-cable.jpg" width="600" height="450">
+
+3. 1 x Black splitter, 18/20AWG about 10cm, male end, exposed cable end
+
+4. 1 x Red splitter, 18/20AWG about 10cm, male end, exposed cable end
 
 Connect the front panel cables to any of the free male ends of the splitters as well, black one for the negative cable and red for the positive one (on my machine the positive is having 2 cables crimped together).
 
@@ -238,8 +240,6 @@ So you end up having them connected like this:
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/SSR-Relay-wiring.jpg" width="600" height="450">
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ssr-relay-attached.jpg" width="600" height="450">
-
-Use 15AWG
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ssr-test.jpg" width="600" height="450">
 
