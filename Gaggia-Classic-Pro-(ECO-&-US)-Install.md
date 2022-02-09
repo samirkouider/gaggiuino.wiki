@@ -79,7 +79,6 @@ If you have to solder your pins then take the time now to get your soldering per
 _**Attention! You are not soldering the Arduino to the expansion board itself. You are only soldering the pins to the Arduino and pins to the expansion board. The Arduino then just sits/connects into the expansion board pins.**_
 
 ## 2.0.2 MAX6675 Config
-
 ***
 For the below section you are using **AWG26** cable to connect to the Arduino board.
  
@@ -93,7 +92,6 @@ You should have bought and received a MAX6675 board which comes with a test ther
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/Thermocouple-Connections-test-m4.jpg" width="400" height="250">
 
 ## 2.0.3 Nextion Config
-
 ***
 For the below section you are using **AWG26** cable to connect to the Arduino board. 
  
@@ -107,7 +105,6 @@ The correct screen size is **2.4**". If yours does not have markings for wiring 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/nextion-test-basic.jpg" width="400" height="250">
 
 ## 2.0.4 Relay Config
-
 ***
 For the below section you are using **AWG26** cable to connect to the Arduino board. 
  
@@ -119,7 +116,6 @@ This relay is what manages the temp by cutting the voltage when the thermocouple
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/Relay-basic-test.jpg" width="600" height="450">
 
 ## 2.0.5 Software Install
-
 ### Arduino Software Upload
 Plug the Arduino board into PC/Mac using the mini-USB cable that came with it and upload the code to the Arduino board.
 Note: Uploading won't work with the LCD connected
@@ -156,7 +152,6 @@ Note: Uploading won't work with the LCD connected
 11. If upload is Successful, unplug Arduino Board from computer
 
 ### Flashing the Nextion LCD Software Upload
-
 _Uploading the LCD ROM code_
 Method 1 - Download and unzip the *.tft file on a FAT32(MS-DOS (FAT32)) formatted microSD card and upload on the LCD panel using the onboard card reader.
 
@@ -181,7 +176,6 @@ _**Due to the way the Arduino design works as well as the nature of how the on-b
 _**At this point if all the above works as expected you're ready to install it all inside the machine. For this we'll need to prepare some splitters that we'll use to connect to the Gaggia internals without introducing any permanent modifications so in the event of a desire to revert to stock it's a few disconnects away!**_
 
 # 2.1.0 INSTALL
-
 ***
 
 _**!! WARNING !!**_
@@ -198,21 +192,20 @@ All components except the Arduino and LCD will be internal to the machine. Remem
 For each of the components we want to start guesstimating on cable length. You can do this by placing components where you want to place them. Close together components can share similar wiring i.e. 5v and GND.
 
 ## Base Functionality
-
 ### 2.1.1 Power Delivery
-
 Take off the top cover of your machine by unscrewing the 2 top screws. Be sure to mark your top left power connector so you don't mix them up (even though it's not that hard to understand which one is which).
 
-Prepare 2 splitter cables with the below specs:
-
+Prepare splitter cables with the below specs:
 1. Black splitter, 15AWG, 10cm, female end, male end, male end
 2. Red splitter, 15AWG, 10cm, female end, male end, male end
 
+Example of a red and black splitter:
+
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/black-splitter.JPG" width="600" height="450">
+
 The female end will go in Gaggia's front panel. One male splitter end will go into the connection that came out of the switch position the other male will be for some more wires further down.
 
-Example of a splitter: (INSERT IMAGE - of a splitter)
-
-/Users/samirkouider-aissa/Downloads/GAGGIUINO/Images/red-splitter.jpg
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/red-splitter.JPG" width="600" height="450">
 
 ECO - EU/UK piggyback from switch locations:
 
@@ -223,7 +216,6 @@ NON-ECO - US piggyback from switch locations:
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/US-piggyback-power.jpg" width="600" height="450">
 
 Prepare two more cables with the below spec:
-
 1. Black, 18/20AWG, about 15cm, female end, exposed end
 2. Red, 18/20AWG, about 15cm, female end, exposed end
 
@@ -249,9 +241,7 @@ _**Make sure this component is well insulated and enclosed. You do not want to t
 _**Again! Make sure this component is well insulated and enclosed. You do not want to touch it or let it make contact with anything whilst the machine is on! **_
 
 ### 2.1.3 Relay Config 
-
 Prepare 2 cables with below spec:
-
 1. Red, 15AWG, 10cm, one male end, one exposed end
 
 You'll use them to connect to what was disconnected from the brew thermostat to the port 1 and 2 of the SSR relay, like so:
@@ -289,7 +279,6 @@ Image of the steam switch schematic:
 While installing the ACS712 Hall current sensor please note in the orientation of the board.
 
 Prepare cables with below spec:
-
 1. Red, 18/20AWG, 10cm, one female end, one exposed end
 2. Red, 18/20AWG, 10cm, one male end, one exposed end
 
@@ -313,7 +302,6 @@ _**Again!! Make sure this component is well insulated and enclosed. TAKE EXTRA C
 
 ### 2.1.6 RobotDYN Dimmer Config
 Prepare 3 cables with the below spec:
-
 1. Red, 18/20AWG, 15cm, one exposed end, one female end 
 2. Red, 18/20AWG, 15cm, one exposed end, one male end 
 3. Black splitter, 18/20AWG, 15cm, one exposed end, one male end, one female end
@@ -322,13 +310,13 @@ Prepare 3 cables with the below spec:
 
 Please check whether your dimmer ports placement in the case it differs from the images before connecting the dimmer, it's very important to feed the IN and OUT wires correctly!
 
-(INSERT IMAGE - back of dimmer board)
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/dimmer-pins.JPG" width="600" height="450">
 
 Positive line Out - single red wire straight into the pump with the female end to connect. 
 Positive line In - single red wire with the male end to go into the connector that was removed from the port above 
 Neutral line In - with the black splitter, plug the male into the connector taken out of the pump and female into the pump itself.
 
-(INSERT IMAGE - of pump connections)
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/pump-out" width="600" height="450">
 
 (INSERT IMAGE - connected board)
 
@@ -376,13 +364,11 @@ All going well, feel like an absolute coffee titan each and every time you pull 
 [GAGGIA Classic Pro](https://github.com/Zer0-bit/gaggiuino/blob/release-0.2.2/schematics/GCP-CONNECTIONS-DIAGRAM.png)
 
 ## 3.0.2 Component Wiring 
-
 You can find the defined pins at the top of the .ino file.
 
 A suggestion on wiring; components that are inside same enclosure, the same connection can be linked i.e. solder a cable to the 5v pin then take the other end and solder to the 5V of the other component, from there take one cable to the Arduino. An alternative way is to  solder similar connections and apply heat-shrink before the exit to the machine then take one wire through the machine to the Arduino.
 
 1. POWER DELIVERY RECOMMENDATION
-
 Method 1 - If choosing to power the system using the AC adapter then the Arduino board and all the connected components will receive power by the means of the regulated 5v the AC adapter delivers through the USB port.
 
 | PS | Arduino | 
