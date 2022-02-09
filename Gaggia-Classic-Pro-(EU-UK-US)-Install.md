@@ -396,8 +396,6 @@ All the other boards below will get their power from the arduino 5v / GND pins a
 
 3. RELAY WIRING 
 
-Relay ports [1] and [2] are the high voltage circuit breaker
-
 | RELAY | ARDUINO |
 | --- | --- |
 | 4 | GND |
@@ -414,7 +412,7 @@ Relay ports [1] and [2] are the high voltage circuit breaker
 
 5. STEAM HANDLING WIRING
 
-4 & 5 is the switch points - (2.1.4 Steam Config)
+4 & 5 are the switch points from 2.1.4 Steam Config
 
 | GCP SWITCH | ARDUINO |
 | --- | --- |
