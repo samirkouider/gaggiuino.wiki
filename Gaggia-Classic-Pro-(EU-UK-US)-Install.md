@@ -5,7 +5,7 @@ List of parts for both base functionality and the extended functionality.
 > * [Arduino Nano Expansion board](https://www.aliexpress.com/item/1005003677441375.html?spm=a2g0s.8937460.0.0.30012e0enAx90o)
 * [2.4" Nextion LCD](https://bit.ly/3CAUzPj) - NX3224F024
 * [MAX6675 thermocouple](https://bit.ly/3ejTUIj) - this is just for the board
-* [C-M4 screw K-Type thermocouple sensor](https://bit.ly/3nP1WMm) - this is what will be used with the above board and replacement of the one on the machine
+* [C-M4 screw K-Type thermocouple sensor](https://bit.ly/3nP1WMm) - this is what will be used with the MAX6675 board and replacement of the one on the machine
 * [40DA SSR Relay](https://bit.ly/33g1Pjr)
 * [Thermo-resistant cables](https://bit.ly/3tjSQbI) (all of below):
 > * AWG15, 1m, black AND red
@@ -54,12 +54,9 @@ List of **suggested** tools you're going to need for the complete install.
 # 2.0.0 TEST INSTALL
 We are not installing inside the machine yet and we are doing minimal soldering at this point. We just want to test as much as we can to make sure we've not got any duds from a base functionality point of view.
 
-We need to understand what goes where. The schematics in (Appendix 3.0) aren't really rocket science but for someone who's never disassembled or has no experience working with electrical circuits it might get confusing really fast. 
-
-_**Due to the way the Arduino design works as well as the nature of how the on-board ADC functions in order to avoid a loop in regards to the BREW MODE it's required to connect the pins A0 -> GND, this is only needed if the ACS712 sensor board is not connected to the Arduino.**_
+We need to understand what goes where. The schematics in (3.0 Appendix) aren't really rocket science but for someone who's never disassembled or has no experience working with electrical circuits it might get confusing really fast. 
 
 Note 1 - No permanent connections are needed during testing so no soldering needed for now.
-
 Note 2 - The 5v/GND Arduino board pins will be shared between all the connected devices.
 
 ## 2.0.1 Arduino Config 
@@ -75,15 +72,18 @@ Image of expansion with pins (solder from the bottom):
 
 Make sure the terminals are correct way round and place the Arduino into the expansion board.
 
-If you have to solder your pins then take the time now to get your soldering perfect. It'll save time in the long run. REFER TO THE APPENDIX *3.0.3 Recommendations* FOR SOLDERING GUIDES!
+If you have to solder your pins then take the time now to get your soldering perfect. It'll save time in the long run. REFER TO THE 3.0 APPENDIX *3.0.3 Recommendations* FOR SOLDERING GUIDES!
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/proper-solder.jpg" width="400" height="250">
 
 _**Attention! You are not soldering the Arduino to the expansion board itself. You are only soldering the pins to the Arduino and pins to the expansion board. The Arduino then just sits/connects into the expansion board pins.**_
 
-For the below section you are using **AWG26** cable to connect to the Arduino board. 
-
 ## 2.0.2 MAX6675 Config - refer to the appendix 3.2 for component wiring.
+
+***
+For the below section you are using **AWG26** cable to connect to the Arduino board. 
+***
+
 You should have bought and received a MAX6675 board which comes with a test thermocouple. We're swapping this for the "C-M4 screw K-Type thermocouple sensor" as this is what will be replacing the original that's in the machine.
  
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/Max6675-Connections-test.jpg" width="400" height="250">
@@ -91,6 +91,11 @@ You should have bought and received a MAX6675 board which comes with a test ther
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/Thermocouple-Connections-test-m4.jpg" width="400" height="250">
 
 ## 2.0.3 Nextion Config - refer to the appendix 3.2 for component wiring.
+
+***
+For the below section you are using **AWG26** cable to connect to the Arduino board. 
+***
+
 The correct screen size is **2.4**". If yours does not have markings for wiring then please see below image
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/nextion-pins.png" width="400" height="250">
@@ -98,6 +103,11 @@ The correct screen size is **2.4**". If yours does not have markings for wiring 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/nextion-test-basic.jpg" width="400" height="250">
 
 ## 2.0.4 Relay Config - refer to the appendix 3.2 for component wiring.
+
+***
+For the below section you are using **AWG26** cable to connect to the Arduino board. 
+***
+
 This relay is what manages the temp by cutting the voltage when the thermocouple is at a set temp. 
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/Relay-basic-test.jpg" width="600" height="450">
@@ -108,9 +118,9 @@ This relay is what manages the temp by cutting the voltage when the thermocouple
 Plug the Arduino board in to PC/Mac using the mini USB cable that came with it and upload the code to the Arduino board.
 Note: Uploading won't work with the LCD connected
 
-1. Download/Install Arduino IDE
-2. Download/Install CH340 USB Driver for the Arduino Nano (the linked driver is the one needed for the knock-off board available through aliexpress)
-3. Download the latest version of Gaggiuino.  Copy the unzipped files to an easily accessible location
+1. Download/Install [Arduino IDE](https://www.arduino.cc/en/software)
+2. Download/Install [CH340 USB Driver](http://www.wch-ic.com/downloads/CH341SER_ZIP.html)
+3. Download the latest version of Gaggiuino from the GitHub main repository.  Copy the unzipped files to an easily accessible location
 4. Add Standard Libraries:
 * Click Sketch\Include Libraries\Manage Libraries
 * Type in the Library name and install most recent version
@@ -155,9 +165,7 @@ Method 2 - Open the .HMI file using Nextion Editor and using the File menu uploa
 * Try applying heat with your hand and you should see the temperature respond (if not, I recommend confirming all connections are correct and adequately tightened.  Mine did not respond at first and turned out one of the connections to the Arduino board was not tight enough)
 7. If everything looks good, move on to Installing into the Gaggia Classic Pro
 
-You may get a brew loop and that is expected behaviour if there is nothing connected to A0. 
-
-_**AGAIN!! Due to the way the Arduino design works as well as the nature of how the on-board ADC functions in order to avoid a loop in regards to the BREW MODE it's required to connect the pins A0 -> GND, this is only needed if the ACS712 sensor board is not connected to the Arduino.**_
+_**Due to the way the Arduino design works as well as the nature of how the on-board ADC functions in order to avoid a loop in regards to the BREW MODE it's required to connect the pins A0 -> GND, this is only needed if the ACS712 sensor board is not connected to the Arduino.**_
 
 (INSERT IMAGE OF EXPECTED RESULTS).
 
@@ -170,8 +178,6 @@ _**At this point if all the above works as expected you're ready to install it a
 _**!! WARNING !!**_
 
 _**Do not underestimate the danger of electricity or overestimate your ability to work around it.**_
-
-_**Triple check your machine is disconnected from any power sources, even better just pull the power cable out of it!!!**_
 
 _**Only start working on your machine while it's completely disconnected from the mains power socket, also by agreeing to follow the below guide I cannot be deemed responsible for any of the damage you induce to your house appliances, yourself, your cat, friend or gold fish and it will be entirely your fault! **_
 
@@ -189,10 +195,11 @@ For each of the components we want to start guesstimating on cable length. You c
 Take off the top cover of your machine by unscrewing the 2 top screws. Be sure to mark your top left power connector so you don't mix them up (even though it's not that hard to understand which one is which).
 
 Prepare 2 splitter cables with the below specs:
-The female end will go in Gaggia's front panel. One male splitter end will go into the connection that came out of the switch position the other male will be for some more wires further down.
 
-1. 1 x Black splitter, 15AWG about 10cm, male end, male end
-2. 1 x Red splitter, 15AWG about 10cm, male end, male end
+1. Black splitter, 15AWG about 10cm, male end, male end
+2. Red splitter, 15AWG about 10cm, male end, male end
+
+The female end will go in Gaggia's front panel. One male splitter end will go into the connection that came out of the switch position the other male will be for some more wires further down.
 
 Example of a splitter: (INSERT IMAGE)
 
@@ -203,8 +210,6 @@ UK piggyback from switch locations:
 US piggyback from switch locations:
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/US-piggyback-power.jpg" width="600" height="450">
-
-On your selected power supply see 3.0 Appendix for wiring to the Arduino. 
 
 Prepare two more cables with the below spec:
 
@@ -217,12 +222,14 @@ If using the 5v PS - the 2 AC IN ports will be where the exposed end of your red
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/5v-pd.jpg" width="600" height="450">
 
-**_If you have the ECO version (the machine turns off automatically after 20mins) bridge your brew switch as per below:_**
+See **3.0 Appendix** for wiring to the Arduino. 
+
+**_If you have the ECO version (the machine turns off automatically after 20mins) bridge your brew switch with a cable with two male ends, as per below:_**
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/eco-timer-bridge.jpg" width="600" height="350">
 
 ### 2.1.2 Thermocouple and MAX6675 Config 
-Detach the boiler (don't remove completely) and replace the original thermocouple with the  MAX6675 to expansion board. Be sure to apply some thermal paste (just a teeny tiny bit) on the thermocouple _**threads**_. Also it is important to barely tighten the m4 bolt at fingertip strength. 
+[Detach the boiler](https://www.youtube.com/watch?v=0ipvBdWaVzQ) (only watch as far as the 5min mark) to gain enough access to remove the thermocouple and replace with the  MAX6675 to expansion board. Be sure to apply some thermal paste (just a teeny tiny bit) on the thermocouple _**threads only**_. Also it is important to barely tighten the m4 bolt at **barely** fingertip strength. 
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/Thermocouple-removal.jpg" width="600" height="450">
 
@@ -232,18 +239,15 @@ Detach the boiler (don't remove completely) and replace the original thermocoupl
 
 Prepare 2 cables with below spec:
 
-1. 2 x Red, 15AWG, one male end, one exposed end, 10cm
+1. Red, 15AWG, one male end, one exposed end, 10cm
 
-You'll use them to connect to what was disconnected from the thermostat to the port 1 and 2 of the SSR relay. 
-About 10cm will suffice, one end should be crimped with a male spade connector and the loose end should be stripped wire about 2cm exposed and screw down on the relay r to terminals.   
+You'll use them to connect to what was disconnected from the thermostat to the port 1 and 2 of the SSR relay, like so:
 
-So you end up having them connected like this:
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ssr-test.jpg" width="600" height="450">
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/SSR-Relay-wiring.jpg" width="600" height="450">
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ssr-relay-attached.jpg" width="600" height="450">
-
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ssr-test.jpg" width="600" height="450">
 
 ## Extended Functionality
 
