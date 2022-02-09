@@ -80,7 +80,7 @@ _**Attention! You are not soldering the Arduino to the expansion board itself. Y
 
 ## 2.0.2 MAX6675 Config
 ***
-For the below section you are using **AWG26** cable to connect to the Arduino board.
+For the below section you are using **26AWG** cable to connect to the Arduino board.
  
 **Refer to the appendix 3.2 for component wiring.**
 ***
@@ -93,7 +93,7 @@ You should have bought and received a MAX6675 board which comes with a test ther
 
 ## 2.0.3 Nextion Config
 ***
-For the below section you are using **AWG26** cable to connect to the Arduino board. 
+For the below section you are using **26AWG** cable to connect to the Arduino board. 
  
 **Refer to the appendix 3.2 for component wiring.**
 ***
@@ -106,7 +106,7 @@ The correct screen size is **2.4**". If yours does not have markings for wiring 
 
 ## 2.0.4 Relay Config
 ***
-For the below section you are using **AWG26** cable to connect to the Arduino board. 
+For the below section you are using **26AWG** cable to connect to the Arduino board. 
  
 **Refer to the appendix 3.2 for component wiring.**
 ***
@@ -201,11 +201,11 @@ Prepare splitter cables with the below specs:
 
 Example of a red and black splitter:
 
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/black-splitter.JPG" width="600" height="450">
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/black-splitter.jpg" width="600" height="450">
 
 The female end will go in Gaggia's front panel. One male splitter end will go into the connection that came out of the switch position the other male will be for some more wires further down.
 
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/red-splitter.JPG" width="600" height="450">
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/red-splitter.jpg" width="600" height="450">
 
 ECO - EU/UK piggyback from switch locations:
 
@@ -310,13 +310,13 @@ Prepare 3 cables with the below spec:
 
 Please check whether your dimmer ports placement in the case it differs from the images before connecting the dimmer, it's very important to feed the IN and OUT wires correctly!
 
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/dimmer-pins.JPG" width="600" height="450">
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/dimmer-pins.jpg" width="600" height="450">
 
 Positive line Out - single red wire straight into the pump with the female end to connect. 
 Positive line In - single red wire with the male end to go into the connector that was removed from the port above 
 Neutral line In - with the black splitter, plug the male into the connector taken out of the pump and female into the pump itself.
 
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/pump-out" width="600" height="450">
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/pump-out.jpg" width="600" height="450">
 
 (INSERT IMAGE - connected board)
 
