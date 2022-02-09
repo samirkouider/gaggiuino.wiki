@@ -258,9 +258,13 @@ You'll use them to connect to what was disconnected from the thermostat to the p
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ssr-relay-attached.jpg" width="600" height="450">
 
+### 2.1.4 Steam Config 
+
+TO DO!
+
 ## Extended Functionality
 
-### 2.1.3 ACS Sensor Config
+### 2.1.5 ACS Sensor Config
 While installing the ACS712 Hall current sensor please note in the orientation of the board.
 
 Prepare cables with below spec:
@@ -286,7 +290,7 @@ _**INSULATE THE ACS SENSOR BY APPLYING INSULATION TAPE TO THE BACK OF THE BOARD 
 
 (INSERT IMAGE - need a clean image of ACS ENCLOSED and in the proper location)
 
-### 2.1.5 RobotDYN Dimmer Config
+### 2.1.6 RobotDYN Dimmer Config
 Prepare 3 cable with the below spec:
 
 1. Red, 20AWG, 15cm, one exposed end, one female end 
@@ -303,24 +307,32 @@ Positive line Out - single red wire straight into the pump with the female end t
 Positive line In - single red wire with the male end to go into the connector that was removed from the port above 
 Neutral line In - with the black splitter, plug the male into the connector taken out of the pump and female into the pump itself.
 
+(INSERT IMAGE - of pump connections)
+
 (INSERT IMAGE - connected board)
 
 _**Triple check your dimmer board on what is marked as IN and OUT. 100% need to make sure they are connected properly.**_
 
-### 2.1.6 Pressure Transducer Config
-Installing the pressure transducer. The pressure sensor will be tapping into the hose connecting the pump outlet and the boiler inlet, the way people connect it is up to individuals, i would generally advise to take out the original hose and use the one ordered together with the pressure sensor, cut a similarly sized one out of the bought one and use the rest of the left length as additional transducer buffer.
-It's advisable after making the connections and just before connecting the transducer itself turn on the machine and while cold engage the pump to fill the transducer hose with water as well, leaving a lot of air in the system might play funny with the readings.
+### 2.1.7 Pressure Transducer Config
+Installing the pressure transducer. The pressure sensor will be tapping into the orange braided hose connecting the pump outlet and the boiler inlet. I would generally advise to take out the original hose and use the one ordered together with the pressure sensor, cut a similarly sized one out of the hose purchased and use the rest of the left length as additional transducer buffer.
+
+It's advisable after making the connections and just before connecting the transducer itself turn on the machine and while cold engage the pump to fill the transducer hose with water as well, leaving a lot of air in the system might play funny with the readings (please be careful to do this outside the machine as water spill out...).
 
 (INSERT IMAGES - of pressure transducer set up)
 
 ### 2.1.7 Finish
 ***
 Now you're ready to connect everything to the Arduino use 3.0.2 Appendix for wiring connectors. One piece of advice would be to solder all cables to their respective boards as during the machine operation there is quite a bit of vibration which can introduce noise/frequent. This can lead to unexplained behaviours.
+
+Also any components sitting next to each other can have their equivalent pins linked with a cable.
+
+You will be expected to solder similar pins i.e. GND and 5v together in order to fit into and screw down on the expansion board terminals.
 ***
 
 On first start up record and send to #first-start channel of discord
 
 Change and save your correct region settings
+
 (INSERT IMAGE - settings screen)
 
 Configure you PP and PI settings
