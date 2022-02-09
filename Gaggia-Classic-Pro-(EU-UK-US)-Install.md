@@ -196,8 +196,8 @@ Take off the top cover of your machine by unscrewing the 2 top screws. Be sure t
 
 Prepare 2 splitter cables with the below specs:
 
-1. Black splitter, 15AWG about 10cm, male end, male end
-2. Red splitter, 15AWG about 10cm, male end, male end
+1. Black splitter, 15AWG about 10cm, female end, male end, male end
+2. Red splitter, 15AWG about 10cm, female end, male end, male end
 
 The female end will go in Gaggia's front panel. One male splitter end will go into the connection that came out of the switch position the other male will be for some more wires further down.
 
@@ -213,10 +213,10 @@ US piggyback from switch locations:
 
 Prepare two more cables with the below spec:
 
-1. 1 x Black, 18/20AWG about 15cm, female spade end, exposed end
-2. 1 x Red, 18/20AWG about 15cm, female spade end, exposed end
+1. Black, 18/20AWG about 15cm, female end, exposed end
+2. Red, 18/20AWG about 15cm, female end, exposed end
 
-Connect the female end to the male end of the panel cable from above step (match the colours)
+Connect the female end to the male end of the splitter cable from above step (match the colours)
 
 If using the 5v PS - the 2 AC IN ports will be where the exposed end of your red or black piggyback cable go, it doesn't matter which way round (yes, you need to fiddle about getting wires in and solder correctly - recommended to trim, twist, tin and apply heat shrink).
 
