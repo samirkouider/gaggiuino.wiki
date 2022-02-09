@@ -233,7 +233,7 @@ If using the 5v PS - the 2 AC IN ports will be where the exposed end of your red
 
 _**Make sure this component is well insulated and enclosed. You do not want to touch it or let it make contact with anything whilst the machine is on! **_
 
-**_If you have the ECO version (the machine turns off automatically after 20mins) bridge your brew switch with a cable with two male ends, as per below:_**
+**_If you have the ECO version (the machine turns off automatically after 20mins) bridge your brew switch with a 15AWG cable with two male ends, as per below:_**
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/eco-timer-bridge.jpg" width="600" height="350">
 
