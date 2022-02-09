@@ -212,6 +212,8 @@ The female end will go in Gaggia's front panel. One male splitter end will go in
 
 Example of a splitter: (INSERT IMAGE - of a splitter)
 
+/Users/samirkouider-aissa/Downloads/GAGGIUINO/Images/red-splitter.jpg
+
 ECO - EU/UK piggyback from switch locations:
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/UK-piggyback-power.JPG" width="600" height="450">
