@@ -260,7 +260,7 @@ You'll use them to connect to what was disconnected from the brew thermostat to 
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ssr-relay-attached.jpg" width="600" height="450">
 
-### 2.1.4 Steam Config 
+### 2.1.4 Steam Config - PLEASE NOTE THIS HASN'T BEEN TESTED ON ECO VERSION OF GCP
 
 _**Very important to not turn on the machine until we check the steam switch wire positions**_
 
