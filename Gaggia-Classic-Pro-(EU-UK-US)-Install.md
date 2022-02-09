@@ -265,19 +265,21 @@ You'll use them to connect to what was disconnected from the brew thermostat to 
 _**Very important to not turn on the machine until we check the steam switch wire positions**_
 
 Image of the steam switch schematic:
+
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/steam-config.png" width="600" height="450">
 
 1. Move steam switch wire 4 to steam switch pole 1.
 2. Unplug and secure steam switch wire 5.
-3. Replace the SSR relay brew thermostat connected wires with the steam thermostat wires (see below steam thermostat wires)
+3. Replace the SSR relay brew thermostat connected wires with the steam thermostat connections (see below steam thermostat connections)
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/steam-thermo.JPG" width="600" height="450">
 
-4. Bridge the brew thermostat wires (the wires we just disconnected from the SSR relay) with a cable with male spade on both ends (yes, you are connecting them together).
+4. Options: might be a good idea to either tape up the exposed steam thermostat or remove it and tape up the exposed location.
+5. Bridge the brew thermostat wires (the wires we just disconnected from the SSR relay) with a cable with male spade on both ends (yes, you are connecting them together).
 
 (INSERT IMAGE - of brew wires bridged together)
 
-5. Connect steam switch poles 4 and 5 to the Arduino nano as shown in **3.0.2 Component Wiring - 5. STEAM HANDLING WIRING**, using 26AWG wires.
+6. Connect steam switch poles 4 and 5 to the Arduino nano as shown in **3.0.2 Component Wiring - 5. STEAM HANDLING WIRING**, using 26AWG wires.
 
 ## Extended Functionality
 
