@@ -264,6 +264,7 @@ You'll use them to connect to what was disconnected from the brew thermostat to 
 
 _**Very important to not turn on the machine until we check the steam switch wire positions**_
 
+Image of the steam switch schematic:
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/steam-config.png" width="600" height="450">
 
 1. Move steam switch wire 4 to steam switch pole 1.
