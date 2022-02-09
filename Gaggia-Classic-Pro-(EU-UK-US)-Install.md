@@ -396,16 +396,16 @@ All the other boards below will get their power from the arduino 5v / GND pins a
 
 3. RELAY WIRING 
 
-| Relay | Arduino |
+Relay ports [1] and [2] are the high voltage circuit breaker
+
+| RELAY | ARDUINO |
 | --- | --- |
 | 4 | GND |
 | 3 | D8 |
 
-Relay ports [1] and [2] are the high voltage circuit breaker
-
 4. NEXTION WIRING
 
-|Nextion | Arduino|
+| NEXTION | ARDUINO |
 | --- | --- |
 |TX | RX |
 |RX | TX |
@@ -416,14 +416,14 @@ Relay ports [1] and [2] are the high voltage circuit breaker
 
 4 & 5 is the switch points - (2.1.4 Steam Config)
 
-| GCP SWITCH | Arduino|
+| GCP SWITCH | ARDUINO |
 | --- | --- |
 | 4 | A7 | 
 | 5 | GND |
 
 6. ACS712 SENSOR WIRING
 
-| ACS712 | Arduino |
+| ACS712 | ARDUINO |
 | --- | --- |
 |VCC | 5v |
 |GND | GND |
@@ -431,7 +431,7 @@ Relay ports [1] and [2] are the high voltage circuit breaker
 
 7. ROBOTDYN DIMMER WIRING
 
-| Dimmer | Arduino |
+| DIMMER | ARDUINO |
 | --- | --- |
 | VCC | 5v |
 | GND | GND |
@@ -440,25 +440,27 @@ Relay ports [1] and [2] are the high voltage circuit breaker
 
 8. TRANSDUCER WIRING
 
-| Transducer | Arduino |
+| TRANSDUCER | ARDUINO |
 | --- | --- |
 | RED | 5v |
 | BLACK | GND |
 | YELLOW | A1 |
 
+9. LOAD CELLS
+
+TO DO
+
 ***
 
 ## 3.0.3 Recommendations
 ### Soldering 
-* Take your time soldering perfectly (no air balls)
+* Take your time soldering perfectly
 * Use the "Western Union" splice to link wires (GND and 5v)
 * Tin your wires to make them easier to solder.
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/Western_Union_splice.jpg" width="600" height="450">
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/soldered-wu-splice.jpg" width="600" height="450">
-
-SOLDERING GUIDE
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/proper-solder.jpg" width="600" height="450">
 
