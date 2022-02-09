@@ -310,7 +310,7 @@ _**Again!! Make sure this component is well insulated and enclosed. TAKE EXTRA C
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ACS-enclosed.JPG" width="600" height="450">
 
 ### 2.1.6 RobotDYN Dimmer Config
-Prepare 3 cable with the below spec:
+Prepare 3 cables with the below spec:
 
 1. Red, 18/20AWG, 15cm, one exposed end, one female end 
 2. Red, 18/20AWG, 15cm, one exposed end, one male end 
