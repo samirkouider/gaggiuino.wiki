@@ -22,21 +22,21 @@ Below is a pic of the mod with all the components excluding the pressure transdu
 > * Plug in and test - check for an accurate room temp reading.
 
 ### Base
-
 > * Plan out where the components will sit inside the machine to determine cable length
 > * Create piggyback cables. Determine what switch points to piggyback from.
 > * Wire in power delivery method - isolate the board using an enclosure or tape it up after wiring.
 > * If you have the eco timer, disable it.
 > * Swap out thermocouple - ease out the boiler (don't fully remove it) in order to gain more access.
 > * Install the max temp board - isolate the board using an enclosure or tape it up after wiring.
-> * Place and wire relay - sit/attach the back plate or relay on the body of the machine, add some thermal paste
+> * Place and wire relay - attach the brew thermostat wires to the SSR relay and sit/attach the back plate or relay on the body of the machine, add some thermal paste
+> * Re-Wire the steam switch for steam handling - you need to swap the brew thermostat wires (above step) for the steam thermostat wires and bridge the brew thermostat wires together then take some wires from the steam switch to the Arduino.
 > * Test.
 
 ### Extended
-
 > * Install ACS - isolate the board using an enclosure or tape it up after wiring.
 > * Install dimmer - isolate the board using an enclosure or tape it up after wiring.
 > * Install the pressure sensor.
+> * Install the load cells.
 
 ### Finish
 > * Make sure all connections are proper i.e, no metal is exposed and well isolated, all soldering is perfect and wrapped in heat-shrink.
