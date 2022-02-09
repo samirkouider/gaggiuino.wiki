@@ -43,7 +43,7 @@ List of **suggested** tools you're going to need for the complete install.
 * Set of screwdrivers
 * Multi-meter
 * [Soldering iron](https://bit.ly/3tijlOI)
-* [Wire strippers](https://www.aliexpress.com/item/1005003438703016.html?spm=a2g0o.productlist.0.0.b23d58d9dowJnZ&algo_pvid=bb9dd216-d8af-4a90-b854-e6f4ef3a7f14&algo_exp_id=bb9dd216-d8af-4a90-b854-e6f4ef3a7f14-7&pdp_ext_f=%7B%22sku_id%22%3A%2212000025793684332%22%7D&pdp_pi=-1%3B8.31%3B-1%3B-1%40salePrice%3BGBP%3Bsearch-mainSearch(these come with additional features like wire cutter and crimping functionality)
+* [Wire strippers](https://www.aliexpress.com/item/1005003438703016.html?spm=a2g0o.productlist.0.0.b23d58d9dowJnZ&algo_pvid=bb9dd216-d8af-4a90-b854-e6f4ef3a7f14&algo_exp_id=bb9dd216-d8af-4a90-b854-e6f4ef3a7f14-7&pdp_ext_f=%7B%22sku_id%22%3A%2212000025793684332%22%7D&pdp_pi=-1%3B8.31%3B-1%3B-1%40salePrice%3BGBP%3Bsearch-mainSearch) (these come with additional features like wire cutter and crimping functionality)
 * Crimpers
 * Pliers 
 * Vice grip
