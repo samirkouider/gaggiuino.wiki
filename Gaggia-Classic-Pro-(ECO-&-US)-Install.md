@@ -310,21 +310,20 @@ Prepare 3 cables with the below spec:
 
 Please check whether your dimmer ports placement in the case it differs from the images before connecting the dimmer, it's very important to feed the IN and OUT wires correctly!
 
-Example of dimmer ports 
+Example of dimmer ports:
+
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/dimmer-pins.png" width="600" height="450">
 
-Remove the connections detailed in the image below from the pump - and keep track of where it was located either left or right in relation to the pump:
+Remove the connections detailed in the image below from the pump (mark the connector either L or R for where it was located either left or right in relation to the pump):-
+
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/pump-out.jpg" width="600" height="450">
 
 With the cables you prepared:
-Cable 1. 
-Dimmer positive line Out - single red wire with the exposed end going into the dimmer terminal and the female end going into one of (choose the left connection according to the image above) the pump connections itself. 
+* Cable 1: Dimmer positive line Out - single red wire with the exposed end going into the dimmer terminal and the female end going into one of (choose the left connection according to the image above) the pump connections itself. 
 
-Cable 2.
-Dimmer positive line In - single red wire with exposed end going to the dimmer terminal and the male end going into the connector that was removed from the pump above (in this case it would be the left connector).
+* Cable 2: Dimmer positive line In - single red wire with exposed end going to the dimmer terminal and the male end going into the connector that was removed from the pump above (in this case it would be the left connector).
 
-Cable 3.
-Dimmer neutral line In - with the black splitter with exposed end going to the dimmer terminal, the male into the connector taken out of the pump (right connector) and female into the (right) remaining of the pump itself.
+* Cable 3: Dimmer neutral line In - with the black splitter with exposed end going to the dimmer terminal, the male into the connector taken out of the pump (right connector) and female into the (right) remaining of the pump itself.
 
 (INSERT IMAGE - connected board)
 
