@@ -262,8 +262,13 @@ You'll use them to connect to what was disconnected from the thermostat to the p
 
 ### 2.1.4 Steam Config 
 
-TO DO!
+1. Move steam switch wire 4 to steam switch pole 1.
+2. Unplug and secure steam switch wire 5.
+3. Replace the SSR brew thermostat connected wires with the steam thermostat wires.
+4. Bridge the brew thermostat wires (the wires we just disconnected from the SSR in favour of the steam thermostat ones)
+5. Connect steam switch poles 4 and 5 to the Arduino nano as shown in **3.0.2 Component Wiring - 5. STEAM HANDLING WIRING**, using AWG26 wires.
 
+<img src=https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/steam-config.png" width="600" height="450">
 
 ## Extended Functionality
 
@@ -409,10 +414,12 @@ Relay ports [1] and [2] are the high voltage circuit breaker
 
 5. STEAM HANDLING WIRING
 
+4 & 5 is the switch points - (2.1.4 Steam Config)
+
 | GCP SWITCH | Arduino|
 | --- | --- |
-| TBD | A7 | 
-| TBD | GND |
+| 4 | A7 | 
+| 5 | GND |
 
 6. ACS712 SENSOR WIRING
 
