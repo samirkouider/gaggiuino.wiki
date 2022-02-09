@@ -201,9 +201,9 @@ Prepare 2 splitter cables with the below specs:
 
 The female end will go in Gaggia's front panel. One male splitter end will go into the connection that came out of the switch position the other male will be for some more wires further down.
 
-Example of a splitter: (INSERT IMAGE)
+Example of a splitter: (INSERT IMAGE - of a splitter)
 
-UK piggyback from switch locations:
+EU/UK piggyback from switch locations:
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/UK-piggyback-power.JPG" width="600" height="450">
 
@@ -265,13 +265,13 @@ Another VERY important aspect is to have the board connected just as shown in th
 
 An easy way to understand whether your program has false readings is if the shot timer keeps starting randomly when the machine is in idle state.
 
-Image of UK ACS wiring
+Image of EU/UK ACS wiring
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ACS-UK-WIRING.jpg" width="600" height="450">
 
 Image of US ACS wiring 
 
-(INSERT IMAGE)
+(INSERT IMAGE - need a clean image of ACS install for US peeps)
 
 _**INSULATE THE ACS SENSOR BY APPLYING INSULATION TAPE TO THE BACK OF THE BOARD OR PUT IT INSIDE AN ENCLOSURE. TAKE EXTRA CARE AND DO NOT LET EXPOSED METAL TOUCH THE GAGGIA BODY. CONTACT WITH THE STAINLESS STEEL WILL CAUSE DAMAGE AS IT IS A GREAT ELECTRICAL CONDUCTOR!**_
 
@@ -282,23 +282,37 @@ Prepare 3 cable with the below spec:
 2. Red, 20AWG, 15cm, one exposed end, one male end 
 3. Black splitter, 20AWG, 15cm, one exposed end, one male end, one female end
 
+(INSERT IMAGE - would be good to see all cables in one image)
+
 Please check whether your dimmer ports placement in the case it differs from the images before connecting the dimmer, it's very important to feed the IN and OUT wires correctly!
+
+(INSERT IMAGE - back of dimmer board)
 
 Positive line Out - single red wire straight into the pump with the female end to connect. 
 Positive line In - single red wire with the male end to go into the connector that was removed from the port above 
 Neutral line In - with the black splitter, plug the male into the connector taken out of the pump and female into the pump itself.
 
-_**Triple check your dimmer board on what is marked as IN and OUT. 100% need to make sure they are connected properly. **_
+(INSERT IMAGE - connected board)
+
+_**Triple check your dimmer board on what is marked as IN and OUT. 100% need to make sure they are connected properly.**_
 
 ### 2.1.6 Pressure Transducer Config
 Installing the pressure transducer. The pressure sensor will be tapping into the hose connecting the pump outlet and the boiler inlet, the way people connect it is up to individuals, i would generally advise to take out the original hose and use the one ordered together with the pressure sensor, cut a similarly sized one out of the bought one and use the rest of the left length as additional transducer buffer.
 It's advisable after making the connections and just before connecting the transducer itself turn on the machine and while cold engage the pump to fill the transducer hose with water as well, leaving a lot of air in the system might play funny with the readings.
 
-(INSERT IMAGES)
+(INSERT IMAGES - of pressure transducer set up)
 
+### 2.1.7 Finish
+***
+Now you're ready to connect everything to the Arduino use 3.0.2 Appendix for wiring connectors. One piece of advice would be to solder all cables to their respective boards as during the machine operation there is quite a bit of vibration which can introduce noise/frequent. This can lead to unexplained behaviours.
 ***
 
-Now you're ready to connect everything to the Arduino use 3.0.2 Appendix for wiring connectors. One piece of advice would be to solder all cables to their respective boards as during the machine operation there is quite a bit of vibration which can introduce noise/frequent. This can lead to unexplained behaviours.
+On first start up record and send to #first-start channel of discord
+
+Change and save your correct region settings
+(INSERT IMAGE - settings screen)
+
+Configure you PP and PI settings
 
 # 3.0 Appendix
 ## 3.0.1 Schematics & Diagrams
