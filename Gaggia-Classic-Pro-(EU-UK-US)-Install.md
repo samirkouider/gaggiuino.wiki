@@ -423,12 +423,11 @@ Relay ports [1] and [2] are the high voltage circuit breaker
 ### Soldering 
 * Take your time soldering perfectly (no air balls)
 * Use the "Western Union" splice to link wires (GND and 5v)
+* Tin your wires to make them easier to solder.
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/Western_Union_splice.jpg" width="600" height="450">
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/soldered-wu-splice.jpg" width="600" height="450">
-
-* Tin your wires to make them easier to solder.
 
 SOLDERING GUIDE
 
@@ -441,5 +440,3 @@ SOLDERING GUIDE
 * Soldering 2: https://youtu.be/Fp37DPZVdRI
 * Crimping : https://youtu.be/nvPESov0HbY
 * Nextion : https://nextion.tech/faq-items/using-nextion-microsd/
-
-* TODO PROPER CRIMPING OF SPADES
