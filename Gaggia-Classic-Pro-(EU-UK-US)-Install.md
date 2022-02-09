@@ -307,7 +307,7 @@ Image of US ACS wiring
 
 _**Again!! Make sure this component is well insulated and enclosed. TAKE EXTRA CARE AND DO NOT LET EXPOSED METAL TOUCH THE GAGGIA BODY. CONTACT WITH THE STAINLESS STEEL WILL CAUSE DAMAGE AS IT IS A GREAT ELECTRICAL CONDUCTOR!**_
 
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ACS-enclosed.JPG" width="600" height="450"
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ACS-enclosed.JPG" width="600" height="450">
 
 ### 2.1.6 RobotDYN Dimmer Config
 Prepare 3 cable with the below spec:
