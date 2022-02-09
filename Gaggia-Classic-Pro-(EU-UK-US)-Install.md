@@ -72,16 +72,17 @@ Image of expansion with pins (solder from the bottom):
 
 Make sure the terminals are correct way round and place the Arduino into the expansion board.
 
-If you have to solder your pins then take the time now to get your soldering perfect. It'll save time in the long run. REFER TO THE 3.0 APPENDIX *3.0.3 Recommendations* FOR SOLDERING GUIDES!
+If you have to solder your pins then take the time now to get your soldering perfect. It'll save time in the long run. REFER TO APPENDIX *3.0.3 Recommendations* FOR SOLDERING GUIDES!
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/proper-solder.jpg" width="400" height="250">
 
 _**Attention! You are not soldering the Arduino to the expansion board itself. You are only soldering the pins to the Arduino and pins to the expansion board. The Arduino then just sits/connects into the expansion board pins.**_
 
-## 2.0.2 MAX6675 Config - refer to the appendix 3.2 for component wiring.
+## 2.0.2 MAX6675 Config
 
 ***
 For the below section you are using **AWG26** cable to connect to the Arduino board. 
+Refer to the appendix 3.2 for component wiring.
 ***
 
 You should have bought and received a MAX6675 board which comes with a test thermocouple. We're swapping this for the "C-M4 screw K-Type thermocouple sensor" as this is what will be replacing the original that's in the machine.
@@ -90,10 +91,11 @@ You should have bought and received a MAX6675 board which comes with a test ther
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/Thermocouple-Connections-test-m4.jpg" width="400" height="250">
 
-## 2.0.3 Nextion Config - refer to the appendix 3.2 for component wiring.
+## 2.0.3 Nextion Config
 
 ***
 For the below section you are using **AWG26** cable to connect to the Arduino board. 
+Refer to the appendix 3.2 for component wiring.
 ***
 
 The correct screen size is **2.4**". If yours does not have markings for wiring then please see below image
@@ -102,10 +104,11 @@ The correct screen size is **2.4**". If yours does not have markings for wiring 
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/nextion-test-basic.jpg" width="400" height="250">
 
-## 2.0.4 Relay Config - refer to the appendix 3.2 for component wiring.
+## 2.0.4 Relay Config
 
 ***
 For the below section you are using **AWG26** cable to connect to the Arduino board. 
+Refer to the appendix 3.2 for component wiring.
 ***
 
 This relay is what manages the temp by cutting the voltage when the thermocouple is at a set temp. 
