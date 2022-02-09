@@ -35,7 +35,7 @@ Check through the discord for any additional cable management parts you may like
 > * [Hose - either 4mm/10mm or 5mm/10mm](https://www.aliexpress.com/item/1005003157483270.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
 > * [Clamps](https://www.aliexpress.com/item/1005003341137707.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
 * PTFE aka teflon aka plumbers tape for sealing fittings (cheaper to get from a local hardware store)
-* Load Cells - [HX711 AND 500g Load Cells](https://www.aliexpress.com/item/32670225988.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4) - _**TWO OF EACH**_
+* [HX711 AND 500g Load Cells](https://www.aliexpress.com/item/32670225988.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4) - _**TWO OF EACH**_
 
 # 1.1 TOOLS
 List of **suggested** tools you're going to need for the complete install.
@@ -54,11 +54,7 @@ List of **suggested** tools you're going to need for the complete install.
 # 2.0.0 TEST INSTALL
 We are not installing inside the machine yet and we are doing minimal soldering at this point. We just want to test as much as we can to make sure we've not got any duds from a base functionality point of view.
 
-We need to understand what goes where. The schematics aren't really rocket science but for someone who's never disassembled or has no experience working with electrical circuits it might get confusing really fast. 
-
-Test the thermocouple/relay combo operation, apply some heat to the thermocouple end and see whether the relay led operates in HIGH/LOW modes.
-
-After testing you should see temp readings on your screen if everything went according to plan (you may get a brew loop and that is expected behaviour if there is nothing connected to A0).
+We need to understand what goes where. The schematics in (Appendix 3.0) aren't really rocket science but for someone who's never disassembled or has no experience working with electrical circuits it might get confusing really fast. 
 
 _**Due to the way the Arduino design works as well as the nature of how the on-board ADC functions in order to avoid a loop in regards to the BREW MODE it's required to connect the pins A0 -> GND, this is only needed if the ACS712 sensor board is not connected to the Arduino.**_
 
@@ -158,6 +154,8 @@ Method 2 - Open the .HMI file using Nextion Editor and using the File menu uploa
 * If your connections are all right (and well secured), you should see a temperature reading from the thermocouple
 * Try applying heat with your hand and you should see the temperature respond (if not, I recommend confirming all connections are correct and adequately tightened.  Mine did not respond at first and turned out one of the connections to the Arduino board was not tight enough)
 7. If everything looks good, move on to Installing into the Gaggia Classic Pro
+
+You may get a brew loop and that is expected behaviour if there is nothing connected to A0. 
 
 _**AGAIN!! Due to the way the Arduino design works as well as the nature of how the on-board ADC functions in order to avoid a loop in regards to the BREW MODE it's required to connect the pins A0 -> GND, this is only needed if the ACS712 sensor board is not connected to the Arduino.**_
 
