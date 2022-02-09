@@ -191,6 +191,8 @@ At this point you want to undo everything as we will now install into the machin
 All components except the Arduino and LCD will be internal to the machine. Remember this when wiring the LCD. 
 For each of the components we want to start guesstimating on cable length. You can do this by placing components where you want to place them. Close together components can share similar wiring i.e. 5v and GND.
 
+Please use the tables in **3.0.2 Appendix - Component Wiring** for details on pin connections to the Arduino. 
+
 ## Base Functionality
 ### 2.1.1 Power Delivery
 Take off the top cover of your machine by unscrewing the 2 top screws. Be sure to mark your top left power connector so you don't mix them up (even though it's not that hard to understand which one is which).
@@ -288,11 +290,11 @@ Another VERY important aspect is to have the board connected just as shown in th
 
 An easy way to understand whether your program has false readings is if the shot timer keeps starting randomly when the machine is in idle state.
 
-Image of EU/UK ACS wiring
+Image of ECO - EU/UK ACS wiring
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ACS-UK-WIRING.jpg" width="600" height="450">
 
-Image of US ACS wiring 
+Image of NON-ECO - US ACS wiring 
 
 (INSERT IMAGE - need a clean image of ACS install for US peeps)
 
@@ -319,11 +321,11 @@ Remove the connections detailed in the image below from the pump (mark the conne
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/pump-out.jpg" width="600" height="450">
 
 With the cables you prepared:
-* Cable 1: Dimmer positive line Out - single red wire with the exposed end going into the dimmer terminal and the female end going into one of (choose the left connection according to the image above) the pump connections itself. 
+* Cable 1: From the dimmer positive line Out - single red wire with the female end going into one of (choose the left connection according to the image above) the pump connections itself. 
 
-* Cable 2: Dimmer positive line In - single red wire with exposed end going to the dimmer terminal and the male end going into the connector that was removed from the pump above (in this case it would be the left connector).
+* Cable 2: From the dimmer positive line In - single red wire with the male end going into the connector that was removed from the pump above (in this case it would be the left connector).
 
-* Cable 3: Dimmer neutral line In - with the black splitter with exposed end going to the dimmer terminal, the male into the connector taken out of the pump (right connector) and female into the (right) remaining of the pump itself.
+* Cable 3: From the dimmer neutral line In - with the black splitter with the male into the connector taken out of the pump (right connector) and female into the (right) remaining connection on the pump itself.
 
 (INSERT IMAGE - connected board)
 
