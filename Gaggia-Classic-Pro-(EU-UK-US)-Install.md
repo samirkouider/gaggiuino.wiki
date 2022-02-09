@@ -191,8 +191,8 @@ Take off the top cover of your machine by unscrewing the 2 top screws. Be sure t
 Prepare 2 splitter cables with the below specs:
 The female end will go in Gaggia's front panel. One male splitter end will go into the connection that came out of the switch position the other male will be for some more wires further down.
 
-1. 1 x Black splitter, 18/20AWG about 10cm, male end, male end
-2. 1 x Red splitter, 18/20AWG about 10cm, male end, male end
+1. 1 x Black splitter, 15AWG about 10cm, male end, male end
+2. 1 x Red splitter, 15AWG about 10cm, male end, male end
 
 Example of a splitter: (INSERT IMAGE)
 
@@ -208,8 +208,8 @@ On your selected power supply see 3.0 Appendix for wiring to the Arduino.
 
 Prepare two more cables with the below spec:
 
-1. 1 x Black, 18/20AWG about 10cm, female spade end, exposed end
-2. 1 x Red, 18/20AWG about 10cm, female spade end, exposed end
+1. 1 x Black, 18/20AWG about 15cm, female spade end, exposed end
+2. 1 x Red, 18/20AWG about 15cm, female spade end, exposed end
 
 Connect the female end to the male end of the panel cable from above step (match the colours)
 
@@ -229,7 +229,13 @@ Detach the boiler (don't remove completely) and replace the original thermocoupl
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/m4-thermo.jpg" width="600" height="450">
 
 ### 2.1.3 Relay Config 
-Prepare 2 red 15AWG cables you'll use to connect to what was disconnected from the thermostat to the port 1 and 2 of the SSR relay. About 10cm will suffice, one end should be crimped with a male spade connector and the loose end should be bare stripped wire about 2cm exposed and screw down to the relay.  
+
+Prepare 2 cables with below spec:
+
+1. 2 x Red, 15AWG, one male end, one exposed end, 10cm
+
+You'll use them to connect to what was disconnected from the thermostat to the port 1 and 2 of the SSR relay. 
+About 10cm will suffice, one end should be crimped with a male spade connector and the loose end should be stripped wire about 2cm exposed and screw down on the relay r to terminals.   
 
 So you end up having them connected like this:
 
@@ -242,19 +248,33 @@ So you end up having them connected like this:
 ## Extended Functionality
 
 ### 2.1.3 ACS Sensor Config
-While installing the ACS712 Hall current sensor please note in the photo below the way the sensor faces the camera and how the cable passthrough is done with the cable originally connected to the middle slot front panel brew button (1). It's a short cable connecting the brew button with the steam button, we leave it connected to the steam button but the end which was connected to the middle slot of the brew button connects now to the top port of the ACS712 board (1) and then the exit (2) port of the ACS712 board feeds a cable to the original front panel brew button position.
+While installing the ACS712 Hall current sensor please note in the orientation of the board.
 
-It is important to connect the cables properly as the sensor has a polarity and when incorrectly connected outputs a negative value! Another VERY important aspect is to have the board connected just as shown in the picture (location and position) as well as only the necessary cables connected to the sensor board itself, no additional wires(high or low voltage) should be positioned anywhere around the hall effect sensor as this will most likely create unexpected reads that will confuse the program. A easy way to understand whether your program has false readings is if the shot timer keeps starting randomly when the machine is in idle state.
+Prepare cables with below spec:
+
+1. Red, 15AWG, one female end, one exposed end, 10cm
+
+2. Red, 15AWG, one male end, one exposed end, 10cm
+
+It is important to connect the cables properly as the sensor has a polarity and when incorrectly connected outputs a negative value! 
+
+Another VERY important aspect is to have the board connected just as shown in the picture (location and position) as well as only the necessary cables connected to the sensor board itself, no additional wires(high or low voltage) should be positioned anywhere around the hall effect sensor as this will most likely create unexpected reads that will confuse the program.
+
+An easy way to understand whether your program has false readings is if the shot timer keeps starting randomly when the machine is in idle state.
 
 Image of UK ACS wiring
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ACS-UK-WIRING.jpg" width="600" height="450">
 
+Image of US ACS wiring 
+
+(INSERT IMAGE)
+
 _**INSULATE THE ACS SENSOR BY APPLYING INSULATION TAPE TO THE BACK OF THE BOARD OR PUT IT INSIDE AN ENCLOSURE. TAKE EXTRA CARE AND DO NOT LET EXPOSED METAL TOUCH THE GAGGIA BODY. CONTACT WITH THE STAINLESS STEEL WILL CAUSE DAMAGE AS IT IS A GREAT ELECTRICAL CONDUCTOR!**_
 
 ### 2.1.5 RobotDYN Dimmer Config
 
-The image above is provided as a reference to understand how the connection through the dimmer is made, please check whether your dimmer high voltage ports placement differs from the above image before connecting the dimmer, it's very important to feed the IN wires properly.
+Please check whether your dimmer high voltage ports placement differs from the above image before connecting the dimmer, it's very important to feed the IN wires properly.
 Installing the pressure transducer. The pressure sensor will be tapping into the hose connecting the pump outlet and the boiler inlet, the way people connect it is up to individuals, i would generally advise to take out the original hose and use the one ordered together with the pressure sensor, cut a similarly sized one out of the bought one and use the rest of the left length as additional transducer buffer.
 It's advisable after making the connections and just before connecting the transducer itself turn on the machine and while cold engage the pump to fill the transducer hose with water as well, leaving a lot of air in the system might play funny with the readings.
 
