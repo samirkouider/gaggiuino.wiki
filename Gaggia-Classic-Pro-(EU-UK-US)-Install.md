@@ -133,6 +133,9 @@ Note: Uploading won't work with the LCD connected
 * * [RBD Dimmer](https://github.com/RobotDynOfficial/RBDDimmer)
 **Must be UnZipped** UNZIP the files to the Arduino Library folder (default path is located in your local documents folder.  You should see the added libraries from step 4 here as well.)
 6. Open Gaggiuino.ino (located in Gaggiuino folder from step 3). If prompted to create a sketch folder, press OK
+
+**AT THIS POINT AFTER INSTALLING LIBRARIES RESTART THE IDE SOFTWARE**
+
 7. Unplug the LCD from our Arduino Board mock setup
 8. Plug the Arduino in via USB cable (must be a data transfer cable, not just a power cable)
 9. Set Board, Processor, Port:  Navigate to “Tools” in the top menu: 
