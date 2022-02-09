@@ -166,7 +166,7 @@ Method 2 - Open the .HMI file using Nextion Editor and using the File menu uploa
 2. Locate “nextion-discovery-lcd.tft” or “nextion-basic-lcd.tft” (depends on what you purchased)
 3. Copy the file to a FAT32 formatted MicroSD card
 * If on Mac for some reason it adds a second file beginning with a "." use terminal to change directory to the microSD and use "rm ._nextion-*YOUR-VERSION*-lcd.tft" to remove that file.
-4. Insert MicroSD card into Nextion display
+4. Place MicroSD card inside the Nextion display
 5. Power on the Arduino Board Setup and installation should occur automatically
 6. Once “successed” Reboot the Arduino
 * At this point you should now see the Gaggiuino project on the LCD
