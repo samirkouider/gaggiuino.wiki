@@ -422,12 +422,17 @@ Relay ports [1] and [2] are the high voltage circuit breaker
 ## 3.0.3 Recommendations
 ### Soldering 
 * Take your time soldering perfectly (no air balls)
-* Use the "Western Union" splice 
-* Tin your wires.
+* Use the "Western Union" splice to link wires (GND and 5v)
+
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/Western_Union_splice.jpg" width="600" height="450">
+
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/soldered-wu-splice.jpg" width="600" height="450">
+
+* Tin your wires to make them easier to solder.
 
 SOLDERING GUIDE
 
-<img src=" https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/proper-solder.jpg" width="600" height="450">
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/proper-solder.jpg" width="600" height="450">
 
 ### Resources
 * GitHub: https://github.com/Zer0-bit/gaggiuino
