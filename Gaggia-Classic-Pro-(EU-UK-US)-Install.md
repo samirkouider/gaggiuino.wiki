@@ -81,8 +81,9 @@ _**Attention! You are not soldering the Arduino to the expansion board itself. Y
 ## 2.0.2 MAX6675 Config
 
 ***
-For the below section you are using **AWG26** cable to connect to the Arduino board. 
-Refer to the appendix 3.2 for component wiring.
+For the below section you are using **AWG26** cable to connect to the Arduino board.
+ 
+**Refer to the appendix 3.2 for component wiring.**
 ***
 
 You should have bought and received a MAX6675 board which comes with a test thermocouple. We're swapping this for the "C-M4 screw K-Type thermocouple sensor" as this is what will be replacing the original that's in the machine.
@@ -95,7 +96,8 @@ You should have bought and received a MAX6675 board which comes with a test ther
 
 ***
 For the below section you are using **AWG26** cable to connect to the Arduino board. 
-Refer to the appendix 3.2 for component wiring.
+ 
+**Refer to the appendix 3.2 for component wiring.**
 ***
 
 The correct screen size is **2.4**". If yours does not have markings for wiring then please see below image
@@ -108,14 +110,15 @@ The correct screen size is **2.4**". If yours does not have markings for wiring 
 
 ***
 For the below section you are using **AWG26** cable to connect to the Arduino board. 
-Refer to the appendix 3.2 for component wiring.
+ 
+**Refer to the appendix 3.2 for component wiring.**
 ***
 
 This relay is what manages the temp by cutting the voltage when the thermocouple is at a set temp. 
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/Relay-basic-test.jpg" width="600" height="450">
 
-## 2.0.5 Software Install - Flash Arduino and Nextion
+## 2.0.5 Software Install
 
 ### Arduino Software Upload
 Plug the Arduino board in to PC/Mac using the mini USB cable that came with it and upload the code to the Arduino board.
