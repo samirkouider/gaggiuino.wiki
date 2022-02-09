@@ -346,7 +346,9 @@ _**TO DO**_
 
 ### 2.1.9 Finish
 ***
-If you haven't already, you're ready to connect everything to the Arduino use 3.0.2 Appendix for wiring connectors. One piece of advice would be to solder all cables to their respective boards as during the machine operation there is quite a bit of vibration which can introduce noise/frequent. This can lead to unexplained behaviours.
+If you haven't already, you're ready to connect everything to the Arduino. Use 3.0.2 Appendix for **Component Wiring** tables. 
+
+One piece of advice would be to solder all cables to their respective boards as during the machine operation there is quite a bit of vibration which can introduce noise/frequent. This can lead to unexplained behaviours.
 
 Any components sitting next to each other can have their equivalent pins linked with a cable.
 
