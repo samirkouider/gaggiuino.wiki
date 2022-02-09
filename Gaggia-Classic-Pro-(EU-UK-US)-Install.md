@@ -34,7 +34,7 @@ Check through the discord for any additional cable management parts you may like
 > * [Fitting - 6mm](https://a.aliexpress.com/_vcLoZM) OR alternatively [Fitting - 10mm/PE](https://www.aliexpress.com/item/4001338085412.html)
 > * [Hose - either 4mm/10mm or 5mm/10mm](https://www.aliexpress.com/item/1005003157483270.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
 > * [Clamps](https://www.aliexpress.com/item/1005003341137707.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
-* PTFE aka teflon aka plumbers tape for sealing fittings (cheaper to get from a local hardware store)
+* PTFE aka Teflon aka plumbers tape for sealing fittings (cheaper to get from a local hardware store)
 * [HX711 AND 500g Load Cells](https://www.aliexpress.com/item/32670225988.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4) - _**TWO OF EACH**_
 
 # 1.1 TOOLS
@@ -137,7 +137,7 @@ Note: Uploading won't work with the LCD connected
 * Download Library Zip Files:
 * * [ACS712](https://github.com/rkoptev/ACS712-arduino) 
 * * [RBD Dimmer](https://github.com/RobotDynOfficial/RBDDimmer)
-**Must be UnZipped** UNZIP the files to the Arduino Library folder (default path is located in your local documents folder.  You should see the added libraries from step 4 here as well.)
+**Files must be unzipped** to the Arduino Library folder (default path is located in your local documents folder.  You should see the added libraries from step 4 here as well.)
 6. Open Gaggiuino.ino (located in Gaggiuino folder from step 3). If prompted to create a sketch folder, press OK
 
 **AT THIS POINT AFTER INSTALLING LIBRARIES RESTART THE IDE SOFTWARE**
@@ -195,7 +195,7 @@ _**Only start working on your machine while it's completely disconnected from th
 At this point you want to undo everything as we will now install into the machine. 
 
 All components except the Arduino and LCD will be internal to the machine. Remember this when wiring the LCD. 
-For each of the components we want to start guesstimating on cable length. You can do this by placing components where you want to place them. Close together components can share similar wiring i.e 5v and GND.
+For each of the components we want to start guesstimating on cable length. You can do this by placing components where you want to place them. Close together components can share similar wiring i.e. 5v and GND.
 
 ## Base Functionality
 
@@ -375,7 +375,7 @@ All going well, feel like an absolute coffee titan each and every time you pull 
 
 You can find the defined pins at the top of the .ino file.
 
-A suggestion on wiring; components that are inside same enclosure, the same connection can be linked. i.e solder a cable to the 5v pin then take the other end and solder to the 5V of the other component, from there take one cable to the Arduino. An alternative way is to  solder similar connections and apply heat-shrink before the exit to the machine then take one wire through the machine to the Arduino.
+A suggestion on wiring; components that are inside same enclosure, the same connection can be linked i.e. solder a cable to the 5v pin then take the other end and solder to the 5V of the other component, from there take one cable to the Arduino. An alternative way is to  solder similar connections and apply heat-shrink before the exit to the machine then take one wire through the machine to the Arduino.
 
 1. POWER DELIVERY RECOMMENDATION
 
@@ -393,7 +393,7 @@ Method 2 - If powering using the [ 12v ] power supply module + [ 9v ] step-down 
 | 9v | VIN | 
 | GND | GND |
 
-All the other boards below will get their power from the arduino 5v / GND pins and it's extrmely important they are powered using those outputs.
+All the other boards below will get their power from the Arduino 5v / GND pins and it's extremely important they are powered using those outputs.
 
 2. MAX6675 WIRING
 
