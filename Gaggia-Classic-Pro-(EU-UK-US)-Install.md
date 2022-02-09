@@ -121,7 +121,7 @@ This relay is what manages the temp by cutting the voltage when the thermocouple
 ## 2.0.5 Software Install
 
 ### Arduino Software Upload
-Plug the Arduino board in to PC/Mac using the mini USB cable that came with it and upload the code to the Arduino board.
+Plug the Arduino board into PC/Mac using the mini-USB cable that came with it and upload the code to the Arduino board.
 Note: Uploading won't work with the LCD connected
 
 1. Download/Install [Arduino IDE](https://www.arduino.cc/en/software)
@@ -188,7 +188,7 @@ _**!! WARNING !!**_
 
 _**Do not underestimate the danger of electricity or overestimate your ability to work around it.**_
 
-_**Only start working on your machine while it's completely disconnected from the mains power socket, also by agreeing to follow the below guide I cannot be deemed responsible for any of the damage you induce to your house appliances, yourself, your cat, friend or gold fish and it will be entirely your fault! **_
+_**Only start working on your machine while it's completely disconnected from the mains power socket, also by agreeing to follow the below guide I cannot be deemed responsible for any of the damage you induce to your house appliances, yourself, your cat, friend or goldfish and it will be entirely your fault! **_
 
 ***
 
