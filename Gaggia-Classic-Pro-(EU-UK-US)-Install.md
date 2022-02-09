@@ -196,8 +196,8 @@ Take off the top cover of your machine by unscrewing the 2 top screws. Be sure t
 
 Prepare 2 splitter cables with the below specs:
 
-1. Black splitter, 15AWG about 10cm, female end, male end, male end
-2. Red splitter, 15AWG about 10cm, female end, male end, male end
+1. Black splitter, 15AWG, 10cm, female end, male end, male end
+2. Red splitter, 15AWG, 10cm, female end, male end, male end
 
 The female end will go in Gaggia's front panel. One male splitter end will go into the connection that came out of the switch position the other male will be for some more wires further down.
 
@@ -213,8 +213,8 @@ US piggyback from switch locations:
 
 Prepare two more cables with the below spec:
 
-1. Black, 18/20AWG about 15cm, female end, exposed end
-2. Red, 18/20AWG about 15cm, female end, exposed end
+1. Black, 18/20AWG, about 15cm, female end, exposed end
+2. Red, 18/20AWG, about 15cm, female end, exposed end
 
 Connect the female end to the male end of the splitter cable from above step (match the colours)
 
@@ -239,7 +239,7 @@ See **3.0 Appendix** for wiring to the Arduino.
 
 Prepare 2 cables with below spec:
 
-1. Red, 15AWG, one male end, one exposed end, 10cm
+1. Red, 15AWG, 10cm, one male end, one exposed end
 
 You'll use them to connect to what was disconnected from the thermostat to the port 1 and 2 of the SSR relay, like so:
 
@@ -256,9 +256,8 @@ While installing the ACS712 Hall current sensor please note in the orientation o
 
 Prepare cables with below spec:
 
-1. Red, 15AWG, one female end, one exposed end, 10cm
-
-2. Red, 15AWG, one male end, one exposed end, 10cm
+1. Red, 15AWG, 10cm, one female end, one exposed end
+2. Red, 15AWG, 10cm, one male end, one exposed end
 
 It is important to connect the cables properly as the sensor has a polarity and when incorrectly connected outputs a negative value! 
 
@@ -277,12 +276,27 @@ Image of US ACS wiring
 _**INSULATE THE ACS SENSOR BY APPLYING INSULATION TAPE TO THE BACK OF THE BOARD OR PUT IT INSIDE AN ENCLOSURE. TAKE EXTRA CARE AND DO NOT LET EXPOSED METAL TOUCH THE GAGGIA BODY. CONTACT WITH THE STAINLESS STEEL WILL CAUSE DAMAGE AS IT IS A GREAT ELECTRICAL CONDUCTOR!**_
 
 ### 2.1.5 RobotDYN Dimmer Config
+Prepare 3 cable with the below spec:
 
-Please check whether your dimmer high voltage ports placement differs from the above image before connecting the dimmer, it's very important to feed the IN wires properly.
+1. Red, 20AWG, 15cm, one exposed end, one female end 
+2. Red, 20AWG, 15cm, one exposed end, one male end 
+3. Black splitter, 20AWG, 15cm, one exposed end, one male end, one female end
+
+Please check whether your dimmer ports placement in the case it differs from the images before connecting the dimmer, it's very important to feed the IN and OUT wires correctly!
+
+Positive line Out - single red wire straight into the pump with the female end to connect. 
+Positive line In - single red wire with the male end to go into the connector that was removed from the port above 
+Neutral line In - with the black splitter, plug the male into the connector taken out of the pump and female into the pump itself.
+
+_**Triple check your dimmer board on what is marked as IN and OUT. 100% need to make sure they are connected properly. **_
+
+### 2.1.6 Pressure Transducer Config
 Installing the pressure transducer. The pressure sensor will be tapping into the hose connecting the pump outlet and the boiler inlet, the way people connect it is up to individuals, i would generally advise to take out the original hose and use the one ordered together with the pressure sensor, cut a similarly sized one out of the bought one and use the rest of the left length as additional transducer buffer.
 It's advisable after making the connections and just before connecting the transducer itself turn on the machine and while cold engage the pump to fill the transducer hose with water as well, leaving a lot of air in the system might play funny with the readings.
 
-### 2.1.6 Pressure Transducer Config
+(INSERT IMAGES)
+
+***
 
 Now you're ready to connect everything to the Arduino use 3.0.2 Appendix for wiring connectors. One piece of advice would be to solder all cables to their respective boards as during the machine operation there is quite a bit of vibration which can introduce noise/frequent. This can lead to unexplained behaviours.
 
@@ -395,6 +409,7 @@ SOLDERING GUIDE
 * Discord: https://discord.com/channels/890339612441063494/890339612441063497
 * Soldering 1: https://youtu.be/Fb7ONG08BUk
 * Soldering 2: https://youtu.be/Fp37DPZVdRI
+* Crimping : https://youtu.be/nvPESov0HbY
 * Nextion : https://nextion.tech/faq-items/using-nextion-microsd/
 
 * TODO PROPER CRIMPING OF SPADES
