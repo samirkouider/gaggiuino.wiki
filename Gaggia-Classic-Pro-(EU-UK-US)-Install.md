@@ -321,7 +321,7 @@ Neutral line In - with the black splitter, plug the male into the connector take
 
 _**Triple check your dimmer board on what is marked as IN and OUT. 100% need to make sure they are connected properly.**_
 
-_**Again!!! Make sure this component is well insulated and enclosed. You do not want to touch it or let it make contact with anything whilst the machine is on! **_
+_**Again!!! Make sure this component is well insulated and enclosed. You do not want to touch it or let it make contact with anything whilst the machine is on!**_
 
 ### 2.1.7 Pressure Transducer Config
 Installing the pressure transducer. The pressure sensor will be tapping into the orange braided hose connecting the pump outlet and the boiler inlet. I would generally advise to take out the original hose and use the one ordered together with the pressure sensor, cut a similarly sized one out of the hose purchased and use the rest of the left length as additional transducer buffer.
