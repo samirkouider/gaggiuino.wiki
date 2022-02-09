@@ -43,7 +43,7 @@ List of **suggested** tools you're going to need for the complete install.
 * Set of screwdrivers
 * Multi-meter
 * [Soldering iron](https://bit.ly/3tijlOI)
-* [Wire strippers](https://www.aliexpress.com/item/1005003438703016.html?spm=a2g0o.productlist.0.0.b23d58d9dowJnZ&algo_pvid=bb9dd216-d8af-4a90-b854-e6f4ef3a7f14&algo_exp_id=bb9dd216-d8af-4a90-b854-e6f4ef3a7f14-7&pdp_ext_f=%7B%22sku_id%22%3A%2212000025793684332%22%7D&pdp_pi=-1%3B8.31%3B-1%3B-1%40salePrice%3BGBP%3Bsearch-mainSearch) (these come with additional features like wire cutter and crimping functionality)
+* [Wire strippers](https://www.aliexpress.com/item/1005003438703016.html?spm=a2g0o.productlist.0.0.b23d58d9dowJnZ&algo_pvid=bb9dd216-d8af-4a90-b854-e6f4ef3a7f14&algo_exp_id=bb9dd216-d8af-4a90-b854-e6f4ef3a7f14-7&pdp_ext_f=%7B%22sku_id%22%3A%2212000025793684332%22%7D&pdp_pi=-1%3B8.31%3B-1%3B-1%40salePrice%3BGBP%3Bsearch-mainSearch) (these come with additional features like wire cutting and crimping functionalities)
 * Crimpers
 * Pliers 
 * Vice grip
@@ -266,7 +266,7 @@ You'll use them to connect to what was disconnected from the thermostat to the p
 2. Unplug and secure steam switch wire 5.
 3. Replace the SSR brew thermostat connected wires with the steam thermostat wires.
 4. Bridge the brew thermostat wires (the wires we just disconnected from the SSR in favour of the steam thermostat ones)
-5. Connect steam switch poles 4 and 5 to the Arduino nano as shown in **3.0.2 Component Wiring - 5. STEAM HANDLING WIRING**, using AWG26 wires.
+5. Connect steam switch poles 4 and 5 to the Arduino nano as shown in **3.0.2 Component Wiring - 5. STEAM HANDLING WIRING**, using 26AWG wires.
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/steam-config.png" width="600" height="450">
 
@@ -277,8 +277,8 @@ While installing the ACS712 Hall current sensor please note in the orientation o
 
 Prepare cables with below spec:
 
-1. Red, 15AWG, 10cm, one female end, one exposed end
-2. Red, 15AWG, 10cm, one male end, one exposed end
+1. Red, 18/20AWG, 10cm, one female end, one exposed end
+2. Red, 18/20AWG, 10cm, one male end, one exposed end
 
 It is important to connect the cables properly as the sensor has a polarity and when incorrectly connected outputs a negative value! 
 
@@ -301,9 +301,9 @@ _**Again!! Make sure this component is well insulated and enclosed. TAKE EXTRA C
 ### 2.1.6 RobotDYN Dimmer Config
 Prepare 3 cable with the below spec:
 
-1. Red, 20AWG, 15cm, one exposed end, one female end 
-2. Red, 20AWG, 15cm, one exposed end, one male end 
-3. Black splitter, 20AWG, 15cm, one exposed end, one male end, one female end
+1. Red, 18/20AWG, 15cm, one exposed end, one female end 
+2. Red, 18/20AWG, 15cm, one exposed end, one male end 
+3. Black splitter, 18/20AWG, 15cm, one exposed end, one male end, one female end
 
 (INSERT IMAGE - would be good to see all cables in one image)
 
