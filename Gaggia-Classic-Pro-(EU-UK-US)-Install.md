@@ -262,10 +262,18 @@ You'll use them to connect to what was disconnected from the thermostat to the p
 
 ### 2.1.4 Steam Config 
 
+_**Very important to not turn on the machine until we check the steam switch wire positions**_
+
 1. Move steam switch wire 4 to steam switch pole 1.
 2. Unplug and secure steam switch wire 5.
-3. Replace the SSR brew thermostat connected wires with the steam thermostat wires.
-4. Bridge the brew thermostat wires (the wires we just disconnected from the SSR in favour of the steam thermostat ones)
+3. Replace the SSR relay brew thermostat connected wires with the steam thermostat wires (see below steam thermostat wires)
+
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/steam-thermo.JPG" width="600" height="450">
+
+4. Bridge the brew thermostat wires (the wires we just disconnected from the SSR relay) with a cable with male spade on both ends (yes, you are connecting them together).
+
+(INSERT IMAGE - of brew wires bridged together)
+
 5. Connect steam switch poles 4 and 5 to the Arduino nano as shown in **3.0.2 Component Wiring - 5. STEAM HANDLING WIRING**, using 26AWG wires.
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/steam-config.png" width="600" height="450">
@@ -296,7 +304,7 @@ Image of US ACS wiring
 
 _**Again!! Make sure this component is well insulated and enclosed. TAKE EXTRA CARE AND DO NOT LET EXPOSED METAL TOUCH THE GAGGIA BODY. CONTACT WITH THE STAINLESS STEEL WILL CAUSE DAMAGE AS IT IS A GREAT ELECTRICAL CONDUCTOR!**_
 
-(INSERT IMAGE - need a clean image of ACS ENCLOSED and in the proper location)
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ACS-enclosed.JPG" width="600" height="450"
 
 ### 2.1.6 RobotDYN Dimmer Config
 Prepare 3 cable with the below spec:
