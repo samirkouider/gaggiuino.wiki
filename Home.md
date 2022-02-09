@@ -23,17 +23,17 @@ Below is a pic of the mod with all the components excluding the pressure transdu
 
 ### Base
 
-> * Plan out where the components will sit inside the machine to determine cable length.
-> * Swap out thermocouple - ease out the boiler (don't fully remove it) in order to gain more access.
-> * Install the max temp board - isolate the board using an enclosure or tape it up after wiring.
-> * Place and wire relay - sit/attach the back plate or relay on the body of the machine, add some thermal paste.
+> * Plan out where the components will sit inside the machine to determine cable length
 > * Create piggyback cables. Determine what switch points to piggyback from.
 > * Wire in power delivery method - isolate the board using an enclosure or tape it up after wiring.
+> * If you have the eco timer, disable it.
+> * Swap out thermocouple - ease out the boiler (don't fully remove it) in order to gain more access.
+> * Install the max temp board - isolate the board using an enclosure or tape it up after wiring.
+> * Place and wire relay - sit/attach the back plate or relay on the body of the machine, add some thermal paste
 > * Test.
 
 ### Extended
 
-> * If you have the eco timer, disable it.
 > * Install ACS - isolate the board using an enclosure or tape it up after wiring.
 > * Install dimmer - isolate the board using an enclosure or tape it up after wiring.
 > * Install the pressure sensor.
