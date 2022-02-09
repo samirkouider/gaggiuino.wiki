@@ -252,7 +252,7 @@ Prepare 2 cables with below spec:
 
 1. Red, 15AWG, 10cm, one male end, one exposed end
 
-You'll use them to connect to what was disconnected from the thermostat to the port 1 and 2 of the SSR relay, like so:
+You'll use them to connect to what was disconnected from the brew thermostat to the port 1 and 2 of the SSR relay, like so:
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ssr-test.jpg" width="600" height="450">
 
@@ -263,6 +263,8 @@ You'll use them to connect to what was disconnected from the thermostat to the p
 ### 2.1.4 Steam Config 
 
 _**Very important to not turn on the machine until we check the steam switch wire positions**_
+
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/steam-config.png" width="600" height="450">
 
 1. Move steam switch wire 4 to steam switch pole 1.
 2. Unplug and secure steam switch wire 5.
@@ -275,8 +277,6 @@ _**Very important to not turn on the machine until we check the steam switch wir
 (INSERT IMAGE - of brew wires bridged together)
 
 5. Connect steam switch poles 4 and 5 to the Arduino nano as shown in **3.0.2 Component Wiring - 5. STEAM HANDLING WIRING**, using 26AWG wires.
-
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/steam-config.png" width="600" height="450">
 
 ## Extended Functionality
 
