@@ -231,7 +231,7 @@ If using the 5v PS - the 2 AC IN ports will be where the exposed end of your red
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/5v-pd.jpg" width="600" height="450">
 
-See **3.0 Appendix** for wiring to the Arduino. 
+_**Make sure this component is well insulated and enclosed. You do not want to touch it or let it make contact with anything whilst the machine is on! **_
 
 **_If you have the ECO version (the machine turns off automatically after 20mins) bridge your brew switch with a cable with two male ends, as per below:_**
 
@@ -243,6 +243,8 @@ See **3.0 Appendix** for wiring to the Arduino.
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/Thermocouple-removal.jpg" width="600" height="450">
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/m4-thermo.jpg" width="600" height="450">
+
+_**Again! Make sure this component is well insulated and enclosed. You do not want to touch it or let it make contact with anything whilst the machine is on! **_
 
 ### 2.1.3 Relay Config 
 
@@ -261,6 +263,7 @@ You'll use them to connect to what was disconnected from the thermostat to the p
 ### 2.1.4 Steam Config 
 
 TO DO!
+
 
 ## Extended Functionality
 
@@ -286,7 +289,7 @@ Image of US ACS wiring
 
 (INSERT IMAGE - need a clean image of ACS install for US peeps)
 
-_**INSULATE THE ACS SENSOR BY APPLYING INSULATION TAPE TO THE BACK OF THE BOARD OR PUT IT INSIDE AN ENCLOSURE. TAKE EXTRA CARE AND DO NOT LET EXPOSED METAL TOUCH THE GAGGIA BODY. CONTACT WITH THE STAINLESS STEEL WILL CAUSE DAMAGE AS IT IS A GREAT ELECTRICAL CONDUCTOR!**_
+_**Again!! Make sure this component is well insulated and enclosed. TAKE EXTRA CARE AND DO NOT LET EXPOSED METAL TOUCH THE GAGGIA BODY. CONTACT WITH THE STAINLESS STEEL WILL CAUSE DAMAGE AS IT IS A GREAT ELECTRICAL CONDUCTOR!**_
 
 (INSERT IMAGE - need a clean image of ACS ENCLOSED and in the proper location)
 
@@ -313,6 +316,8 @@ Neutral line In - with the black splitter, plug the male into the connector take
 
 _**Triple check your dimmer board on what is marked as IN and OUT. 100% need to make sure they are connected properly.**_
 
+_**Again!!! Make sure this component is well insulated and enclosed. You do not want to touch it or let it make contact with anything whilst the machine is on! **_
+
 ### 2.1.7 Pressure Transducer Config
 Installing the pressure transducer. The pressure sensor will be tapping into the orange braided hose connecting the pump outlet and the boiler inlet. I would generally advise to take out the original hose and use the one ordered together with the pressure sensor, cut a similarly sized one out of the hose purchased and use the rest of the left length as additional transducer buffer.
 
@@ -320,22 +325,27 @@ It's advisable after making the connections and just before connecting the trans
 
 (INSERT IMAGES - of pressure transducer set up)
 
-### 2.1.7 Finish
-***
-Now you're ready to connect everything to the Arduino use 3.0.2 Appendix for wiring connectors. One piece of advice would be to solder all cables to their respective boards as during the machine operation there is quite a bit of vibration which can introduce noise/frequent. This can lead to unexplained behaviours.
+### 2.1.8 Load Cells Config
+_**TO DO**_
 
-Also any components sitting next to each other can have their equivalent pins linked with a cable.
+### 2.1.9 Finish
+***
+If you haven't already, you're ready to connect everything to the Arduino use 3.0.2 Appendix for wiring connectors. One piece of advice would be to solder all cables to their respective boards as during the machine operation there is quite a bit of vibration which can introduce noise/frequent. This can lead to unexplained behaviours.
+
+Any components sitting next to each other can have their equivalent pins linked with a cable.
 
 You will be expected to solder similar pins i.e. GND and 5v together in order to fit into and screw down on the expansion board terminals.
 ***
 
-On first start up record and send to #first-start channel of discord
+On first start up record and send to #first-start channel of discord. This helps with diagnosing issues.
 
-Change and save your correct region settings
+Remember to change and save your correct region settings.
 
 (INSERT IMAGE - settings screen)
 
-Configure you PP and PI settings
+Configure you PP and PI settings and get prepped for a shot if all is well. Record and upload to #first-shot on the discord. 
+
+All going well, feel like an absolute coffee titan each and every time you pull a shot.
 
 # 3.0 Appendix
 ## 3.0.1 Schematics & Diagrams
