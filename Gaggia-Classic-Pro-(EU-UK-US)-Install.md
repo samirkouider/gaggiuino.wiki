@@ -268,7 +268,7 @@ You'll use them to connect to what was disconnected from the thermostat to the p
 4. Bridge the brew thermostat wires (the wires we just disconnected from the SSR in favour of the steam thermostat ones)
 5. Connect steam switch poles 4 and 5 to the Arduino nano as shown in **3.0.2 Component Wiring - 5. STEAM HANDLING WIRING**, using AWG26 wires.
 
-<img src=https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/steam-config.png" width="600" height="450">
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/steam-config.png" width="600" height="450">
 
 ## Extended Functionality
 
