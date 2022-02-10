@@ -348,6 +348,8 @@ It's advisable after making the connections and just before connecting the trans
 
 (INSERT IMAGES - of pressure transducer set up)
 
+Please use the tables in **3.0.2 Appendix - Component Wiring** for details on RED, BLACK andYELLOW wire connections to the Arduino. 
+
 ### 2.1.8 Load Cells Config
 _**TO DO**_
 
