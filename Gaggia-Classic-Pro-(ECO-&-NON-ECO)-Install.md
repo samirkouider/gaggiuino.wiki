@@ -227,6 +227,8 @@ If using the 5v PS - the 2 AC IN ports will be where the exposed end of your red
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/5v-pd.jpg" width="600" height="450">
 
+Please use the tables in **3.0.2 Appendix - Component Wiring** for details on wiring VCC and GND connections to the Arduino. 
+
 _**Make sure this component is well insulated and enclosed. You do not want to touch it or let it make contact with anything whilst the machine is on! **_
 
 **_If you have the ECO version (the machine turns off automatically after 20mins) bridge your brew switch with a 15AWG cable with two male ends, as per below:_**
@@ -253,6 +255,8 @@ You'll use them to connect to what was disconnected from the brew thermostat to 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/SSR-Relay-wiring.jpg" width="600" height="450">
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ssr-relay-attached.jpg" width="600" height="450">
+
+Please use the tables in **3.0.2 Appendix - Component Wiring** for details on 3 & 4 connections to the Arduino. 
 
 ### 2.1.4 Steam Config - PLEASE NOTE THIS HASN'T BEEN TESTED ON ECO VERSION OF GCP
 
@@ -302,6 +306,8 @@ _**Again!! Make sure this component is well insulated and enclosed. TAKE EXTRA C
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ACS-enclosed.JPG" width="600" height="450">
 
+Please use the tables in **3.0.2 Appendix - Component Wiring** for details on VCC, GND and OUT connections to the Arduino.
+
 ### 2.1.6 RobotDYN Dimmer Config
 Prepare 3 cables with the below spec:
 1. Red, 18/20AWG, 15cm, one exposed end, one female end 
@@ -332,6 +338,8 @@ With the cables you prepared:
 _**Triple check your dimmer board on what is marked as IN and OUT. 100% need to make sure they are connected properly.**_
 
 _**Again!!! Make sure this component is well insulated and enclosed. You do not want to touch it or let it make contact with anything whilst the machine is on!**_
+
+Please use the tables in **3.0.2 Appendix - Component Wiring** for details on VCC, GND, Z-C and PSM connections to the Arduino. 
 
 ### 2.1.7 Pressure Transducer Config
 Installing the pressure transducer. The pressure sensor will be tapping into the orange braided hose connecting the pump outlet and the boiler inlet. I would generally advise to take out the original hose and use the one ordered together with the pressure sensor, cut a similarly sized one out of the hose purchased and use the rest of the left length as additional transducer buffer.
