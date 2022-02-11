@@ -33,7 +33,7 @@ Check through the discord for any additional cable management parts you may like
 > * [Fitting - 1/4" NPT threaded to 10mm push fit (PCF10-02)](https://www.aliexpress.com/item/1005001930776512.html?spm=a2g0o.productlist.0.0.763cc5e3C1xqwo&algo_pvid=4e743022-3ba0-4d39-9dc0-ec4f065af906&algo_exp_id=4e743022-3ba0-4d39-9dc0-ec4f065af906-7&pdp_ext_f=%7B%22sku_id%22%3A%2212000018140628355%22%7D&pdp_pi=-1%3B1.86%3B-1%3B-1%40salePrice%3BGBP%3Bsearch-mainSearch)
 > * [Fitting - 6mm](https://a.aliexpress.com/_vcLoZM) OR alternatively [Fitting - 10mm/PE](https://www.aliexpress.com/item/4001338085412.html)
 > * [Hose - either 4mm/10mm or 5mm/10mm](https://www.aliexpress.com/item/1005003157483270.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
-> * [Clamps](https://www.aliexpress.com/item/1005003341137707.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
+> * [Clamps - 100pcs and plier](https://www.aliexpress.com/item/1005003341137707.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
 > * PTFE aka Teflon aka plumbers tape for sealing fittings (cheaper to get from a local hardware store)
 * [HX711 AND 500g Load Cells](https://www.aliexpress.com/item/32670225988.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4) - _**TWO OF EACH**_
 
