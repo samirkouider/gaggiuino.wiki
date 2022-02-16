@@ -30,7 +30,7 @@ Check through the discord for any additional cable management parts you may like
 * [RobotDYN dimmer module - Dimmer 4A-400V](https://bit.ly/3xhTwQy)
 * [Hall Current Sensor Module ACS712 - 20A](https://bit.ly/38MCiRv)
 * [Pressure sensor - 0-1.2Mpa](https://www.aliexpress.com/item/4000756631924.html)
-> * [Fitting - 1/4" NPT threaded to 10mm push fit (PCF10-02)](https://www.aliexpress.com/item/1005001930776512.html?spm=a2g0o.productlist.0.0.763cc5e3C1xqwo&algo_pvid=4e743022-3ba0-4d39-9dc0-ec4f065af906&algo_exp_id=4e743022-3ba0-4d39-9dc0-ec4f065af906-7&pdp_ext_f=%7B%22sku_id%22%3A%2212000018140628355%22%7D&pdp_pi=-1%3B1.86%3B-1%3B-1%40salePrice%3BGBP%3Bsearch-mainSearch) or [PLF - 6mm x 1/4”](https://www.aliexpress.com/item/1005002302555525.html)
+> * Fitting options - [1/4" x 10mm push fit (PCF10-02)](https://www.aliexpress.com/item/1005001930776512.html?spm=a2g0o.productlist.0.0.763cc5e3C1xqwo&algo_pvid=4e743022-3ba0-4d39-9dc0-ec4f065af906&algo_exp_id=4e743022-3ba0-4d39-9dc0-ec4f065af906-7&pdp_ext_f=%7B%22sku_id%22%3A%2212000018140628355%22%7D&pdp_pi=-1%3B1.86%3B-1%3B-1%40salePrice%3BGBP%3Bsearch-mainSearch) or [PLF - 6mm x 1/4”](https://www.aliexpress.com/item/1005002302555525.html)
 > * [Hose - either 4mm/10mm or 5mm/10mm](https://www.aliexpress.com/item/1005003157483270.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4)
 > * [Fitting - 5mm or 6mm](https://a.aliexpress.com/_vcLoZM) - if hose with 4mm ID get 5mm brass T fitting or if hose with 5mm ID then get the 6mm fitting 
 OR alternatively get [Fitting - 10mm/PE](https://www.aliexpress.com/item/4001338085412.html)
