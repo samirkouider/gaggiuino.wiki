@@ -19,7 +19,7 @@ Below is a pic of the mod with all the components excluding the pressure transdu
 > * Purchase the parts listed, from Ali and expect a wait of 21 days. Any parts purchased anywhere else are done so at your own risk (they've not been tested).
 > * Connect test components described in the doc to Arduino - using the expansion board twist the ends of cables and connect to the screw terminals. At this point using DuPont connections is fine but please note later we will solder to the boards or pins.
 > * Flash Arduino and LCD with code.
-> * Plug in and test - check for an accurate room temp reading.
+> * Plug in and test - check for a temp reading (it will contain the default offset of 7 degrees which means the initial temp will be room temp -7).
 
 ### Base
 > * Plan out where the components will sit inside the machine to determine cable length
