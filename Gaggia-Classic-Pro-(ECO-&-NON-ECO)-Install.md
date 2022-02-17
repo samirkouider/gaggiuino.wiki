@@ -16,7 +16,7 @@ List of parts for both base functionality and the extended functionality.
 Power Supply (select ONE of the methods below) - could use an old mobile charger if it is above 1.5A
 * [5v 2A power supply](https://www.aliexpress.com/item/33012749903.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4) - **_Preferred method_**
 * [5v AC Adaptor](https://bit.ly/3jWSrKa)
-* [12v Power Supply](https://www.aliexpress.com/item/33012749903.html) should work only together with any of the following options: 
+* If you get this [12v Power Supply](https://www.aliexpress.com/item/33012749903.html) you need one of the below step downs: 
 > * [12v to 5v stepdown USB output](https://www.aliexpress.com/item/32525175131.html) 
 > * [12v to 9v stepdown](https://www.aliexpress.com/item/1005001534605959.html)
 * [Heat-shrink](https://bit.ly/2PQdnqt)
