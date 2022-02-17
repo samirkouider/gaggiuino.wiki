@@ -435,7 +435,7 @@ All the other boards below will get their power from the Arduino 5v / GND pins a
 
 | GCP SWITCH | ARDUINO |
 | --- | --- |
-| 4 | A7 | 
+| 4 | D7 | 
 | 5 | GND |
 
 6. ACS712 SENSOR WIRING
