@@ -19,7 +19,6 @@ Power Supply (select ONE of the methods below) - could use an old mobile charger
 * [12v Power Supply](https://www.aliexpress.com/item/33012749903.html) should work only together with any of the following options: 
 > * [12v to 5v stepdown USB output](https://www.aliexpress.com/item/32525175131.html) 
 > * [12v to 9v stepdown](https://www.aliexpress.com/item/1005001534605959.html)
-
 * [Heat-shrink](https://bit.ly/2PQdnqt)
 
 Check through the discord for any additional cable management parts you may like
@@ -31,9 +30,9 @@ Check through the discord for any additional cable management parts you may like
 * [Hall Current Sensor Module ACS712 - 20A](https://bit.ly/38MCiRv)
 * [Pressure sensor - 0-1.2Mpa](https://www.aliexpress.com/item/4000756631924.html)
 > * Hose - [4mm x 9mm](https://www.aliexpress.com/item/1005003157483270.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E)
-> * Sensor fitting options - [1/4” x 3/16”](https://a.aliexpress.com/_msluuJS)
+> * Sensor fitting options - [1/4” x 3/16” (Type 6)](https://a.aliexpress.com/_msluuJS)
 > * T fitting - [5mm or 6mm](https://a.aliexpress.com/_vcLoZM) - if hose with 4mm ID get 5mm brass T fitting or if hose with 5mm ID then get the 6mm fitting
-> * [Clamps - 100pcs and plier](https://www.aliexpress.com/item/1005003341137707.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E)
+> * Clamps - [100pcs and plier](https://www.aliexpress.com/item/1005003341137707.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E)
 > * PTFE aka Teflon aka plumbers tape for sealing fittings (cheaper to get from a local hardware store)
 * [HX711 AND 500g Load Cells](https://www.aliexpress.com/item/32670225988.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4) - _**TWO OF EACH**_
 
