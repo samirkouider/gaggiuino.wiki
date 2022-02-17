@@ -11,7 +11,7 @@ List of parts for both base functionality and the extended functionality.
 > * AWG15, 1m, black AND red
 > * AWG20, 1m, black AND red
 > * AWG26, 5m, black, red, yellow, blue, green, purple AND white
-* [Spade connectors Male AND Female 6.3mm](https://bit.ly/2Sjrkhu)
+* Spade connectors - [Male AND Female 6.3mm](https://bit.ly/2Sjrkhu)
 
 Power Supply (select ONE of the methods below) - could use an old mobile charger if it is above 1.5A
 * [5v 2A power supply](https://www.aliexpress.com/item/33012749903.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4) - **_Preferred method_**
