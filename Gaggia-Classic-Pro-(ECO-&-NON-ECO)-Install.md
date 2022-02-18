@@ -277,34 +277,19 @@ Image of the steam switch schematic:
 
 6. Connect steam switch poles 4 and 5 to the Arduino nano as shown in **3.0.2 Component Wiring - 5. STEAM HANDLING WIRING**, using 26AWG wires.
 
+### 2.1.5 Continuity Step
+
+Prepare 2 cables with the below spec:
+1. Green (not red or black), 26AWG, length from brew to Arduino, one exposed end, one female end 
+2. Black, 26AWG, length from brew to Arduino, one exposed end, one female end
+
+As shown below plug your cables in to the circled connections on the brew switch  
+
+(INSERT IMAGE)
+
+Please use the tables in **3.0.2 Appendix - Component Wiring** for details on GND and OUT connections to the Arduino.
+
 ## Extended Functionality
-
-### 2.1.5 **THIS IS REDUNDANT** ACS Sensor Config
-While installing the ACS712 Hall current sensor please note in the orientation of the board.
-
-Prepare cables with below spec:
-1. Red, 18/20AWG, 10cm, one female end, one exposed end
-2. Red, 18/20AWG, 10cm, one male end, one exposed end
-
-It is important to connect the cables properly as the sensor has a polarity and when incorrectly connected outputs a negative value! 
-
-Another VERY important aspect is to have the board connected just as shown in the picture (location and position) as well as only the necessary cables connected to the sensor board itself, no additional wires(high or low voltage) should be positioned anywhere around the hall effect sensor as this will most likely create unexpected reads that will confuse the program.
-
-An easy way to understand whether your program has false readings is if the shot timer keeps starting randomly when the machine is in idle state.
-
-Image of ECO - EU/UK ACS wiring
-
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ACS-UK-WIRING.jpg" width="600" height="450">
-
-Image of NON-ECO - US ACS wiring 
-
-(INSERT IMAGE - need a clean image of ACS install for US peeps)
-
-_**Again!! Make sure this component is well insulated and enclosed. TAKE EXTRA CARE AND DO NOT LET EXPOSED METAL TOUCH THE GAGGIA BODY. CONTACT WITH THE STAINLESS STEEL WILL CAUSE DAMAGE AS IT IS A GREAT ELECTRICAL CONDUCTOR!**_
-
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ACS-enclosed.JPG" width="600" height="450">
-
-Please use the tables in **3.0.2 Appendix - Component Wiring** for details on VCC, GND and OUT connections to the Arduino.
 
 ### 2.1.6 RobotDYN Dimmer Config
 Prepare 3 cables with the below spec:
