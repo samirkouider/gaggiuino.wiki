@@ -27,7 +27,6 @@ Check through the discord for any additional cable management parts you may like
 
 ## Extended Parts
 * [RobotDYN dimmer module - Dimmer 4A-400V](https://bit.ly/3xhTwQy)
-* [Hall Current Sensor Module ACS712 - 20A](https://bit.ly/38MCiRv)
 * [Pressure sensor - 0-1.2Mpa](https://www.aliexpress.com/item/4000756631924.html)
 > * Hose - [4mm x 9mm](https://www.aliexpress.com/item/1005003157483270.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E)
 > * Sensor fitting options - [1/4” x 3/16” (Type 6)](https://a.aliexpress.com/_msluuJS)
@@ -168,7 +167,7 @@ Method 2 - Open the .HMI file using Nextion Editor and using the File menu uploa
 * Try applying heat with your hand and you should see the temperature respond (if not, I recommend confirming all connections are correct and adequately tightened.  Mine did not respond at first and turned out one of the connections to the Arduino board was not tight enough)
 7. If everything looks good, move on to Installing into the Gaggia Classic Pro
 
-_**Due to the way the Arduino design works as well as the nature of how the on-board ADC functions in order to avoid a loop in regards to the BREW MODE it's required to connect the pins A0 -> GND, this is only needed if the ACS712 sensor board is not connected to the Arduino.**_
+_**Due to the way the Arduino design works as well as the nature of how the on-board ADC functions in order to avoid a loop in regards to the BREW MODE it's required to connect the pins A0 -> GND.**_
 
 (INSERT IMAGE OF EXPECTED RESULTS).
 
@@ -280,7 +279,7 @@ Image of the steam switch schematic:
 
 ## Extended Functionality
 
-### 2.1.5 ACS Sensor Config
+### 2.1.5 **THIS IS REDUNDANT** ACS Sensor Config
 While installing the ACS712 Hall current sensor please note in the orientation of the board.
 
 Prepare cables with below spec:
@@ -438,13 +437,12 @@ All the other boards below will get their power from the Arduino 5v / GND pins a
 | 4 | D7 | 
 | 5 | GND |
 
-6. ACS712 SENSOR WIRING
+6. CONTINUITY WIRING
 
-| ACS712 | ARDUINO |
+| BREW SWITCH | ARDUINO |
 | --- | --- |
-|VCC | 5v |
-|GND | GND |
-|OUT | A0 |
+|TOP | GND |
+|BOTTOM | A0 |
 
 7. ROBOTDYN DIMMER WIRING
 
