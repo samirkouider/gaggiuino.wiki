@@ -179,7 +179,7 @@ _**!! WARNING !!**_
 
 _**Do not underestimate the danger of electricity or overestimate your ability to work around it.**_
 
-_**Only start working on your machine while it's completely disconnected from the mains power socket, also by agreeing to follow the below guide I cannot be deemed responsible for any of the damage you induce to your house appliances, yourself, your cat, friend or goldfish and it will be entirely your fault! **_
+_**Only start working on your machine while it's completely disconnected from the mains power socket, also by agreeing to follow the below guide I cannot be deemed responsible for any of the damage you induce to your house appliances, yourself, your cat, friend or goldfish and it will be entirely your fault!**_
 
 ***
 
@@ -239,7 +239,8 @@ _**Make sure this component is well insulated and enclosed. You do not want to t
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/m4-thermo.jpg" width="600" height="450">
 
-_**Again! Make sure this component is well insulated and enclosed. You do not want to touch it or let it make contact with anything whilst the machine is on! **_
+
+_**Again! Make sure this component is well insulated and enclosed. You do not want to touch it or let it make contact with anything whilst the machine is on!**_
 
 ### 2.1.3 Relay Config 
 Prepare 2 cables with below spec:
