@@ -30,10 +30,10 @@ Below is a pic of the mod with all the components excluding the pressure transdu
 > * Install the max temp board - isolate the board using an enclosure or tape it up after wiring.
 > * Place and wire relay - attach the brew thermostat wires to the SSR relay and sit/attach the back plate or relay on the body of the machine, add some thermal paste
 > * Re-Wire the steam switch for steam handling - you need to swap the brew thermostat wires (above step) for the steam thermostat wires and bridge the brew thermostat wires together then take some wires from the steam switch to the Arduino.
+> * Wire brew switch for continuity 
 > * Test.
 
 ### Extended
-> * Install ACS - isolate the board using an enclosure or tape it up after wiring.
 > * Install dimmer - isolate the board using an enclosure or tape it up after wiring.
 > * Install the pressure sensor.
 > * Install the load cells.
