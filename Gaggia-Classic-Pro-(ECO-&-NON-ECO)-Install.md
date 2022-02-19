@@ -129,7 +129,6 @@ Note: Uploading won't work with the LCD connected
 * * MAX6675 by Ada-fruit
 5. Add External Libraries:
 * Download Library Zip Files:
-* * [ACS712](https://github.com/rkoptev/ACS712-arduino) 
 * * [RBD Dimmer](https://github.com/RobotDynOfficial/RBDDimmer)
 **Files must be unzipped** to the Arduino Library folder (default path is located in your local documents folder.  You should see the added libraries from step 4 here as well.)
 6. Open Gaggiuino.ino (located in Gaggiuino folder from step 3). If prompted to create a sketch folder, press OK
