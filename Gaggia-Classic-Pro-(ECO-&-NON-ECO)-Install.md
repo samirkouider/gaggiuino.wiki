@@ -165,17 +165,17 @@ Method 2 - Open the .HMI file using Nextion Editor and using the File menu uploa
 
 ## 2.0.6 Test
 
- * At this point you should now see the Gaggiuino project on the LCD
-* If your connections are all right (and well secured), you should see a temperature reading from the thermocouple (temp reading will contain the default offset of 7c which means the initial temp will be room temp -7)
-* Try applying heat with your hand and you should see the temperature respond (if not, I recommend confirming all connections are correct and adequately tightened.  Mine did not respond at first and turned out one of the connections to the Arduino board was not tight enough)
+_**Due to the way the Arduino design works as well as the nature of how the on-board ADC functions in order to avoid a loop in regards to the BREW MODE it's required to connect the pins A0 -> GND.**_
+
+At this point you should now see the Gaggiuino project on the LCD. If your connections are all right (and well secured), you should see a temperature reading from the thermocouple (temp reading will contain the default offset of 7c which means the initial temp will be room temp -7)
+
+Try applying heat with your hand and you should see the temperature respond (if not, I recommend confirming all connections are correct and adequately tightened.  Mine did not respond at first and turned out one of the connections to the Arduino board was not tight enough)
 
 If everything looks good, move on to Installing into the Gaggia Classic Pro
 
-_**Due to the way the Arduino design works as well as the nature of how the on-board ADC functions in order to avoid a loop in regards to the BREW MODE it's required to connect the pins A0 -> GND.**_
-
 (INSERT IMAGE OF EXPECTED RESULTS).
 
-_**At this point if all the above works as expected you're ready to install it all inside the machine. For this we'll need to prepare some splitters that we'll use to connect to the Gaggia internals without introducing any permanent modifications so in the event of a desire to revert to stock it's a few disconnects away!**_
+_**If all the above works as expected you're ready to install it inside the machine.**_
 
 # 2.1.0 INSTALL
 ***
@@ -188,7 +188,7 @@ _**Only start working on your machine while it's completely disconnected from th
 
 ***
 
-At this point you want to undo everything as we will now install into the machine. 
+Undo everything as we will now install into the machine. 
 
 All components except the Arduino and LCD will be internal to the machine. Remember this when wiring the LCD. 
 For each of the components we want to start guesstimating on cable length. You can do this by placing components where you want to place them. Close together components can share similar wiring i.e. 5v and GND.
