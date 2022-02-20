@@ -46,6 +46,7 @@ List of **suggested** tools you're going to need for the complete install.
 * Pliers or a Vice grip
 * Black insulation tape
 * Max 32GB microSD card
+* Thermal paste of your choice 
 
 *** 
 
