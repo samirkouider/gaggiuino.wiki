@@ -162,10 +162,14 @@ Method 2 - Open the .HMI file using Nextion Editor and using the File menu uploa
 4. Place MicroSD card inside the Nextion display
 5. Power on the Arduino Board Setup and installation should occur automatically
 6. Once “successed” Reboot the Arduino
-* At this point you should now see the Gaggiuino project on the LCD
+
+## 2.0.6 Test
+
+ * At this point you should now see the Gaggiuino project on the LCD
 * If your connections are all right (and well secured), you should see a temperature reading from the thermocouple (temp reading will contain the default offset of 7c which means the initial temp will be room temp -7)
 * Try applying heat with your hand and you should see the temperature respond (if not, I recommend confirming all connections are correct and adequately tightened.  Mine did not respond at first and turned out one of the connections to the Arduino board was not tight enough)
-7. If everything looks good, move on to Installing into the Gaggia Classic Pro
+
+If everything looks good, move on to Installing into the Gaggia Classic Pro
 
 _**Due to the way the Arduino design works as well as the nature of how the on-board ADC functions in order to avoid a loop in regards to the BREW MODE it's required to connect the pins A0 -> GND.**_
 
