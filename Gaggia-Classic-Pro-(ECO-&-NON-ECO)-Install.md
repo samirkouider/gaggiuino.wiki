@@ -167,7 +167,7 @@ Method 2 - Open the .HMI file using Nextion Editor and using the File menu uploa
 
 _**Due to the way the Arduino design works as well as the nature of how the on-board ADC functions in order to avoid a loop in regards to the BREW MODE it's required to connect the pins A0 -> GND.**_
 
-At this point you should now see the Gaggiuino project on the LCD. If your connections are all right (and well secured), you should see a temperature reading from the thermocouple (temp reading will contain the default offset of 7c which means the initial temp will be room temp -7)
+You should now see the Gaggiuino project on the LCD. If your connections are all right (and well secured), you should see a temperature reading from the thermocouple (temp reading will contain the default offset of 7c which means the initial temp will be room temp -7)
 
 Try applying heat with your hand and you should see the temperature respond (if not, I recommend confirming all connections are correct and adequately tightened.  Mine did not respond at first and turned out one of the connections to the Arduino board was not tight enough)
 
@@ -248,10 +248,16 @@ _**Make sure this component is well insulated and enclosed. You do not want to t
 _**Again! Make sure this component is well insulated and enclosed. You do not want to touch it or let it make contact with anything whilst the machine is on!**_
 
 ### 2.1.3 Relay Config 
-Prepare 2 cables with below spec:
+Prepare 3 cables with below spec:
 1. Red, 15AWG, 10cm, one male end, one exposed end
+2. Red, 15AWG, 10cm, one male end, one exposed end
+3. Black, 15AWG, 5-10cm, two male ends
 
-You'll use them to connect to what was disconnected from the brew thermostat to the port 1 and 2 of the SSR relay, like so:
+The Small cable with the male ends is used to bridge the two wires that were disconnected from the brew thermostat. 
+
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/steam-thermo.JPG" width="600" height="450">
+
+The other 2 are used to connect the steam thermostat connections to port 1 and 2 of the SSR relay, so:
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ssr-test.jpg" width="600" height="450">
 
@@ -271,12 +277,8 @@ Image of the steam switch schematic:
 
 1. Move steam switch wire 4 to steam switch pole 1.
 2. Unplug and secure steam switch wire 5.
-3. Replace the SSR relay brew thermostat connected wires with the steam thermostat connections (see below steam thermostat connections)
-
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/steam-thermo.JPG" width="600" height="450">
-
-4. Options: might be a good idea to either tape up the exposed steam thermostat or remove it and tape up the exposed location.
-5. Bridge the brew thermostat wires (the wires we just disconnected from the SSR relay) with a cable with male spade on both ends (yes, you are connecting them together).
+3. Options: might be a good idea to either tape up the exposed steam thermostat or remove it and tape up the exposed location.
+4. Bridge the brew thermostat wires (the wires we just disconnected from the SSR relay) with a cable with male spade on both ends (yes, you are connecting them together).
 
 (INSERT IMAGE - of brew wires bridged together)
 
