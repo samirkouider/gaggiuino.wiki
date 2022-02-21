@@ -233,7 +233,7 @@ Prepare two more cables with the below spec:
 1. Black, 26AWG, about 20cm, exposed ends
 2. Red, 26AWG, about 20cm, exposed ends
 
-The black will be connected to the GND and the red to the VCC. 
+In relation to the image above - the black will be connected to the GND and the red to the VCC. 
 
 Please use the tables in **3.0.2 Appendix - Component Wiring** for details on wiring VCC and GND connections to the Arduino. 
 
