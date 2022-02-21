@@ -173,8 +173,6 @@ Try applying heat with your hand and you should see the temperature respond (if 
 
 If everything looks good, move on to Installing into the Gaggia Classic Pro
 
-(INSERT IMAGE OF EXPECTED RESULTS).
-
 _**If all the above works as expected you're ready to install it inside the machine.**_
 
 # 2.1.0 INSTALL
@@ -294,15 +292,23 @@ You’ll obviously need to remove the two connectors from the original thermosta
 
 The small black cable you prepared with the male ends is used to bridge the two wires that you just disconnected from the brew thermostat. 
 
-Now remove unscrew the original thermostat and replace with the m4 brass thermocouple. Be sure to apply some thermal paste (just a teeny tiny bit) on the _**threads only**_. It is important to barely tighten the m4 bolt at **barely** fingertip strength. 
+
+<img src="https://user-images.githubusercontent.com/53577819/154983715-46b1332f-f88a-4ef3-a625-b7f2788caf97.jpeg" width="600" height="450">
+
+
+Now unscrew the original thermostat and replace with the m4 brass thermocouple. Be sure to apply some thermal paste (just a teeny tiny bit) on the _**threads only**_. It is important to barely tighten the m4 bolt at **barely** fingertip strength. 
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/Thermocouple-removal.jpg" width="600" height="450">
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/m4-thermo.jpg" width="600" height="450">
 
-_**Again! Make sure this component is well insulated and enclosed. You do not want to touch it or let it make contact with anything whilst the machine is on!**_
+<img src="https://user-images.githubusercontent.com/53577819/154984016-714b6532-e31d-42d3-b2ee-cf064487db66.jpeg" width="600" height="450">
 
-Re-attach the boiler!
+
+Now re-attach the boiler.
+Check the appendix section **## 3.0.2 Component Wiring  2. MAX6675 WIRING**
+
+_**Make sure this component is well insulated and enclosed. You do not want to touch it or let it make contact with anything whilst the machine is on!**_
 
 ### 2.1.3 Relay Config 
 
@@ -337,12 +343,9 @@ Image of the steam switch schematic:
 
 1. Move steam switch wire 4 to steam switch pole 1.
 2. Unplug and secure steam switch wire 5.
-
-(INSERT IMAGE - of brew wires bridged together)
-
 3. Connect steam switch poles 4 and 5 to the Arduino nano as shown in **3.0.2 Component Wiring - 5. STEAM HANDLING WIRING**, using 26AWG wires.
 
-### 2.1.5 Continuity Step
+### 2.1.5 Continuity Brew Detection
 
 Prepare 2 cables with the below spec:
 1. Green (not red or black), 26AWG, length from brew to Arduino, one exposed end, one female end 
@@ -350,7 +353,7 @@ Prepare 2 cables with the below spec:
 
 As shown below plug your cables in to the circled connections on the brew switch  
 
-(INSERT IMAGE)
+<img src="https://user-images.githubusercontent.com/53577819/154985120-fe503708-50c1-4376-9459-d72312fbbadc.jpeg" width="600" height="450">
 
 Please use the tables in **3.0.2 Appendix - Component Wiring** for details on GND and OUT connections to the Arduino.
 
@@ -361,8 +364,6 @@ Prepare 3 cables with the below spec:
 1. Red, 18/20AWG, 15cm, one exposed end, one female end 
 2. Red, 18/20AWG, 15cm, one exposed end, one male end 
 3. Black splitter, 18/20AWG, 15cm, one exposed end, one male end, one female end
-
-(INSERT IMAGE - would be good to see all cables in one image)
 
 Please check whether your dimmer ports placement in the case it differs from the images before connecting the dimmer, it's very important to feed the IN and OUT wires correctly!
 
@@ -380,8 +381,6 @@ With the cables you prepared:
 * Cable 2: From the dimmer positive line In - single red wire with the male end going into the connector that was removed from the pump above (in this case it would be the left connector).
 
 * Cable 3: From the dimmer neutral line In - with the black splitter with the male into the connector taken out of the pump (right connector) and female into the (right) remaining connection on the pump itself.
-
-(INSERT IMAGE - connected board)
 
 _**Triple check your dimmer board on what is marked as IN and OUT. 100% need to make sure they are connected properly.**_
 
@@ -415,8 +414,6 @@ You will be expected to solder similar pins i.e. GND and 5v together in order to
 On first start up record and send to #first-start channel of discord. This helps with diagnosing issues.
 
 Remember to change and save your correct region settings.
-
-(INSERT IMAGE - settings screen)
 
 Configure you PP and PI settings and get prepped for a shot if all is well. Record and upload to #first-shot on the discord. 
 
