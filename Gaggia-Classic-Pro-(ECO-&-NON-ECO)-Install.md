@@ -214,21 +214,22 @@ The female end will go in Gaggia's front panel. One male splitter end will go in
 
 **Before trying to copy piggyback locations from below it’s recommended to check what the schematics say.** 
 
-ECO - EU/UK piggyback from switch locations:
+**ECO - EU/UK piggyback locations:**
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/UK-piggyback-power.JPG" width="600" height="450">
 
 
-NON-ECO - US piggyback from switch locations:
+**NON-ECO - US piggyback locations according to schematics:**
 
-Wire in the middle right as LIVE and middle left as GND 
+By way of context - if looking inside the machine from the back, the left of the power switch is the brew switch. Wire in the middle left as LIVE and middle right as GND 
+
+(INSERT IMAGE)
 
 **Below is an example of it working by going against the schematics. Only do the below config if it doesn’t work.**
 
-Piggyback locations non-schematic:
+**NON-ECO - US piggyback locations non-schematic:**
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/US-piggyback-power.jpg" width="600" height="450">
-
 
 
 
