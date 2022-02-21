@@ -334,6 +334,8 @@ Please use the tables in **3.0.2 Appendix - Component Wiring** for details on 3 
 
 _**Very important to not turn on the machine until we check the steam switch wire positions**_
 
+**NON-ECO VERSION**
+
 Image of the steam switch schematic:
 
 <img src="https://user-images.githubusercontent.com/53577819/154989457-f5ac859e-5aa5-4554-be46-fba6ad4fa1f0.png" width="600" height="450">
@@ -344,12 +346,20 @@ Image of the steam switch schematic:
 
 **ECO VERSION**
 
-Wired slightly different as per below:
+Prepare a black splitter with below spec:
+
+1. Black splitter, 15AWG, 5cm, two male ends and one female end
+
+
+1. Disconnect the two top poles (1 & 4)
+2. Use the splitter to bridge the connections you just removed and plug the female into pole 1
+3. The connector with two white wires is not on the side of the orange wire (which is at the bottom) then make it so (to match schematics) - i.e move pole 5 connector into pole 2's location (should be two white wires going into the connector)
+4. Leave the single white wire disconnected which was in pole 2's location
+3. Connect steam switch poles 4 and 5 to the Arduino nano as shown in **3.0.2 Component Wiring - 5. STEAM HANDLING WIRING**, using 26AWG wires.
+
+Image for reference below:
 
 <img src="https://user-images.githubusercontent.com/53577819/155016949-a070e451-2bd8-45e8-9acb-669b7cc28bab.jpg" width="600" height="450">
-
-
-You need to create a splitter so that the connection is coming from pole 1 but the male splitter connects what was pole 1 and 4 together 
 
 
 ### 2.1.5 Continuity Brew Detection
