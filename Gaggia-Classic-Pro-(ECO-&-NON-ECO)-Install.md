@@ -238,16 +238,16 @@ _**Make sure this component is well insulated and enclosed. You do not want to t
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/eco-timer-bridge.jpg" width="600" height="350">
 
 ### 2.1.2 Thermocouple and MAX6675 Config 
-[Detach the boiler](https://www.youtube.com/watch?v=0ipvBdWaVzQ) (only watch as far as the 5min mark) to gain enough access to remove the thermocouple and replace with the  MAX6675 to expansion board. 
+[Detach the boiler](https://www.youtube.com/watch?v=0ipvBdWaVzQ) (only watch as far as the 5min mark) to gain enough access to remove the thermocouple and replace it with the m4 bolted thermocouple sensor. 
 
-Remove the two connector from the original thermostat and then bridge them with the following spec cable: 
+You’ll obviously need to remove the two connectors from the original thermostat first. Then bridge them with the following spec cable: 
 
 1. Black, 15AWG, 5-10cm, two male ends
 
-The small black cable with the male ends is used to bridge the two wires that were disconnected from the brew thermostat. 
+The small black cable with the male ends is used to bridge the two wires that you just disconnected from the brew thermostat. 
 
 
-Now with the m4 brass thermocouple be sure to apply some thermal paste (just a teeny tiny bit) on the _**threads only**_. It is important to barely tighten the m4 bolt at **barely** fingertip strength. 
+Now remove unscrew the original thermostat and replace with the m4 brass thermocouple. Be sure to apply some thermal paste (just a teeny tiny bit) on the _**threads only**_. It is important to barely tighten the m4 bolt at **barely** fingertip strength. 
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/Thermocouple-removal.jpg" width="600" height="450">
 
