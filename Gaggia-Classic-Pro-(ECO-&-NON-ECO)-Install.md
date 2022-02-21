@@ -221,7 +221,9 @@ The female end will go in Gaggia's front panel. One male splitter end will go in
 
 **NON-ECO - US piggyback locations according to schematics:**
 
-By way of context - if looking inside the machine from the back, the left of the power switch is the brew switch. Wire in the middle left as LIVE and middle right as GND 
+By way of context - if looking inside the machine from the back, the left of the power switch is the brew switch. 
+
+On the power switch - wire in the middle left as LIVE and middle right as GND 
 
 (INSERT IMAGE)
 
