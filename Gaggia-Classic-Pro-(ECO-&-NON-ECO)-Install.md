@@ -227,7 +227,25 @@ The above translates to the following (**please be aware the image below has top
 <img src="https://user-images.githubusercontent.com/53577819/154979529-eae513b2-00e3-40c9-a581-47be4da68edc.jpg" width="600" height="450">
 
 
-If above standard schematics do not work it can be that your wiring is different, please see some examples of known differences but really you should be testing with a multimeter at this point.
+
+If above standard schematics do not work it can be that your wiring is different. It is recommended to use a multimeter to test. 
+
+<img src="https://user-images.githubusercontent.com/53577819/154982423-82b4bdb4-ca78-4077-90c0-77b349c8c3d2.JPG" width="600" height="450">
+
+
+
+* Set it to 600V~ (AC) as shown above and test the connectors on the switches
+* Just wiggle the connector on the switch out a touch to expose a tiny bit of metal where you put your lead on
+* Use schematic to find a GND point
+* Your live piggyback will show no voltage until the machine is switched on
+
+As stated you want to find the connector that only shows voltage after flipping the machine machine on. 
+
+If your LCD is on even though you've not flipped the machine switch on, this means you've piggybacked into the mains live which is constantly got voltage - this is not correct!
+
+
+
+Please see some examples of known differences but really you should be testing with a multimeter.
 
 **KNOWN - ECO - EU/UK - piggyback locations non-schematic:**
 
