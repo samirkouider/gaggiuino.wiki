@@ -238,7 +238,16 @@ _**Make sure this component is well insulated and enclosed. You do not want to t
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/eco-timer-bridge.jpg" width="600" height="350">
 
 ### 2.1.2 Thermocouple and MAX6675 Config 
-[Detach the boiler](https://www.youtube.com/watch?v=0ipvBdWaVzQ) (only watch as far as the 5min mark) to gain enough access to remove the thermocouple and replace with the  MAX6675 to expansion board. Be sure to apply some thermal paste (just a teeny tiny bit) on the thermocouple _**threads only**_. Also it is important to barely tighten the m4 bolt at **barely** fingertip strength. 
+[Detach the boiler](https://www.youtube.com/watch?v=0ipvBdWaVzQ) (only watch as far as the 5min mark) to gain enough access to remove the thermocouple and replace with the  MAX6675 to expansion board. 
+
+Remove the two connector from the original thermostat and then bridge them with the following spec cable: 
+
+1. Black, 15AWG, 5-10cm, two male ends
+
+The small black cable with the male ends is used to bridge the two wires that were disconnected from the brew thermostat. 
+
+
+Now with the m4 brass thermocouple be sure to apply some thermal paste (just a teeny tiny bit) on the _**threads only**_. It is important to barely tighten the m4 bolt at **barely** fingertip strength. 
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/Thermocouple-removal.jpg" width="600" height="450">
 
@@ -251,12 +260,9 @@ _**Again! Make sure this component is well insulated and enclosed. You do not wa
 Prepare 3 cables with below spec:
 1. Red, 15AWG, 10cm, one male end, one exposed end
 2. Red, 15AWG, 10cm, one male end, one exposed end
-3. Black, 15AWG, 5-10cm, two male ends
-
-The small black cable with the male ends is used to bridge the two wires that were disconnected from the brew thermostat. 
 
 
-The other 2 are used to connect the steam thermostat connections to port 1 and 2 of the SSR relay, so:
+The 2 are used to connect the steam thermostat connections to port 1 and 2 of the SSR relay, so:
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/steam-thermo.JPG" width="600" height="450">
 
