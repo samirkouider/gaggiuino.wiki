@@ -219,11 +219,13 @@ ECO - EU/UK piggyback from switch locations:
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/UK-piggyback-power.JPG" width="600" height="450">
 
 
+NON-ECO - US piggyback from switch locations according to schematics:
 
+Wire in the middle right as LIVE and middle left as GND 
 
 ** Below is an example of it working by going against the schematics **
 
-NON-ECO - US piggyback from switch locations:
+NON-ECO - US piggyback from switch locations non-schematic:
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/US-piggyback-power.jpg" width="600" height="450">
 
