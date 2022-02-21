@@ -219,7 +219,7 @@ NON-ECO - US piggyback from switch locations:
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/US-piggyback-power.jpg" width="600" height="450">
 
-Prepare two more cables with the below spec:
+Prepare 2 more cables with the below spec:
 1. Black, 18/20AWG, about 15cm, female end, exposed end
 2. Red, 18/20AWG, about 15cm, female end, exposed end
 
@@ -229,7 +229,7 @@ If using the 5v PS - the 2 AC IN ports will be where the exposed end of your red
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/5v-pd.jpg" width="600" height="450">
 
-Prepare two more cables with the below spec:
+Prepare more cables with the below spec:
 1. Black, 26AWG, about 20cm, exposed ends
 2. Red, 26AWG, about 20cm, exposed ends
 
@@ -263,10 +263,11 @@ Now remove unscrew the original thermostat and replace with the m4 brass thermoc
 
 _**Again! Make sure this component is well insulated and enclosed. You do not want to touch it or let it make contact with anything whilst the machine is on!**_
 
-Reattach the boiler!
+Re-attach the boiler!
 
 ### 2.1.3 Relay Config 
-Prepare 2cables with below spec:
+
+Prepare cables with below spec:
 
 1. Red, 15AWG, 10cm, one male end, one exposed end
 2. Red, 15AWG, 10cm, one male end, one exposed end
@@ -275,7 +276,9 @@ The 2 are used to connect the steam thermostat connections to port 1 and 2 of th
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/steam-thermo.JPG" width="600" height="450">
 
+
 Optional: might be a good idea to either tape up the exposed steam thermostat or remove it and tape up the exposed location.
+
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ssr-test.jpg" width="600" height="450">
 
