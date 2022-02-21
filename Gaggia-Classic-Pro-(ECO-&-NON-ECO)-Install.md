@@ -211,13 +211,25 @@ The female end will go in Gaggia's front panel. One male splitter end will go in
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/red-splitter.jpg" width="600" height="450">
 
+
+** Before trying to copy piggyback locations from below it’s recommended to check what the schematics say ** 
+
 ECO - EU/UK piggyback from switch locations:
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/UK-piggyback-power.JPG" width="600" height="450">
 
+
+
+
+** Below is an example of it working by going against the schematics **
+
 NON-ECO - US piggyback from switch locations:
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/US-piggyback-power.jpg" width="600" height="450">
+
+
+
+
 
 Prepare 2 more cables with the below spec:
 1. Black, 18/20AWG, about 15cm, female end, exposed end
