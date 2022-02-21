@@ -255,9 +255,12 @@ Prepare 3 cables with below spec:
 
 The Small cable with the male ends is used to bridge the two wires that were disconnected from the brew thermostat. 
 
-<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/steam-thermo.JPG" width="600" height="450">
+
 
 The other 2 are used to connect the steam thermostat connections to port 1 and 2 of the SSR relay, so:
+
+<img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/steam-thermo.JPG" width="600" height="450">
+
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/ssr-test.jpg" width="600" height="450">
 
