@@ -84,7 +84,9 @@ List of **suggested** tools you're going to need for the complete install.
 * Thermal paste of your choice 
 
 
-## 1.4 3D Housing variants designed by the redditor [/u/LikeableBump1](https://www.reddit.com/r/gaggiaclassic/comments/phzyis/gaggia_with_arduino_pid_in_3d_printed_case/):
+## 1.4 3D Housing variants
+
+All variants have been designed by the redditor [/u/LikeableBump1](https://www.reddit.com/r/gaggiaclassic/comments/phzyis/gaggia_with_arduino_pid_in_3d_printed_case/):
  * [Gaggiuino v1](https://www.thingiverse.com/thing:4949471)
  * [Gaggiuino v2](https://www.thingiverse.com/thing:5236286)
 
