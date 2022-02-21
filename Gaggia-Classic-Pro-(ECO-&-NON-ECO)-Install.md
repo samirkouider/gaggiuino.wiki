@@ -342,12 +342,14 @@ Image of the steam switch schematic:
 2. Unplug and secure steam switch wire 5.
 3. Connect steam switch poles 4 and 5 to the Arduino nano as shown in **3.0.2 Component Wiring - 5. STEAM HANDLING WIRING**, using 26AWG wires.
 
-ECO VERSION
+**ECO VERSION**
 
-Slightly different 
+Wired slightly different as per below:
+
 <img src="https://user-images.githubusercontent.com/53577819/155016949-a070e451-2bd8-45e8-9acb-669b7cc28bab.jpg" width="600" height="450">
 
 
+You need to create a splitter so that the connection is coming from pole 1 but the male splitter connects what was pole 1 and 4 together 
 
 
 ### 2.1.5 Continuity Brew Detection
