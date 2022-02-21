@@ -244,14 +244,16 @@ _**Make sure this component is well insulated and enclosed. You do not want to t
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/eco-timer-bridge.jpg" width="600" height="350">
 
 ### 2.1.2 Thermocouple and MAX6675 Config 
+
+Prepare the following cable to the below spec:
+
+1. Black, 15AWG, 5cm, two male ends
+
 [Detach the boiler](https://www.youtube.com/watch?v=0ipvBdWaVzQ) (only watch as far as the 5min mark) to gain enough access to remove the thermocouple and replace it with the m4 bolted thermocouple sensor. 
 
-You’ll obviously need to remove the two connectors from the original thermostat first. Then bridge them with the following spec cable: 
+You’ll obviously need to remove the two connectors from the original thermostat first - which is located at the bottom of the boiler on the side closest to the power on switch.  
 
-1. Black, 15AWG, 5-10cm, two male ends
-
-The small black cable with the male ends is used to bridge the two wires that you just disconnected from the brew thermostat. 
-
+The small black cable you prepared with the male ends is used to bridge the two wires that you just disconnected from the brew thermostat. 
 
 Now remove unscrew the original thermostat and replace with the m4 brass thermocouple. Be sure to apply some thermal paste (just a teeny tiny bit) on the _**threads only**_. It is important to barely tighten the m4 bolt at **barely** fingertip strength. 
 
@@ -283,6 +285,8 @@ The 2 are used to connect the steam thermostat connections to port 1 and 2 of th
 
 Please use the tables in **3.0.2 Appendix - Component Wiring** for details on 3 & 4 connections to the Arduino. 
 
+Optional: might be a good idea to either tape up the exposed steam thermostat or remove it and tape up the exposed location.
+
 ### 2.1.4 Steam Config - PLEASE NOTE THIS HASN'T BEEN TESTED ON ECO VERSION OF GCP
 
 _**Very important to not turn on the machine until we check the steam switch wire positions**_
@@ -293,12 +297,10 @@ Image of the steam switch schematic:
 
 1. Move steam switch wire 4 to steam switch pole 1.
 2. Unplug and secure steam switch wire 5.
-3. Options: might be a good idea to either tape up the exposed steam thermostat or remove it and tape up the exposed location.
-4. Bridge the brew thermostat wires (the wires we just disconnected from the SSR relay) with a cable with male spade on both ends (yes, you are connecting them together).
 
 (INSERT IMAGE - of brew wires bridged together)
 
-6. Connect steam switch poles 4 and 5 to the Arduino nano as shown in **3.0.2 Component Wiring - 5. STEAM HANDLING WIRING**, using 26AWG wires.
+3. Connect steam switch poles 4 and 5 to the Arduino nano as shown in **3.0.2 Component Wiring - 5. STEAM HANDLING WIRING**, using 26AWG wires.
 
 ### 2.1.5 Continuity Step
 
