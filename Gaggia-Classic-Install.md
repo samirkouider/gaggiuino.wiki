@@ -74,11 +74,8 @@
 ### Schematics & diagrams:
 **Schematics:**
 * [GAGGIA Classic](schematics/gc-schematics.png)
-* [GAGGIA Classic Pro](schematics/gcp-schematics.png)
-
 **Diagrams:**
 * [GAGGIA Classic](schematics/GC-CONNECTIONS-DIAGRAM.png)
-* [GAGGIA Classic Pro](schematics/GCP-CONNECTIONS-DIAGRAM.png)
 ***
 ***!! WARNING !!***
 >*First and foremost please do not underestimate the danger of electricity or overestimate your ability to work around it. Only start working on your machine while it's  completely disconnected from the mains power socket, also by agreeing to follow the below guide I cannot be deemed responsible for any of the damage you induce to your house appliances, yourself, your cat, friend or gold fish and it will be entirely your fault!*
@@ -172,21 +169,6 @@ GC SWITCH| Arduino
    3     |   D7
    4     |   GND
 
-***Gaggia Classic Pro:***
-
-  1. Move steam switch wire 4 to steam switch pole 1.
-  2. Unplug and secure steam switch wire 5.
-  3. Replace the SSR brew thermostat connected wires with the steam thermostat wires.
-  4. Bridge the brew thermostat wires(the wires we just disconnected from te SSR in favour of the steam thermostat ones)
-  5. Connect steam switch poles 4 and 5 to the arduino nano like in the table bellow using some AWG26 wires.
-
-![image](https://user-images.githubusercontent.com/42692077/152634151-6f53722c-ecda-4492-bcff-c9400f90911d.png)
-
- GCP SWITCH| Arduino
----------|-----------
-   4     |   D7
-   5     |   GND
-
 ***
 **BREW DETECTION** 
 
@@ -201,15 +183,6 @@ GC SWITCH| Arduino
    OUT   |   A0
    
   _The high voltage circuit control ports will splice into existing brew switch wires._
-
-  **GAGGIA CLASSIC PRO (2018+ versions):**
-
-  ![Screenshot 2022-02-19 065826](https://user-images.githubusercontent.com/42692077/154790476-20827e83-551b-4ae7-8123-0b2886e37ea3.png)
-  
-   GCP SWITCH|Arduino
-   -------|--------
-   2   |   GND
-   1   |   A0
   
 ***
 **DIMMER**
