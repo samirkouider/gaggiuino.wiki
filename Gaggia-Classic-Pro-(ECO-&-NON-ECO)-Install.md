@@ -266,12 +266,10 @@ If using the 5v PS - the 2 AC IN ports will be where the exposed end of your red
 <img src="https://user-images.githubusercontent.com/53577819/154989029-59ab20c6-fdda-4510-a9e0-50579b8e4a54.jpg" width="600" height="450">
 
 Prepare more cables with the below spec:
-1. Black, 26AWG, about 20cm, exposed ends
-2. Red, 26AWG, about 20cm, exposed ends
+1. Black, 26AWG, about 25cm, exposed ends
+2. Red, 26AWG, about 25cm, exposed ends
 
-In relation to the image above - the black will be connected to the GND and the red to the VCC. 
-
-Please use the tables in **3.0.2 Appendix - Component Wiring** for details on wiring VCC and GND connections to the Arduino. 
+In relation to the image above - the black will be connected to the GND and the red to the VCC the other ends are going to the Arduino. Please use the tables in **3.0.2 Appendix - Component Wiring** for details on wiring VCC and GND connections to the Arduino. 
 
 _**Make sure this component is well insulated and enclosed. You do not want to touch it or let it make contact with anything whilst the machine is on! **_
 
@@ -332,7 +330,7 @@ Optional: might be a good idea to either tape up the exposed steam thermostat or
 
 Please use the tables in **3.0.2 Appendix - Component Wiring** for details on 3 & 4 connections to the Arduino. 
 
-### 2.1.4 Steam Config - PLEASE NOTE THIS HASN'T BEEN TESTED ON ECO VERSION OF GCP
+### 2.1.4 Steam Config
 
 _**Very important to not turn on the machine until we check the steam switch wire positions**_
 
