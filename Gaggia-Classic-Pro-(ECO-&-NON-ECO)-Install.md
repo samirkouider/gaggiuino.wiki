@@ -384,6 +384,9 @@ _**Triple check your dimmer board on what is marked as IN and OUT. 100% need to 
 <img src="https://user-images.githubusercontent.com/53577819/155005284-b22a6652-87b0-42db-9d35-5d2bc8b9247e.jpg" width="600" height="450">
 
 
+<img src="https://user-images.githubusercontent.com/53577819/155005572-1d7c2ef1-ed1e-4c6e-9004-2fc22c73d83b.jpg" width="600" height="450">
+
+
 
 _**Again!!! Make sure this component is well insulated and enclosed. You do not want to touch it or let it make contact with anything whilst the machine is on!**_
 
