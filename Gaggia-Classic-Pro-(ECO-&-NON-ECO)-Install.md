@@ -381,6 +381,10 @@ With the cables you prepared:
 
 _**Triple check your dimmer board on what is marked as IN and OUT. 100% need to make sure they are connected properly.**_
 
+<img src="https://user-images.githubusercontent.com/53577819/155005284-b22a6652-87b0-42db-9d35-5d2bc8b9247e.jpg" width="600" height="450">
+
+
+
 _**Again!!! Make sure this component is well insulated and enclosed. You do not want to touch it or let it make contact with anything whilst the machine is on!**_
 
 Please use the tables in **3.0.2 Appendix - Component Wiring** for details on VCC, GND, Z-C and PSM connections to the Arduino. 
