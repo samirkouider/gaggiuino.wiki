@@ -18,7 +18,7 @@ Welcome to the comprehensive Gaggiuino wiki! Please refer to the index structure
 ***
 *For project related help or learning more on future plans make sure to join the [discord server](https://discord.gg/eJTDJA3xfh) here or clicking the **"chat"** badge under the logo.*
 
-#### Features / Completeness 
+# Features / Completeness 
 
 - [x] [Housing](https://www.thingiverse.com/thing:4949471) - **credits** [![I'm on Reddit](https://img.shields.io/reddit/user-karma/combined/LikeableBump1?style=social)](https://www.reddit.com/user/LikeableBump1 "I'm on Reddit")
 - [x] UI/UX - **credits** [![I'm on Reddit](https://img.shields.io/reddit/user-karma/combined/different-wishbone81?style=social)](https://www.reddit.com/user/different-wishbone81 "I'm on Reddit")
@@ -46,7 +46,8 @@ Welcome to the comprehensive Gaggiuino wiki! Please refer to the index structure
 ***
 **[<< Ideas are welcome in the Issues tab >>](https://github.com/Zer0-bit/gaggiuino/issues)**
 ***
-### Mod in operation:
+
+# Mod in operation:
 [![Video](https://img.youtube.com/vi/hpxB1Q6AFkY/maxresdefault.jpg)](https://www.youtube.com/watch?v=hpxB1Q6AFkY)
 
 ***USAGE:***
@@ -73,14 +74,12 @@ Welcome to the comprehensive Gaggiuino wiki! Please refer to the index structure
          flush - 20s x5 at 1 bar
          idle  - 5min at 0 bar
 
-## **PROJECT REQUIREMENTS**
+# **PROJECT REQUIREMENTS**
 
 
 Initially, it is expected your OPV has been tuned to 9bar. This can be done either by purchasing the 9bar spring or cutting down the original until you get 9bar reading from a pressure gauge.
 
 Find out your regional settings. The code can handle either 230v/50Hz (EU/UK) or 120V/60Hz (US). _THIS MUST BE CHANGED/CHECKED ON INITIAL BOOT UP FOR THE ACS SENSOR TO WORK._
-
-# SUMMARY STEPS OF MOD
 
 **Total estimated install time will be based on understanding and experience.**
 
