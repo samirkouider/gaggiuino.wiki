@@ -229,6 +229,12 @@ If using the 5v PS - the 2 AC IN ports will be where the exposed end of your red
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/5v-pd.jpg" width="600" height="450">
 
+Prepare two more cables with the below spec:
+1. Black, 26AWG, about 20cm, exposed ends
+2. Red, 26AWG, about 20cm, exposed ends
+
+The black will be connected to the GND and the red to the VCC. 
+
 Please use the tables in **3.0.2 Appendix - Component Wiring** for details on wiring VCC and GND connections to the Arduino. 
 
 _**Make sure this component is well insulated and enclosed. You do not want to touch it or let it make contact with anything whilst the machine is on! **_
