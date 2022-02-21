@@ -256,6 +256,8 @@ Now remove unscrew the original thermostat and replace with the m4 brass thermoc
 
 _**Again! Make sure this component is well insulated and enclosed. You do not want to touch it or let it make contact with anything whilst the machine is on!**_
 
+Reattach the boiler!
+
 ### 2.1.3 Relay Config 
 Prepare 3 cables with below spec:
 1. Red, 15AWG, 10cm, one male end, one exposed end
