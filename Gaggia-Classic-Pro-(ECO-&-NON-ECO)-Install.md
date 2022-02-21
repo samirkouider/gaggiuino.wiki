@@ -9,9 +9,33 @@
 </div>
 
 
-# 1.0 PARTS
-List of parts for both base functionality and the extended functionality.
-## Base Parts
+# 1.0 **PROJECT REQUIREMENTS**
+
+## 1.1 **Software requirements**
+1. [Arduino IDE](https://www.arduino.cc/en/software)
+    >*Needed to upload the code ".ino" to the arduino ROM*
+
+
+   **Libraries to [add](https://www.arduino.cc/en/Guide/Libraries?setlang=en):**
+   
+         Library manager:
+          - Easy Nextion Library
+          - MAX6675 by Adafruit
+
+         External libraries:
+          - RBDDimmer > https://github.com/RobotDynOfficial/RBDDimmer
+
+
+2. [Nextion Editor](https://nextion.tech/nextion-editor/)
+    >*Only necessary if planning on editing the ".HMI" file to ammend the LCD functionality*
+3. [CH340 USB Driver](http://www.wch-ic.com/downloads/CH341SER_ZIP.html)
+    >*USB driver so your system recognizes the Arduino clone board, let's say i have found this the hard way as apparetly the majority of cloned arduinos use a cheaper USB controller comparing to "genuino"*
+
+## 1.2 **Hardware Requirements:**
+***The code has been designed to be plugable, meaning there is a minimal hardware configuration one can start with if certain features are not something of interest, it's all appropriately split under "BASE" or "EXTENDED" functionality (see bellow).***
+
+
+### **Base Parts** 
 * [Arduino Nano AT328](https://www.aliexpress.com/item/4000903444456.html?spm=a2g0s.8937460.0.0.30012e0enAx90o) - (Welded with Cable)
 > * [Arduino Nano Expansion board](https://www.aliexpress.com/item/1005003677441375.html?spm=a2g0s.8937460.0.0.30012e0enAx90o)
 * [2.4" Nextion LCD](https://bit.ly/3CAUzPj) - NX3224F024
@@ -36,7 +60,7 @@ Check through the discord for any additional cable management parts you may like
 
 ***
 
-## Extended Parts
+### **Extended Parts**
 * [RobotDYN dimmer module - Dimmer 4A-400V](https://bit.ly/3xhTwQy)
 * [Pressure sensor - 0-1.2Mpa](https://www.aliexpress.com/item/4000756631924.html)
 > * Hose - [4mm x 9mm](https://www.aliexpress.com/item/1005003157483270.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E)
@@ -46,7 +70,7 @@ Check through the discord for any additional cable management parts you may like
 > * PTFE aka Teflon aka plumbers tape for sealing fittings (cheaper to get from a local hardware store)
 * [HX711 AND 500g Load Cells](https://www.aliexpress.com/item/32670225988.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4) - _**TWO OF EACH**_
 
-# 1.1 TOOLS
+## 1.2 TOOLS
 List of **suggested** tools you're going to need for the complete install.
 * Heat gun
 * Set of screwdrivers
@@ -58,6 +82,14 @@ List of **suggested** tools you're going to need for the complete install.
 * Black insulation tape
 * Max 32GB microSD card
 * Thermal paste of your choice 
+
+### Housing variants designed by the redditor [/u/LikeableBump1](https://www.reddit.com/r/gaggiaclassic/comments/phzyis/gaggia_with_arduino_pid_in_3d_printed_case/):
+ * [Gaggiuino v1](https://www.thingiverse.com/thing:4949471)
+ * [Gaggiuino v2](https://www.thingiverse.com/thing:5236286)
+
+**Optional additional parts to use with the V1 housing type:**
+* [DB15 D-SUB connectors, male and female](https://www.aliexpress.com/item/1005002650762015.html?spm=a2g0o.productlist.0.0.6f0a1b50CsSmjP&algo_pvid=8cc51e0e-429a-4d9b-a99b-d6d059ebf29b&aem_p4p_detail=202109282059464734316742000220004860154&algo_exp_id=8cc51e0e-429a-4d9b-a99b-d6d059ebf29b-14&pdp_ext_f=%7B%22sku_id%22%3A%2212000021558768022%22%7D)
+    >*These are used as a disconnectable pass-through to get the data and power cables through the back of the machine case. The 3d files include custom housings for these connectors. There will need to be 2 or 3 of the vertical "slats" cut out of the cooling vents on the machine case back to make these fit. Make sure you purchase both male and female DB15 connectors.*
 
 *** 
 
