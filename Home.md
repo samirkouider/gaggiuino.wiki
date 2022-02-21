@@ -11,9 +11,9 @@ Find out your regional settings. The code can handle either 230v/50Hz (EU/UK) or
 
 **Total estimated install time will be based on understanding and experience.**
 
-Below is a pic of the mod with all the components excluding the pressure transducer and load cells.
+Below is a pic of the mod with all the components excluding the pressure transducer and load cells (the ACS sensor is shown but we don't need that anymore).
 
-![](https://github.com/samirkouider/gaggiuino/blob/71d33c02cd18327a117e8de2e6f616f4e1da3475/wiki_images/mod-wiring.jpg)
+<img src="https://user-images.githubusercontent.com/53577819/154987765-a7e13895-e669-41cf-925c-8b7895a8d6cc.jpg" width="600" height="450">
 
 ### Initial
 > * Purchase the parts listed, from Ali and expect a wait of 21 days. Any parts purchased anywhere else are done so at your own risk (they've not been tested).
