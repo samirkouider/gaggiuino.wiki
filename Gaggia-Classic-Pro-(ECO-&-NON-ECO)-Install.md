@@ -9,9 +9,9 @@
 </div>
 
 
-# 1.0 **PROJECT REQUIREMENTS**
+# 1.0 PROJECT REQUIREMENTS
 
-## 1.1 **Software requirements**
+## 1.1 Software requirements
 1. [Arduino IDE](https://www.arduino.cc/en/software)
     >*Needed to upload the code ".ino" to the arduino ROM*
 
@@ -31,7 +31,7 @@
 3. [CH340 USB Driver](http://www.wch-ic.com/downloads/CH341SER_ZIP.html)
     >*USB driver so your system recognizes the Arduino clone board, let's say i have found this the hard way as apparetly the majority of cloned arduinos use a cheaper USB controller comparing to "genuino"*
 
-## 1.2 **Hardware Requirements:**
+## 1.2 Hardware Requirements
 ***The code has been designed to be plugable, meaning there is a minimal hardware configuration one can start with if certain features are not something of interest, it's all appropriately split under "BASE" or "EXTENDED" functionality (see bellow).***
 
 
@@ -70,7 +70,7 @@ Check through the discord for any additional cable management parts you may like
 > * PTFE aka Teflon aka plumbers tape for sealing fittings (cheaper to get from a local hardware store)
 * [HX711 AND 500g Load Cells](https://www.aliexpress.com/item/32670225988.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4) - _**TWO OF EACH**_
 
-## 1.2 TOOLS
+## 1.3 Tools
 List of **suggested** tools you're going to need for the complete install.
 * Heat gun
 * Set of screwdrivers
