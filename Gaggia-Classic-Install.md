@@ -8,67 +8,6 @@
 [![License](https://img.shields.io/badge/License-GNU-blue)](/LICENSE "Go to license section")
 </div>
 
-
-## Intro
-**Gaggiuino started as an idea to improve an already capable coffee machine while keeping the machine appearance and button functionality as close as possible to the original. An important part is that no internal cables/connectors were modified; all the connections were made by creating splitters using the purchased spade connectors.**
-***
-*For project related help or learning more on future plans make sure to join the [discord server](https://discord.gg/eJTDJA3xfh) here or clicking the **"chat"** badge under the logo.*
-
-#### Features / Completeness 
-
-- [x] [Housing](https://www.thingiverse.com/thing:4949471) - **credits** [![I'm on Reddit](https://img.shields.io/reddit/user-karma/combined/LikeableBump1?style=social)](https://www.reddit.com/user/LikeableBump1 "I'm on Reddit")
-- [x] UI/UX - **credits** [![I'm on Reddit](https://img.shields.io/reddit/user-karma/combined/different-wishbone81?style=social)](https://www.reddit.com/user/different-wishbone81 "I'm on Reddit")
-- [x] Temp control
-- [x] Steam control and alerting
-- [x] Preinfusion
-- [x] Realtime pressure feedback
-- [x] Pressure profiling (realtime feedback loop)
-- [x] Manual pressure control
-- [x] Graphing shot stats
-- [x] Realtime values update
-- [x] Saving selected values
-- [x] Descale program
-- [x] Brew start sense
-- [x] Auto shot timer
-- [ ] Tray integrated load cells - WIP ~55%
-- [ ] Saving/Loading profiles
-
->Notes:
->* Pressure:
->     * It is expected your OPV has been tuned to 9bar by default.
->* Regional power:
->     * Defaults to 230V/50Hz and should be changed to the regional values for the correct work of the ACS712 sensor.
-
-***
-**[<< Ideas are welcome in the Issues tab >>](https://github.com/Zer0-bit/gaggiuino/issues)**
-***
-### Mod in operation:
-[![Video](https://img.youtube.com/vi/hpxB1Q6AFkY/maxresdefault.jpg)](https://www.youtube.com/watch?v=hpxB1Q6AFkY)
-
-***USAGE:***
-
- * **BOILER**      - sets the desired temperature at the boiler level
- * **OFFSET**      - sets the offset value used to calculate the real water temperature
- * **HPWR**        - sets the relay start pulse length
- * **M.C.DIV**     - sets the main cycle divider(aka non brew heating beahaviour), used in conjunction with HPWR
- * **B.C.DIV**     - sets the brew cycle divider
- * **Brew(Auto)**  - all pressure settings are following the bellow:
-   * PREINFUSION - enables preinfusion
-     * Time       - sets the length of the PI phase
-     * Bar        - sets the max reacheable pressure for the PI phase
-     * Soak       - sets the length of the soaking(blooming) phase
-   * P-PROFILING - enables AUTO pressure profiling mode
-     * Start      - sets the desired starting point  of the PP phase, can be High->Low or Low->High.
-     * Finish     - sets the desired finish point of the PP pahse, same as above can be from High->Low or Low->High.
-     * Hold       - sets the length of the PP hold period, if it's desired to maintain the "Start" pressure for a period of time before the pressure drop/raise is applied this is where it's done.
-     * Length     - sets the length(aka speed) of the PP drop/raise behaviour, so one can change the pressure slow or fast if desired.
- * **Brew(Manual)** - allows for manual pressure control at brew time.
- * **DESCALE**     - enables the descaling program, at this point there's only one default behaviour:
-
-         flush - 10s x5 at 2bar
-         flush - 20s x5 at 1 bar
-         idle  - 5min at 0 bar
-
 ## **PROJECT REQUIREMENTS**
 
 ### **Software requirements:**
@@ -114,18 +53,12 @@
 * [RobotDYN dimmer module - Dimmer 4A-400V ](https://bit.ly/3xhTwQy)
 * Brew detection
   * **Gaggia Classic -** [1-Bit AC 220V Optocoupler](https://www.aliexpress.com/item/1005003228104606.html)
-  * **Gaggia Classic Pro (2018+ versions) doesn't need additional hardware**
-* [Pressure sensor - 0-1.2Mpa](https://www.aliexpress.com/item/4000756631924.html)
+ * [Pressure sensor - 0-1.2Mpa](https://www.aliexpress.com/item/4000756631924.html)
   * **Gaggia Classic (pre 2015 versions):**
     * [Fitting - 6-02/PCF ](https://www.aliexpress.com/item/4001338642124.html)
     * [Fitting - 6mm/PE](https://www.aliexpress.com/item/4001338085412.html)
     * [Hose - 6x4 - 1 meter](https://www.aliexpress.com/item/4000383354010.html)
-  * **Gaggia Classic Pro (2018+ versions):**
-    * [Fitting - PLF x 6mm x 1/4](https://www.aliexpress.com/item/1005002302555525.html)
-    * [Fitting - 5mm](https://a.aliexpress.com/_vcLoZM)
-    * [Hose -   ID 4 x OD 9mm](https://a.aliexpress.com/_vabJrm)
-    * [Clamps - 7.8-9.5mm](https://www.aliexpress.com/item/1005003400371446.html)
-
+ 
 ### Housing variants designed by the redditor [/u/LikeableBump1](https://www.reddit.com/r/gaggiaclassic/comments/phzyis/gaggia_with_arduino_pid_in_3d_printed_case/):
  * [Gaggiuino v1](https://www.thingiverse.com/thing:4949471)
  * [Gaggiuino v2](https://www.thingiverse.com/thing:5236286)
