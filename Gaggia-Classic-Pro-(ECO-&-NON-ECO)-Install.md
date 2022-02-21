@@ -253,8 +253,7 @@ Prepare 3 cables with below spec:
 2. Red, 15AWG, 10cm, one male end, one exposed end
 3. Black, 15AWG, 5-10cm, two male ends
 
-The Small cable with the male ends is used to bridge the two wires that were disconnected from the brew thermostat. 
-
+The small black cable with the male ends is used to bridge the two wires that were disconnected from the brew thermostat. 
 
 
 The other 2 are used to connect the steam thermostat connections to port 1 and 2 of the SSR relay, so:
