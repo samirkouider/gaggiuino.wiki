@@ -41,9 +41,9 @@ List of **suggested** tools you're going to need for the complete install.
 * Set of screwdrivers
 * Multi-meter
 * [Soldering iron](https://bit.ly/3tijlOI)
-* [Wire strippers](https://www.aliexpress.com/item/1005003438703016.html?spm=a2g0o.productlist.0.0.b23d58d9dowJnZ&algo_pvid=bb9dd216-d8af-4a90-b854-e6f4ef3a7f14&algo_exp_id=bb9dd216-d8af-4a90-b854-e6f4ef3a7f14-7&pdp_ext_f=%7B%22sku_id%22%3A%2212000025793684332%22%7D&pdp_pi=-1%3B8.31%3B-1%3B-1%40salePrice%3BGBP%3Bsearch-mainSearch) (these come with additional features like wire cutting and crimping functionalities)
-* Crimpers
-* Pliers or a Vice grip
+* [Wire strippers](https://www.aliexpress.com/item/1005003438703016.html?spm=a2g0o.productlist.0.0.b23d58d9dowJnZ&algo_pvid=bb9dd216-d8af-4a90-b854-e6f4ef3a7f14&algo_exp_id=bb9dd216-d8af-4a90-b854-e6f4ef3a7f14-7&pdp_ext_f=%7B%22sku_id%22%3A%2212000025793684332%22%7D&pdp_pi=-1%3B8.31%3B-1%3B-1%40salePrice%3BGBP%3Bsearch-mainSearch) (these come with additional features like wire cutting and crimping)
+* Crimpers (if your stripper doesn't have crimping)
+* Pliers (to help tighten the pressure sensor to the fitting)
 * Black insulation tape
 * Max 32GB microSD card
 * Thermal paste of your choice 
@@ -161,13 +161,13 @@ Method 2 - Open the .HMI file using Nextion Editor and using the File menu uploa
 * If on Mac for some reason it adds a second file beginning with a "." use terminal to change directory to the microSD and use "rm ._nextion-*YOUR-VERSION*-lcd.tft" to remove that file.
 4. Place MicroSD card inside the Nextion display
 5. Power on the Arduino Board Setup and installation should occur automatically
-6. Once “successed” Reboot the Arduino
+6. Once “successed” reboot the Arduino
 
 ## 2.0.6 Test
 
 _**Due to the way the Arduino design works as well as the nature of how the on-board ADC functions in order to avoid a loop in regards to the BREW MODE it's required to connect the pins A0 -> GND.**_
 
-You should now see the Gaggiuino project on the LCD. If your connections are all right (and well secured), you should see a temperature reading from the thermocouple (temp reading will contain the default offset of 7c which means the initial temp will be room temp -7)
+You should now see the Gaggiuino project on the LCD. If your connections are all right (and well secured), you should see a temperature reading from the thermocouple (temp reading will contain the default offset of 7 which means the initial temp will be - room temp -7)
 
 Try applying heat with your hand and you should see the temperature respond (if not, I recommend confirming all connections are correct and adequately tightened.  Mine did not respond at first and turned out one of the connections to the Arduino board was not tight enough)
 
@@ -209,29 +209,34 @@ Example of a red and black splitter:
 
 The female end will go in Gaggia's front panel. One male splitter end will go into the connection that came out of the switch position the other male will be for some more wires further down.
 
+
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/red-splitter.jpg" width="600" height="450">
 
 
 **Before trying to copy piggyback locations from below it’s recommended to check what the schematics say.** 
 
-**ECO - EU/UK piggyback locations:**
+
+By way of context, if looking inside the machine from the back, the left of the power switch is the brew switch. 
+On the power switch - wire in the middle left as LIVE and middle right as GND 
+
+
+<img src="https://user-images.githubusercontent.com/53577819/154979422-f78d41c4-87f4-4474-ab68-a3466d5e9e5e.jpeg" width="600" height="450">
+
+The above translates to the following (**please be aware the image below has top connectors removed for clarity)**:
+
+<img src="https://user-images.githubusercontent.com/53577819/154979529-eae513b2-00e3-40c9-a581-47be4da68edc.jpg" width="600" height="450">
+
+
+If above standard schematics do not work it can be that your wiring is different, please see some examples of known differences but really you should be testing with a multimeter at this point.
+
+**KNOWN - ECO - EU/UK - piggyback locations non-schematic:**
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/UK-piggyback-power.JPG" width="600" height="450">
 
 
-
-**NON-ECO - US piggyback locations according to schematics:**
-
-By way of context - if looking inside the machine from the back, the left of the power switch is the brew switch. 
-
-On the power switch - wire in the middle left as LIVE and middle right as GND 
-
-(INSERT IMAGE)
-
-**Below is an example of it working by going against the schematics. Only do the below config if the above doesn’t work.**
+**KNOWN - NON-ECO - US piggyback locations non-schematics:**
 
 <img src="https://github.com/samirkouider/gaggiuino/blob/release-0.2.2/wiki_images/US-piggyback-power.jpg" width="600" height="450">
-
 
 
 
