@@ -47,14 +47,13 @@
 > * AWG20, 1m, black AND red
 > * AWG26, 5m, black, red, yellow, blue, green, purple AND white
 * Spade connectors - [Male AND Female 6.3mm](https://bit.ly/2Sjrkhu)
+* [Heat-shrink](https://bit.ly/2PQdnqt)
 
 Power Supply (select ONE of the methods below) - could use an old mobile charger if it is above 1.5A
 * [5v 2A power supply](https://www.aliexpress.com/item/33012749903.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4) - **_Preferred method_**
 * [5v AC Adaptor](https://bit.ly/3jWSrKa)
 * If you get this [12v Power Supply](https://www.aliexpress.com/item/33012749903.html) you need one of the below step downs: 
 > * [12v to 5v stepdown USB output](https://www.aliexpress.com/item/32525175131.html) 
-> * [12v to 9v stepdown](https://www.aliexpress.com/item/1005001534605959.html)
-* [Heat-shrink](https://bit.ly/2PQdnqt)
 
 Check through the discord for any additional cable management parts you may like
 
@@ -65,7 +64,7 @@ Check through the discord for any additional cable management parts you may like
 * [Pressure sensor - 0-1.2Mpa](https://www.aliexpress.com/item/4000756631924.html)
 > * Hose - [4mm x 9mm](https://www.aliexpress.com/item/1005003157483270.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E)
 > * Sensor fitting options - [1/4” x 3/16” (Type 6)](https://a.aliexpress.com/_msluuJS)
-> * T fitting - [5mm or 6mm](https://a.aliexpress.com/_vcLoZM) - if hose with 4mm ID get 5mm brass T fitting or if hose with 5mm ID then get the 6mm fitting
+> * T fitting - [5mm](https://a.aliexpress.com/_vcLoZM) - if hose with 4mm ID get 5mm brass T fitting
 > * Clamps - [100pcs and plier](https://www.aliexpress.com/item/1005003341137707.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E)
 > * PTFE aka Teflon aka plumbers tape for sealing fittings (cheaper to get from a local hardware store)
 * [HX711 AND 500g Load Cells](https://www.aliexpress.com/item/32670225988.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4) - _**TWO OF EACH**_
