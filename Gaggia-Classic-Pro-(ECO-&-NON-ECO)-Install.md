@@ -42,6 +42,7 @@
 * [MAX6675 thermocouple](https://bit.ly/3ejTUIj) - this is just for the board
 * [C-M4 screw K-Type thermocouple sensor](https://bit.ly/3nP1WMm) - this is what will be used with the MAX6675 board and replacement of the one on the machine
 * [40DA SSR Relay](https://bit.ly/33g1Pjr)
+
 * [Thermo-resistant cables](https://bit.ly/3tjSQbI) (all of below):
 > * AWG15, 1m, black AND red
 > * AWG20, 1m, black AND red
@@ -49,13 +50,13 @@
 * Spade connectors - [Male AND Female 6.3mm](https://bit.ly/2Sjrkhu)
 * [Heat-shrink](https://bit.ly/2PQdnqt)
 
-Power Supply (select ONE of the methods below) - could use an old mobile charger if it is above 1.5A
+Check through the discord for any additional cable management parts you may like
+
+Power Supply (**CHOOSE ONE** of the methods below) - could use an old mobile charger if it is above 1.5A
 * [5v 2A power supply](https://www.aliexpress.com/item/33012749903.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4) - **_Preferred method_**
 * [5v AC Adaptor](https://bit.ly/3jWSrKa)
-* If you get this [12v Power Supply](https://www.aliexpress.com/item/33012749903.html) you need one of the below step downs: 
+* If you get this [12v Power Supply](https://www.aliexpress.com/item/33012749903.html) you need the following: 
 > * [12v to 5v stepdown USB output](https://www.aliexpress.com/item/32525175131.html) 
-
-Check through the discord for any additional cable management parts you may like
 
 ***
 
