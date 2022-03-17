@@ -14,15 +14,15 @@ It's advisable after making the connections and just before connecting the trans
 
 **Fit each threaded part with a turn or two of PTFE tape do not over do it!**
 
-**Fittings should be well tight. The hose ends pushed all the way to the end of the barbs. Clamps should be couple mm from ends and really tightly clamped.**
+**Fittings should be well tight. The hose ends pushed all the way to the end of the barbs. Clamps should be a couple mm from ends of hoses and really tightly clamped.**
 
-1. Fit 90 degree fitting to transducer tightly
-2. On other side of fitting, add (if needed) - NPT thread adapter - or - straight to fitting tightly the BSP 6mm barb
-3. Determine correct length of hose so that you can run some along the wall then bend to where your tee fitting will be. Cut to length
-4. Run each end of the hose under hot water, attach the hose to the 6mm from above and the other end to 6mm barbed tee. Position and compress the clamps on each barb near the edges tightly
-5. Determine the correct length and position of barbed tee on original hose no need to remove the hose just cut a portion out
-6. Add each end of hose to the barbed tee with clamps and secure
-7. Fitting done 
+1. Fit 90 degree fitting to transducer tightly!
+2. On other side of 90 degree fitting secure: if needed - 1/4" NPT to 1/4" BSP thread adapter - or - straight to fitting tightly the 1/4" BSP 6mm barb
+3. Determine correct length of hose so that you can run some along the wall and bend to where your tee fitting will be. Cut to length.
+4. Run each end of the hose under hot water, attach the hose to the 6mm from above and the other end to 6mm barbed tee. Position and compress the clamps on each barb near the edges tightly!
+5. Determine the correct length and position of barbed tee on original hose no need to remove the hose just cut a portion out.
+6. Add each end of hose to the barbed tee with clamps and secure.
+7. Fitting done.
 
 **Again! Fittings should be well tight. The hose ends pushed all the way to the end of the barbs. Clamps should be couple mm from ends and really tightly clamped.**
 
