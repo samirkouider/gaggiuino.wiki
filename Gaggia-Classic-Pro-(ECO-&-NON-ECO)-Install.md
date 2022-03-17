@@ -14,7 +14,7 @@ It's advisable after making the connections and just before connecting the trans
 
 **Fit each threaded part with a turn or two of PTFE tape do not over do it!**
 
-**Fittings should be well tight. The hose ends pushed all the way to the end of the barbs. Clamps should be couple mm from ends and really tightly clamped**
+**Fittings should be well tight. The hose ends pushed all the way to the end of the barbs. Clamps should be couple mm from ends and really tightly clamped.**
 
 1. Fit 90 degree fitting to transducer tightly
 2. On other side of fitting, add (if needed) - NPT thread adapter - or - straight to fitting tightly the BSP 6mm barb
@@ -24,7 +24,7 @@ It's advisable after making the connections and just before connecting the trans
 6. Add each end of hose to the barbed tee with clamps and secure
 7. Fitting done 
 
-Fittings should be well tight. The hose ends pushed all the way to the end of the barbs. Clamps should be couple mm from ends and really tightly clamped
+**Again! Fittings should be well tight. The hose ends pushed all the way to the end of the barbs. Clamps should be couple mm from ends and really tightly clamped.**
 
 Secure the transducer in corner of the machine with some foam padding. Secure your hose for funnel space with clips attached to machine with double sided tape
 
