@@ -26,7 +26,7 @@ It's advisable after making the connections and just before connecting the trans
 
 **Again! Fittings should be well tight. The hose ends pushed all the way to the end of the barbs. Clamps should be couple mm from ends and really tightly clamped.**
 
-Secure the transducer in corner of the machine with some foam padding. Secure your hose for funnel space with clips attached to machine with double sided tape
+Secure the transducer in corner of the machine with some foam padding. Secure your hose from transducer side for funnel space with clips attached to machine with double sided tape.
 
 (INSERT IMAGES - of pressure transducer set up)
 
