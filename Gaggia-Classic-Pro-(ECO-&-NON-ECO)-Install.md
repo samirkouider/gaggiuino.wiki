@@ -7,6 +7,8 @@
 > * Clamps - [100pcs and plier](https://www.aliexpress.com/item/1005003341137707.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E)
 > * PTFE aka Teflon aka plumbers tape for sealing fittings (cheaper to get from a local hardware store)
 
+* [Load Cells](https://www.aliexpress.com/item/32670225988.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4) - Get two HX711 AND also two 500g Load Cells
+
 ### 2.1.7 Pressure Transducer Config
 The pressure sensor will be tapping into the orange braided hose connecting the pump outlet and the boiler inlet through the use of some fittings and clamps. 
 
@@ -35,4 +37,11 @@ Please use the tables in **3.0.2 Appendix - Component Wiring** for details on RE
 _**TEST - Fill up your water tank. Check for leaks by turning machine on while cold. Go to flush - from the clean menu and hit the brew button. Let it run for about 30-45seconds and check for any leaks on all joints.**_
 
 ### 2.1.8 Load Cells Config
-_**TO DO**_
+
+For the load cells this section will presume you are using the 5 pin pogo method.
+
+**Below is a screenshot of wiring but with the new code both SCK can be tied to D10**
+
+<img width="343" alt="Screenshot 2022-04-20 at 22 07 43" src="https://user-images.githubusercontent.com/53577819/164323581-1361ade8-2a62-499b-a848-78d5aecb5921.png">
+
+
