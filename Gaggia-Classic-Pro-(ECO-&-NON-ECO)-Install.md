@@ -30,7 +30,7 @@ Secure the transducer in corner of the machine with some foam padding. Secure yo
 
 (INSERT IMAGES - of pressure transducer set up)
 
-Please use the tables in **3.0.2 Appendix - Component Wiring** for details on RED, BLACK andYELLOW wire connections to the Arduino. 
+Please use the tables in **3.0.2 Appendix - Component Wiring** for details on RED, BLACK and YELLOW wire connections to the Arduino. 
 
 _**TEST - Fill up your water tank. Check for leaks by turning machine on while cold. Go to flush - from the clean menu and hit the brew button. Let it run for about 30-45seconds and check for any leaks on all joints.**_
 
