@@ -38,7 +38,7 @@ _**TEST - Fill up your water tank. Check for leaks by turning machine on while c
 
 ### 2.1.8 Load Cells Config
 
-For the load cells this section will presume you are using the 5 pin pogo method.
+For the load cells this section will presume you are using the 5 pin pogo method. Will also presume using the prints from Likeable. They will require m3x10 screws and some aluminium shielding tape.
 
 **Below is a screenshot of wiring but with the new code both SCK can be tied to D10**
 
