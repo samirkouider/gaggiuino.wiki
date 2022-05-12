@@ -39,10 +39,24 @@ _**TEST - Fill up your water tank. Check for leaks by turning machine on while c
 
 ### 2.1.8 Load Cells Config
 
-For the load cells this section will presume you are using the 5 pin pogo method. Will also presume using the prints from Likeable. They will require m3x10 screws and some aluminium shielding tape.
+For the load cells this section will presume you are using the 5 pin pogo method. Will also presume using the prints from Likeable. They will require 4 x m3x10 screws and some aluminium shielding tape.
 
 **Below is a screenshot of wiring but with the new code both SCK can be tied to D10**
 
 <img width="343" alt="Screenshot 2022-04-20 at 22 07 43" src="https://user-images.githubusercontent.com/53577819/164323581-1361ade8-2a62-499b-a848-78d5aecb5921.png">
 
+The wiring should be pretty straight forward. 
 
+Make sure your load cell arrows face down. 
+
+If using pogos use a copper head to eliminate the magnet attraction.
+
+For now just use the nano as the stm Blackpill isn’t ready to be used. 
+
+To calibrate scales you need to :
+1. Flash the appropriate **.tft** file from the **scales-calibration** - currently in the stm branch - folder to your Nextion LCD
+2. In the same folder uncomment the first line in the **scales-calibration.ino** if using single clock
+3. If using platformIO uncomment line 13 in the **platformio.ini** file```; src_dir = scales-calibration```  becomes  ```src_dir = scales-calibration```
+Or if using arduino IDE just copy/paste the code from the **scales-calibration.ino** to your IDE window.
+
+4. Flash your nano
