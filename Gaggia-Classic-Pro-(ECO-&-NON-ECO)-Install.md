@@ -49,7 +49,7 @@ The wiring should be pretty straight forward.
 
 Make sure your load cell arrows face down. 
 
-If using pogos use a copper head to eliminate the magnet attraction.
+When soldering to pogos use a copper head to eliminate the magnet attraction.
 
 For now just use the nano as the stm Blackpill isn’t ready to be used. 
 
