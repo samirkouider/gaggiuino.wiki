@@ -39,6 +39,8 @@ _**TEST - Fill up your water tank. Check for leaks by turning machine on while c
 
 ### 2.1.8 Load Cells Config
 
+_**Follow this at your own discretion. Scales/load cells are an ongoing feature and the below is likely to change/become redundant. Until these are officially added to zero’s wiki you are on your own/not be given much support unless you search through the discord**_
+
 For the load cells this section will presume you are using the 5 pin pogo method. Will also presume using the prints from Likeable. They will require 4 x m3x10 screws and some aluminium shielding tape.
 
 **Below is a screenshot of wiring but with the new code both SCK can be tied to D10**
@@ -51,7 +53,7 @@ Make sure your load cell arrows face down.
 
 When soldering to pogos use a copper head to eliminate the magnet attraction.
 
-For now just use the nano as the stm Blackpill isn’t ready to be used. 
+For now just use the nano. 
 
 To calibrate scales you need to :
 1. Flash the appropriate **.tft** file from the **scales-calibration** - currently in the stm branch - folder to your Nextion LCD
@@ -60,7 +62,7 @@ To calibrate scales you need to :
 Or if using arduino IDE just copy/paste the code from the **scales-calibration.ino** to your IDE window.
 4. Flash your nano
 
-Cells are calibrated separately but also very important to not have anything on them when you actually turn on you machine so they read 0  if they read anything else you got bad stuff or did a poor job connecting it all.
+Cells are calibrated separately but also very important to not have anything on top of them when you actually turn on your machine. They should read 0 if they read anything else you got bad components or did a poor job connecting it all.
 
 5. Take the tray out and take off the 3D print that’s on top of the cells, only then turn on the machine. 
 6. Both cells should read 0. 
