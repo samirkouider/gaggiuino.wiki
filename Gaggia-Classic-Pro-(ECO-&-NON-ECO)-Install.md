@@ -58,5 +58,12 @@ To calibrate scales you need to :
 2. In the same folder uncomment the first line in the **scales-calibration.ino** if using single clock
 3. If using platformIO uncomment line 13 in the **platformio.ini** file```; src_dir = scales-calibration```  becomes  ```src_dir = scales-calibration```
 Or if using arduino IDE just copy/paste the code from the **scales-calibration.ino** to your IDE window.
-
 4. Flash your nano
+
+Cells are calibrated separately but also very important to not have anything on them when you actually turn on you machine so they read 0  if they read anything else you got bad stuff or did a poor job connecting it all.
+
+5. Take the tray out and take off the 3D print that’s on top of the cells, only then turn on the machine. 
+6. Both cells should read 0. 
+7. Put a known weight on one load cell and calibrate it until it reads the same weight as the one you used. 8. Move to the next cell.
+9. Hit save.
+10. Re-flash arduino and nextion with latest code.  
