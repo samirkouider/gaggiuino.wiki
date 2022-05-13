@@ -62,7 +62,7 @@ To calibrate scales you need to :
 Or if using arduino IDE just copy/paste the code from the **scales-calibration.ino** to your IDE window.
 4. Flash your nano
 
-Cells are calibrated separately but also very important to not have anything on top of them when you actually turn on your machine. They should read 0 if they read anything else you got bad components or did a poor job connecting it all.
+Cells are calibrated separately but also very important to not have anything on top of them during calibration. When you actually turn on the machine before calibrating they should read 0 if they read anything else you got bad components or did a poor job connecting it all.
 
 5. Take the tray out and take off the 3D print that’s on top of the cells, only then turn on the machine. 
 6. Both cells should read 0. 
