@@ -7,7 +7,7 @@
 > * Clamps - [100pcs and plier](https://www.aliexpress.com/item/1005003341137707.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E)
 > * PTFE aka Teflon aka plumbers tape for sealing fittings (cheaper to get from a local hardware store)
 
-* [Load Cells](https://www.aliexpress.com/item/32670225988.html?spm=a2g0o.9042311.0.0.e1ec4c4deG81E4) - Get two HX711 AND also two 500g Load Cells
+* [Load Cells]
 > * Magnetic Pogo Pin Connector - [5PIN straight](https://www.aliexpress.com/item/1005003152113792.html?spm=a2g0o.order_list.0.0.53231802OmB8N7)
 
 ### 2.1.7 Pressure Transducer Config
