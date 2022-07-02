@@ -66,6 +66,7 @@ Cells are calibrated separately but also very important to not have anything on 
 
 5. Take the tray out and take off the 3D print that’s on top of the cells, only then turn on the machine. 
 6. Both cells should read 0. 
-7. Put a known weight on top of one load cell (the bare load cell) and calibrate it until it reads the same weight as the one you used. 8. Move to the next cell and repeat.
+7. Put a known weight on top of one load cell (the bare load cell) and calibrate it until it reads the same weight as the one you used. 
+8. Move to the next cell and repeat.
 9. Hit save.
 10. Re-flash arduino and nextion with latest code.  
